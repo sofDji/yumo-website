@@ -6,9 +6,9 @@ import { pageGraph } from '@/lib/schema';
 import { SUPPORT_EMAIL } from '@/lib/site';
 
 const DESCRIPTION =
-  'Yumo has no accounts, no advertising and no tracking. What the app sends, to whom, and what this website measures.';
+  'Yumo has no advertising and no tracking. Only the Translator needs an account. What the app sends, to whom, how to delete it, and what this website measures.';
 
-const TITLE = 'Yumo Privacy Policy — no accounts, no tracking';
+const TITLE = 'Yumo Privacy Policy — no ads, no tracking';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective November 23, 2026">
+    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective December 3, 2026">
       <JsonLd
         data={pageGraph({
           locale: 'en',
@@ -29,17 +29,19 @@ export default function PrivacyPage() {
         })}
       />
       <p>
-        Yumo is a Japanese vocabulary app. It is built to work entirely on your
-        device: it has no accounts, no advertising, and no tracking.
+        Yumo is a Japanese vocabulary app. Most of it works entirely on your
+        device, with no account. The Translator is the exception: it needs an
+        account and an internet connection, and it is described below. Yumo has
+        no advertising and no tracking.
       </p>
 
       <h2>Data stored on your device</h2>
       <p>
         Your settings (JLPT level, word frequency, language, widget style, theme),
         your saved words, and your learning progress are stored only on your
-        device. They are never transmitted to us or anyone else, with one
-        exception you choose: the <em>Sentence on the Lock Screen</em> feature
-        described below. Word notifications are scheduled locally on your
+        device. They are never transmitted to us or anyone else, with two
+        exceptions you choose: the Translator and the{' '}
+        <em>Sentence on the Lock Screen</em>, both described below. Word notifications are scheduled locally on your
         device. Deleting the app deletes all of this data.
       </p>
 
@@ -52,8 +54,7 @@ export default function PrivacyPage() {
         identifier, your device model, operating system version, language, time
         zone and IP address, and when you open the app or a notification. This is
         used only to deliver these notifications and count how many were opened —
-        never for advertising, and it is not linked to your name or email, which
-        Yumo never asks for. Turn off <em>News &amp; updates</em> in Yumo&apos;s
+        never for advertising, and it is not linked to your Yumo account. Turn off <em>News &amp; updates</em> in Yumo&apos;s
         Settings to stop them at any time.
       </p>
 
@@ -69,31 +70,94 @@ export default function PrivacyPage() {
         word frequency, active hours, Show romaji, appearance, which lines the
         card shows, and whether you have Yumo Pro). The server stores this with a note of the card on your
         Lock Screen, and uses it only to send the right sentence through
-        OneSignal at the right time. It is never linked to your name or email,
-        which Yumo never asks for. Turning the feature off ends the card and stops
+        OneSignal at the right time. It is not linked to your name or email.
+        Turning the feature off ends the card and stops
         these updates; the record stays on the server, marked as off, until you
         ask us to delete it at{' '}
         <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
       </p>
 
+      <h2>The Translator and your account</h2>
+      <p>
+        The Translator turns a sentence you type or say into Japanese, or
+        Japanese into your language, and explains it word by word. To use it you
+        sign in with Apple or Google. Sign-in is handled by{' '}
+        <a href="https://supabase.com/privacy">Supabase</a>, which hosts
+        Yumo&apos;s server database together with{' '}
+        <a href="https://vercel.com/legal/privacy-policy">Vercel</a>.
+      </p>
+      <p>
+        <strong>What your account holds.</strong> Your email address (Apple
+        lets you hide it behind a private relay address), the identifier Apple or
+        Google gives your account, and your name if Apple or Google shares it;
+        your app language, JLPT level and time zone; the sentences you
+        translate, with their translations, the ones you save, the example
+        sentences and exercises made for you and your answers, and the words you
+        mark as learned; your free translations used this week, your credits and
+        your Pro+ status; and a record of each AI request (which step, its
+        size, cost and time), used to run the free and fair-use limits and to
+        watch costs. We use all of this only to run the Translator. We never
+        sell it, never use it for advertising, and never share it except with
+        the services named on this page.
+      </p>
+      <p>
+        <strong>The AI.</strong> Translations, breakdowns, examples and
+        exercises are written by Claude, an AI model made by{' '}
+        <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>. Our
+        server sends Anthropic the text of your sentence and our instructions,
+        and nothing that identifies you: not your name, email or account
+        identifier. Anthropic processes it under its commercial terms, which do
+        not allow it to train its models on this data. The app tells you this on
+        the sign-in screen before you start.
+      </p>
+      <p>
+        <strong>Shared translations.</strong> When a sentence has been
+        translated once, its translation is kept on our server so the same
+        sentence is not translated again, for anyone. That stored copy holds the
+        sentence and its translation only, not who asked for it. Please
+        don&apos;t type information you want to keep private, such as names,
+        addresses or phone numbers.
+      </p>
+      <p>
+        <strong>Speaking a sentence.</strong> If you use the microphone, your
+        iPhone&apos;s own speech recognition turns your voice into text, and
+        Apple may process the audio to do so under{' '}
+        <a href="https://www.apple.com/legal/privacy/">Apple&apos;s privacy policy</a>.
+        Yumo receives only the text, never the audio.
+      </p>
+      <p>
+        <strong>Deleting it.</strong> In the Translator&apos;s history you can
+        remove one sentence or clear them all. In Settings, <em>Account</em>{' '}
+        then <em>Delete account</em> deletes your account and everything linked
+        to it at once: history, saved sentences, learned words, examples,
+        exercises, credits and the record of AI requests. A Pro+ subscription is
+        not cancelled by this; cancel it in your Apple account settings. Your
+        account data is kept until you delete it, or until you ask us at{' '}
+        <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
+      </p>
+
       <h2>Purchases</h2>
       <p>
-        Yumo offers one optional one-time purchase, Yumo Pro, processed by
-        Apple&apos;s App Store or Google Play. To validate purchases and enable
-        restoring them, Yumo uses{' '}
-        <a href="https://www.revenuecat.com/privacy">RevenueCat</a>, which receives
-        an anonymous app-generated identifier and your purchase history for this
-        app. RevenueCat cannot identify you personally from this data, and it is
-        used for no purpose other than making your purchase work. Payment details
-        are handled entirely by Apple or Google and never reach Yumo or RevenueCat.
+        Yumo offers Yumo Pro, a one-time purchase, and for the Translator the
+        Pro+ subscription and credit packs, all processed by Apple&apos;s App
+        Store or Google Play. To validate purchases and enable restoring them,
+        Yumo uses <a href="https://www.revenuecat.com/privacy">RevenueCat</a>,
+        which receives an app-generated identifier and your purchase history for
+        this app. Once you sign in to the Translator, that identifier is your
+        Yumo account identifier, so your purchases follow your account, and
+        RevenueCat tells our server when you buy, renew, cancel or get a refund.
+        It is used for no purpose other than making your purchases work. Payment
+        details are handled entirely by Apple or Google and never reach Yumo or
+        RevenueCat.
       </p>
 
       <h2>What we never collect</h2>
       <p>
-        No name, email, location, contacts, photos, microphone audio, or
-        advertising identifiers. The entire word dataset ships inside the app and
-        works offline. Besides RevenueCat, OneSignal and the Lock Screen feature,
-        as described above, Yumo&apos;s only automatic network request is a
+        No location, contacts, photos, microphone audio, or advertising
+        identifiers, and no name or email unless you sign in to the Translator.
+        The entire word dataset ships inside the app and works offline. Besides
+        the Translator, RevenueCat, OneSignal and the Lock Screen feature, as
+        described above, Yumo&apos;s only automatic network request is a
         daily check of a public file on this website to see whether a newer
         version is available; it sends nothing about you.
       </p>
@@ -123,7 +187,12 @@ export default function PrivacyPage() {
       </p>
 
       <h2>Children</h2>
-      <p>Yumo collects no personal data from anyone, including children.</p>
+      <p>
+        Outside the Translator, Yumo collects no personal data from anyone. The
+        Translator is not meant for children under 13, and we don&apos;t
+        knowingly hold an account for one. If you think a child has an account,
+        write to us and we will delete it.
+      </p>
 
       <h2>Changes</h2>
       <p>
