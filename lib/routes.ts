@@ -57,6 +57,8 @@ export const ROUTES: Route[] = [
   // previews. Ranked above the legal pages and below the home page: it is what
   // someone searches for without already knowing the product exists.
   { path: '/jlpt', alternates: {}, priority: 0.8 },
+  // The widget itself, for people who search for one without knowing Yumo.
+  { path: '/japanese-widget', alternates: {}, priority: 0.8 },
   { path: '/jlpt/n4', alternates: {}, priority: 0.7 },
   { path: '/jlpt/n3', alternates: {}, priority: 0.7 },
   { path: '/jlpt/n2', alternates: {}, priority: 0.7 },

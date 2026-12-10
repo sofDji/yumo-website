@@ -34,6 +34,13 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary['footer'] 
           >
             {t.jlpt}
           </Link>
+          {/* The widget page is English only, so only the English footer
+              links it. */}
+          {locale === 'en' && (
+            <Link href="/japanese-widget" className="text-muted transition-colors hover:text-ink">
+              Japanese widget
+            </Link>
+          )}
           {/* Privacy and terms are English only and binding. On the French
               pages they are marked so the language change is not a surprise. */}
           <Link href="/privacy" className="text-muted transition-colors hover:text-ink">

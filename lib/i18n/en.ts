@@ -368,6 +368,14 @@ export const en = {
         a: 'No. It is a single purchase tied to your App Store or Google Play account, restorable on any device you sign into. Pro+, for unlimited translations, is the only subscription, and you can cancel it at any time.',
       },
       {
+        q: "Is Yumo free?",
+        a: "Yes. The widget, the N5 words, the hiragana and katakana chart and {free} translations a week are free, with no account needed except for the Translator. You only pay if you want more.",
+      },
+      {
+        q: "How much does Yumo Pro cost?",
+        a: "Yumo Pro is a one-time {price} purchase that unlocks all {total} words from N5 to N1. Pro+, for unlimited translations, is a separate monthly or yearly subscription.",
+      },
+      {
         q: 'I hear nothing when I tap the speaker.',
         a: 'Yumo speaks through your device&apos;s built-in Japanese voice. If none is installed, add one in Accessibility settings — iPhone under Spoken Content, Android under Text-to-speech output.',
       },
@@ -408,7 +416,7 @@ export const en = {
       '© 2026 Yumo by SofDji. Stroke order diagrams © KanjiVG (Ulrich Apel), CC BY-SA 4.0. French, German and Spanish translations include data from JMdict/EDICT (EDRDG), used under CC BY-SA 4.0.',
   },
   meta: {
-    title: 'Yumo — Japanese translator and Lock Screen word widget',
+    title: "Yumo: Learn Japanese — translator & Lock Screen widget",
     description:
       'A new Japanese word on your Lock Screen every few hours, and an AI translator that explains any sentence word by word. 8,000+ words from JLPT N5 to N1, an offline dictionary.',
     ogDescription:

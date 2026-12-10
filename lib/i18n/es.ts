@@ -358,6 +358,14 @@ export const es: Dictionary = {
         a: "No. Es una compra única vinculada a tu cuenta del App Store o de Google Play, y puedes restaurarla en cualquier dispositivo en el que inicies sesión. Pro+, para traducciones ilimitadas, es la única suscripción y puedes cancelarla cuando quieras.",
       },
       {
+        q: "¿Yumo es gratis?",
+        a: "Sí. El widget, las palabras N5, la tabla de hiragana y katakana y {free} traducciones a la semana son gratis, sin cuenta salvo para el Traductor. Solo pagas si quieres más.",
+      },
+      {
+        q: "¿Cuánto cuesta Yumo Pro?",
+        a: "Yumo Pro es una compra única de {price} que desbloquea las {total} palabras del N5 al N1. Pro+, para traducciones ilimitadas, es una suscripción aparte, mensual o anual.",
+      },
+      {
         q: 'No oigo nada al tocar el altavoz.',
         a: 'Yumo habla con la voz japonesa integrada de tu dispositivo. Si no tienes ninguna instalada, añade una en los ajustes de accesibilidad: en iPhone, en Contenido leído; en Android, en Salida de texto a voz.',
       },
@@ -396,7 +404,7 @@ export const es: Dictionary = {
       '© 2026 Yumo por SofDji. Diagramas de orden de trazos © KanjiVG (Ulrich Apel), CC BY-SA 4.0. Las traducciones al francés, alemán y español incluyen datos de JMdict/EDICT (EDRDG), usados bajo licencia CC BY-SA 4.0.',
   },
   meta: {
-    title: "Yumo — Traductor de japonés y widget de palabras",
+    title: "Yumo: aprende japonés — traductor y widget de palabras",
     description:
       "Una palabra japonesa nueva en tu pantalla de bloqueo cada pocas horas, y un traductor con IA que explica cada frase palabra por palabra. Más de 8000 palabras del N5 al N1.",
     ogDescription:

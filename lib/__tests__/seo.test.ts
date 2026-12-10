@@ -75,6 +75,7 @@ describe('routes', () => {
         '/ko/support',
         '/vi/support',
         '/jlpt',
+        '/japanese-widget',
         '/jlpt/n5',
         '/fr/jlpt/n5',
         '/de/jlpt/n5',

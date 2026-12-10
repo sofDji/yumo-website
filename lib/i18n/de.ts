@@ -356,6 +356,14 @@ export const de: Dictionary = {
         a: "Nein. Es ist ein Einmalkauf, verknüpft mit deinem App-Store- oder Google-Play-Konto, und auf jedem Gerät wiederherstellbar, auf dem du angemeldet bist. Pro+, für unbegrenzte Übersetzungen, ist das einzige Abo und jederzeit kündbar.",
       },
       {
+        q: "Ist Yumo kostenlos?",
+        a: "Ja. Das Widget, die N5-Wörter, die Hiragana- und Katakana-Tabelle und {free} Übersetzungen pro Woche sind kostenlos, ohne Konto außer für den Übersetzer. Du zahlst nur, wenn du mehr willst.",
+      },
+      {
+        q: "Was kostet Yumo Pro?",
+        a: "Yumo Pro ist ein einmaliger Kauf für {price} und schaltet alle {total} Wörter von N5 bis N1 frei. Pro+ für unbegrenzte Übersetzungen ist ein eigenes Abo, monatlich oder jährlich.",
+      },
+      {
         q: 'Ich höre nichts, wenn ich auf den Lautsprecher tippe.',
         a: 'Yumo spricht über die eingebaute japanische Stimme deines Geräts. Ist keine installiert, füge eine in den Bedienungshilfen hinzu – auf dem iPhone unter „Gesprochene Inhalte“, auf Android unter „Sprachausgabe“.',
       },
@@ -394,7 +402,7 @@ export const de: Dictionary = {
       '© 2026 Yumo von SofDji. Strichfolge-Diagramme © KanjiVG (Ulrich Apel), CC BY-SA 4.0. Die französischen, deutschen und spanischen Übersetzungen enthalten Daten aus JMdict/EDICT (EDRDG), verwendet unter CC BY-SA 4.0.',
   },
   meta: {
-    title: "Yumo — Japanisch-Übersetzer und Wort-Widget",
+    title: "Yumo: Japanisch lernen — Übersetzer & Wort-Widget",
     description:
       "Alle paar Stunden ein neues japanisches Wort auf dem Sperrbildschirm, und ein KI-Übersetzer, der jeden Satz Wort für Wort erklärt. Über 8.000 Wörter von N5 bis N1.",
     ogDescription:

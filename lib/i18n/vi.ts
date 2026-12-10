@@ -356,6 +356,14 @@ export const vi: Dictionary = {
         a: "Không. Đây là giao dịch một lần gắn với tài khoản App Store hoặc Google Play của bạn, có thể khôi phục trên mọi thiết bị bạn đăng nhập. Pro+, để dịch không giới hạn, là gói đăng ký duy nhất và có thể hủy bất cứ lúc nào.",
       },
       {
+        q: "Yumo có miễn phí không?",
+        a: "Có. Tiện ích, các từ N5, bảng hiragana và katakana và {free} lượt dịch mỗi tuần đều miễn phí, không cần tài khoản trừ Trình dịch. Bạn chỉ trả tiền khi muốn thêm.",
+      },
+      {
+        q: "Yumo Pro giá bao nhiêu?",
+        a: "Yumo Pro là mua một lần với giá {price}, mở khóa toàn bộ {total} từ từ N5 đến N1. Pro+, để dịch không giới hạn, là gói đăng ký riêng theo tháng hoặc theo năm.",
+      },
+      {
         q: 'Tôi chạm vào loa nhưng không nghe thấy gì.',
         a: 'Yumo phát âm bằng giọng tiếng Nhật có sẵn trong máy. Nếu chưa có, hãy thêm trong phần Trợ năng: trên iPhone là Nội dung được đọc, trên Android là Đầu ra chuyển văn bản thành giọng nói.',
       },
@@ -394,7 +402,7 @@ export const vi: Dictionary = {
       '© 2026 Yumo by SofDji. Sơ đồ thứ tự nét © KanjiVG (Ulrich Apel), CC BY-SA 4.0. Bản dịch tiếng Pháp, Đức và Tây Ban Nha có dùng dữ liệu từ JMdict/EDICT (EDRDG), theo giấy phép CC BY-SA 4.0.',
   },
   meta: {
-    title: "Yumo — Dịch tiếng Nhật và tiện ích từ vựng",
+    title: "Yumo: Học tiếng Nhật — trình dịch và tiện ích từ vựng",
     description:
       "Cứ vài giờ một từ tiếng Nhật mới trên màn hình khóa, cùng trình dịch AI giải thích từng từ trong câu. Hơn 8.000 từ từ JLPT N5 đến N1.",
     ogDescription:

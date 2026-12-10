@@ -19,6 +19,7 @@ import {
   PRO_PRICE,
   SITE_URL,
   SOCIAL,
+  STORE_TITLE,
   SUPPORT_EMAIL,
   storeState,
   TRANSLATOR_LIVE,
@@ -80,6 +81,9 @@ function webSite(locale: Locale, t: Dictionary) {
     '@id': SITE_ID,
     url: `${SITE_URL}/`,
     name: 'Yumo',
+    // "Yumo" alone is shared with other brands, and Google picks the site name
+    // it shows from these: the app's store title is the unambiguous one.
+    alternateName: ['Yumo app', STORE_TITLE],
     description: t.meta.description,
     inLanguage: LOCALE_TAG[locale],
     publisher: { '@id': ORG_ID },
@@ -111,6 +115,7 @@ function application(locale: Locale, t: Dictionary) {
     '@type': 'MobileApplication',
     '@id': APP_ID,
     name: 'Yumo',
+    alternateName: STORE_TITLE,
     description: t.meta.description,
     url: `${SITE_URL}/`,
     applicationCategory: 'EducationalApplication',

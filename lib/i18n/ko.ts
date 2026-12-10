@@ -357,6 +357,14 @@ export const ko: Dictionary = {
         a: "아니요. App Store 또는 Google Play 계정에 연결된 1회 구매이고, 같은 계정으로 로그인한 기기라면 어디서든 복원할 수 있어요. 무제한 번역을 위한 Pro+가 유일한 구독이고, 언제든 해지할 수 있어요.",
       },
       {
+        q: "Yumo는 무료인가요?",
+        a: "네. 위젯, N5 단어, 히라가나·가타카나 표, 매주 번역 {free}회가 무료이고, 번역기 말고는 계정도 필요 없어요. 더 원할 때만 결제하면 돼요.",
+      },
+      {
+        q: "Yumo Pro는 얼마인가요?",
+        a: "Yumo Pro는 {price}에 한 번만 구매하면 N5부터 N1까지 {total}개 단어가 모두 열려요. 무제한 번역을 위한 Pro+는 별도의 월간 또는 연간 구독이에요.",
+      },
+      {
         q: '스피커를 탭해도 소리가 안 나요.',
         a: 'Yumo는 기기에 내장된 일본어 음성으로 말해요. 설치된 음성이 없다면 손쉬운 사용 설정에서 추가하세요. iPhone은 ‘콘텐츠 말하기’, Android는 ‘텍스트 음성 변환 출력’에서 추가할 수 있어요.',
       },
@@ -395,7 +403,7 @@ export const ko: Dictionary = {
       '© 2026 Yumo by SofDji. 획순 그림 © KanjiVG (Ulrich Apel), CC BY-SA 4.0. 프랑스어, 독일어, 스페인어 번역에는 JMdict/EDICT (EDRDG) 데이터가 포함되어 있으며 CC BY-SA 4.0에 따라 사용해요.',
   },
   meta: {
-    title: "Yumo — 일본어 번역기와 잠금 화면 단어 위젯",
+    title: "Yumo: 일본어 공부 — 번역기와 잠금 화면 단어 위젯",
     description:
       "몇 시간마다 잠금 화면에 새로운 일본어 단어, 그리고 문장을 단어별로 설명하는 AI 번역기. JLPT N5부터 N1까지 8,000개 이상의 단어.",
     ogDescription:
