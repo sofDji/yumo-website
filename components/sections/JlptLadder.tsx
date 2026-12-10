@@ -1,7 +1,8 @@
 import { Ladder } from '@/components/levels/Ladder';
 import { Button } from '@/components/ui/Button';
 import { Section } from '@/components/layout/Section';
-import { fill, type Dictionary, type Locale } from '@/lib/i18n';
+import Link from 'next/link';
+import { fill, localePath, type Dictionary, type Locale } from '@/lib/i18n';
 import { LEVEL_COLORS, LEVELS, TOTAL_WORDS, WORD_COUNTS, type Level } from '@/lib/tokens';
 
 export function JlptLadder({
@@ -57,8 +58,14 @@ export function JlptLadder({
           </p>
         </div>
 
-        <div className="shrink-0">
-          <Button href="/jlpt/n5">{t.reference.cta}</Button>
+        <div className="flex shrink-0 flex-col items-start gap-3">
+          <Button href={localePath(locale, 'jlpt/n5')}>{t.reference.cta}</Button>
+          {/* N4 to N1 have English pages only, so the link to them is too. */}
+          {locale === 'en' && (
+            <Link href="/jlpt" className="text-sm text-muted underline-offset-4 hover:text-ink hover:underline">
+              All levels, N5 to N1
+            </Link>
+          )}
         </div>
       </div>
     </Section>

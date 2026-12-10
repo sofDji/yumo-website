@@ -339,7 +339,7 @@ export const en = {
   footer: {
     tagline: 'Japanese, without opening an app.',
     support: 'Support',
-    jlpt: 'N5 word list',
+    jlpt: 'JLPT word lists',
     privacy: 'Privacy',
     terms: 'Terms',
     contact: 'Contact',

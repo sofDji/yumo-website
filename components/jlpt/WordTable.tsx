@@ -1,3 +1,5 @@
+import { fill, type Locale } from '@/lib/i18n';
+import { LIST_UI } from '@/lib/jlpt/copy';
 import { byRow, ROW_ROMAJI, type JlptWord } from '@/lib/jlpt/types';
 
 /**
@@ -24,15 +26,16 @@ const LIST = [
   '[&_span:last-child]:leading-snug [&_span:last-child]:text-muted',
 ].join(' ');
 
-export function WordTable({ words }: { words: JlptWord[] }) {
+export function WordTable({ words, locale = 'en' }: { words: JlptWord[]; locale?: Locale }) {
   const groups = byRow(words);
+  const ui = LIST_UI[locale];
 
   return (
     <>
       {/* Jump links. 700 entries is more than a page-worth of scrolling, and
           the kana row is how a reader already thinks about finding a word. */}
       <nav
-        aria-label="Jump to kana row"
+        aria-label={ui.jump}
         // Sticks below the NavBar, which floats at top-4 and is ~56px tall.
         // At top-0 the two overlap and the kana pills disappear behind it.
         className="sticky top-[80px] z-10 -mx-6 mb-12 bg-ground/90 px-6 py-3 backdrop-blur"
@@ -71,7 +74,7 @@ export function WordTable({ words }: { words: JlptWord[] }) {
                 {row}
               </span>{' '}
               <span className="text-sm uppercase tracking-wider text-muted">{ROW_ROMAJI[row]}</span>{' '}
-              <span className="ml-auto text-sm text-muted">{rowWords.length} words</span>
+              <span className="ml-auto text-sm text-muted">{fill(ui.words, { n: String(rowWords.length) })}</span>
             </h2>
 
             {/* lang on the list, not the rows: the kanji and kana are Japanese,
@@ -81,7 +84,7 @@ export function WordTable({ words }: { words: JlptWord[] }) {
                 <li key={`${word.kanji}-${word.kana}`}>
                   <span>{word.kanji}</span>
                   <span>{word.kana}</span>
-                  <span lang="en">{word.en}</span>
+                  <span lang={locale}>{word.meaning[locale]}</span>
                 </li>
               ))}
             </ul>

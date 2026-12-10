@@ -46,16 +46,21 @@ const LOCALISED: Route[] = LOCALISED_ROUTES.flatMap((page) => {
   return Object.values(alternates).map((path) => ({
     path,
     alternates,
-    priority: page === '' ? 1 : 0.6,
+    // The N5 list is the page people search for without knowing Yumo exists.
+    priority: page === '' ? 1 : page === 'jlpt/n5' ? 0.8 : 0.6,
   }));
 });
 
 export const ROUTES: Route[] = [
   ...LOCALISED,
-  // Reference content. Ranked above the legal pages and below the home page:
-  // it is the only thing on the site someone might search for without already
-  // knowing the product exists.
-  { path: '/jlpt/n5', alternates: {}, priority: 0.8 },
+  // Reference content, English only beyond N5: the hub, and the N4 to N1
+  // previews. Ranked above the legal pages and below the home page: it is what
+  // someone searches for without already knowing the product exists.
+  { path: '/jlpt', alternates: {}, priority: 0.8 },
+  { path: '/jlpt/n4', alternates: {}, priority: 0.7 },
+  { path: '/jlpt/n3', alternates: {}, priority: 0.7 },
+  { path: '/jlpt/n2', alternates: {}, priority: 0.7 },
+  { path: '/jlpt/n1', alternates: {}, priority: 0.7 },
   // Privacy and Terms are English-only for now: there is no /fr/privacy to
   // point at, and claiming one that 404s is worse than claiming none.
   { path: '/privacy', alternates: {}, priority: 0.3 },

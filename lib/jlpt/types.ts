@@ -1,5 +1,7 @@
 // Shared by the generated per-level tables in this directory.
 
+import type { Locale } from '../i18n/locales';
+
 /** The gojūon row a word files under, precomputed so pages need no kana logic. */
 export type KanaRow = 'あ' | 'か' | 'さ' | 'た' | 'な' | 'は' | 'ま' | 'や' | 'ら' | 'わ';
 
@@ -15,8 +17,8 @@ export interface JlptWord {
   kanji: string;
   kana: string;
   romaji: string;
-  /** English gloss, at most two senses. See build-jlpt.mjs. */
-  en: string;
+  /** The meaning in each site language, at most two senses. See build-jlpt.mjs. */
+  meaning: Record<Locale, string>;
   row: KanaRow;
 }
 

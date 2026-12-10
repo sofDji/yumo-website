@@ -192,7 +192,7 @@ export const ko: Dictionary = {
     reference: {
       title: 'N5 전체 목록 보기',
       body: '모두가 처음 시작하는 레벨의 단어 {n}개. 계정도, 설치도 없이 무료로 볼 수 있어요.',
-      cta: 'N5 단어 보기 (영어)',
+      cta: 'N5 단어 보기',
     },
     blurbs: {
       n5: '첫 718개 단어. 모두 무료 버전에 포함돼요.',

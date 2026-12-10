@@ -236,17 +236,28 @@ export function pageGraph({
  * weight to say in JSON-LD exactly what the table already says in HTML.
  */
 export function jlptGraph({
+  locale = 'en',
   path,
   name,
   description,
   faq,
+  parent,
 }: {
+  locale?: Locale;
   path: string;
   name: string;
   description: string;
   faq: { q: string; a: string }[];
+  /** A crumb between the home page and this one, e.g. the /jlpt hub. */
+  parent?: { name: string; path: string };
 }) {
   const url = `${SITE_URL}${path}`;
+  const home = `${SITE_URL}${localePath(locale)}`;
+  const crumbs = [
+    { name: 'Yumo', item: locale === 'en' ? `${SITE_URL}/` : home },
+    ...(parent ? [{ name: parent.name, item: `${SITE_URL}${parent.path}` }] : []),
+    { name },
+  ];
 
   return {
     '@context': 'https://schema.org',
@@ -258,7 +269,7 @@ export function jlptGraph({
         url,
         name,
         description,
-        inLanguage: LOCALE_TAG.en,
+        inLanguage: LOCALE_TAG[locale],
         isPartOf: { '@id': SITE_ID },
         publisher: { '@id': ORG_ID },
         license: 'https://creativecommons.org/licenses/by-sa/4.0/',
@@ -266,15 +277,16 @@ export function jlptGraph({
       {
         '@type': 'BreadcrumbList',
         '@id': `${url}#breadcrumb`,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Yumo', item: `${SITE_URL}/` },
-          { '@type': 'ListItem', position: 2, name },
-        ],
+        itemListElement: crumbs.map((crumb, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          ...crumb,
+        })),
       },
       {
         '@type': 'FAQPage',
         '@id': `${url}#faq`,
-        inLanguage: LOCALE_TAG.en,
+        inLanguage: LOCALE_TAG[locale],
         mainEntity: faq.map((item) => ({
           '@type': 'Question',
           name: toPlainText(item.q),

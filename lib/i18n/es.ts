@@ -193,7 +193,7 @@ export const es: Dictionary = {
     reference: {
       title: 'Ver toda la lista N5',
       body: 'Las {n} palabras del nivel por el que todos empiezan: de lectura libre, sin cuenta y sin nada que instalar.',
-      cta: 'Ver el vocabulario N5 (EN)',
+      cta: 'Ver el vocabulario N5',
     },
     blurbs: {
       n5: 'Las primeras 718 palabras. Todo en la versión gratuita.',

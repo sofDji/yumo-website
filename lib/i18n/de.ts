@@ -191,7 +191,7 @@ export const de: Dictionary = {
     reference: {
       title: 'Die ganze N5-Liste ansehen',
       body: 'Alle {n} Wörter der Stufe, mit der alle anfangen – frei lesbar, ohne Konto, ohne Installation.',
-      cta: 'N5-Wortschatz ansehen (EN)',
+      cta: 'N5-Wortschatz ansehen',
     },
     blurbs: {
       n5: 'Die ersten 718 Wörter. Alles in der Gratisversion.',

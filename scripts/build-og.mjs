@@ -85,7 +85,7 @@ const CARDS = [
     lang: 'en',
     lead: 'JLPT N5',
     accent: 'vocabulary list',
-    sub: 'All 718 words: kanji, kana and meanings',
+    sub: 'All 719 words: kanji, kana and meanings',
   },
 ];
 

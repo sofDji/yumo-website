@@ -8,8 +8,11 @@ import { N5_WORDS } from '../jlpt/n5';
 import { faqItems } from '../faq';
 import { SHARE_IMAGES, appBannerMetadata, shareMetadata } from '../metadata';
 import { ROUTES } from '../routes';
-import { TOTAL_WORDS } from '../tokens';
-import { homeGraph, pageGraph } from '../schema';
+import { TOTAL_WORDS, WORD_COUNTS } from '../tokens';
+import { homeGraph, jlptGraph, pageGraph } from '../schema';
+import { fill, numberFormat } from '../i18n';
+import { N5_COPY, PREVIEW_COPY } from '../jlpt/copy';
+import { LEVEL_LISTS } from '../jlpt/levels';
 import {
   APP_STORE_ID,
   APP_STORE_URL,
@@ -70,7 +73,17 @@ describe('routes', () => {
         '/es/support',
         '/ko/support',
         '/vi/support',
+        '/jlpt',
         '/jlpt/n5',
+        '/fr/jlpt/n5',
+        '/de/jlpt/n5',
+        '/es/jlpt/n5',
+        '/ko/jlpt/n5',
+        '/vi/jlpt/n5',
+        '/jlpt/n4',
+        '/jlpt/n3',
+        '/jlpt/n2',
+        '/jlpt/n1',
         '/privacy',
         '/terms',
       ].sort(),
@@ -304,6 +317,46 @@ describe('share cards', () => {
     // the number on the card is typed out; this is what catches it drifting.
     const script = readFileSync('scripts/build-og.mjs', 'utf8');
     expect(script).toContain(`All ${N5_WORDS.length} words`);
+  });
+});
+
+describe('JLPT word lists', () => {
+  it('fit their titles in a search result', () => {
+    for (const locale of LOCALES) {
+      const title = fill(N5_COPY[locale].title, { n: numberFormat(locale).format(N5_WORDS.length) });
+      expect([...title].length, title).toBeLessThanOrEqual(60);
+    }
+    for (const level of ['n4', 'n3', 'n2', 'n1'] as const) {
+      const title = fill(PREVIEW_COPY[level].title, { total: String(WORD_COUNTS[level]) });
+      expect([...title].length, title).toBeLessThanOrEqual(60);
+    }
+  });
+
+  it('give every N5 word a meaning in every site language', () => {
+    for (const word of N5_WORDS) {
+      for (const locale of LOCALES) expect(word.meaning[locale].length).toBeGreaterThan(0);
+    }
+  });
+
+  it('show N4 to N1 as a sample, never the whole level', () => {
+    for (const level of ['n4', 'n3', 'n2', 'n1'] as const) {
+      const list = LEVEL_LISTS[level];
+      expect(list.complete).toBe(false);
+      expect(list.words.length).toBeGreaterThan(50);
+      expect(list.words.length).toBeLessThanOrEqual(130);
+    }
+  });
+
+  it('breadcrumb the English levels through the hub', () => {
+    const graph = jlptGraph({
+      path: '/jlpt/n4',
+      name: 'N4',
+      description: 'd',
+      faq: [],
+      parent: { name: 'JLPT', path: '/jlpt' },
+    });
+    const items = ofType(graph, 'BreadcrumbList').itemListElement as Node[];
+    expect(items.map((i) => i.item)).toEqual([`${SITE_URL}/`, `${SITE_URL}/jlpt`, undefined]);
   });
 });
 

@@ -26,9 +26,13 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary['footer'] 
           >
             {t.support}
           </Link>
-          <Link href="/jlpt/n5" className="text-muted transition-colors hover:text-ink">
+          {/* The word lists: the hub in English, the translated N5 list elsewhere,
+              since N4 to N1 exist in English only. */}
+          <Link
+            href={locale === 'en' ? '/jlpt' : localePath(locale, 'jlpt/n5')}
+            className="text-muted transition-colors hover:text-ink"
+          >
             {t.jlpt}
-            {t.englishOnly}
           </Link>
           {/* Privacy and terms are English only and binding. On the French
               pages they are marked so the language change is not a surprise. */}
