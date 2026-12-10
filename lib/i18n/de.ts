@@ -39,6 +39,8 @@ export const de: Dictionary = {
     ledeWithShare: "Alle paar Stunden ein neues japanisches Wort auf deinem Sperrbildschirm, mit einem echten Satz dazu. Übe es, schreibe es und teile es jetzt auch.",
     onStore: "im App Store",
     isNew: "Neu: Wörter als Story teilen",
+    isNewTranslator: "Neu: der Übersetzer",
+    ledeTranslator: "Alle paar Stunden ein neues japanisches Wort auf deinem Sperrbildschirm, und jetzt ein Übersetzer, der dir den Satz beibringt, nicht nur die Antwort.",
     rated: "Mit {rating} von 5 bewertet",
   },
   how: {
@@ -109,6 +111,24 @@ export const de: Dictionary = {
       },
     ],
   },
+  translator: {
+    eyebrow: "Neu · Übersetzer",
+    titleLead: "Dein Dolmetscher",
+    titleAccent: "für die Tasche",
+    lede: "Tippe oder sprich einen Satz in deiner Sprache und bekomm natürliches Japanisch, mit Kanji, Kana und Romaji. Dann sieh, wie er aufgebaut ist, Wort für Wort. Es geht auch andersherum, vom Japanischen in deine Sprache.",
+    shots: [
+      { alt: "Ein ins Japanische übersetzter Satz mit Lesung und Romaji", caption: "Dein Satz, in natürlichem Japanisch" },
+      { alt: "Ein Wort des Satzes erklärt: Lesung, Bedeutung und Rolle", caption: "Jedes Wort: was es bedeutet und warum es dasteht" },
+      { alt: "Derselbe Satz locker, höflich und förmlich", caption: "Locker, höflich oder förmlich" },
+    ],
+    cards: [
+      { title: "Wort für Wort", body: "Tippe auf ein Wort und sieh, was es bedeutet und was es im Satz tut. Ein Verb wird in seine Teile zerlegt." },
+      { title: "Drei Tonlagen", body: "Derselbe Satz locker, höflich oder förmlich, und wann du welchen nimmst." },
+      { title: "Beispiele, dann Ausprobieren", body: "Beispielsätze auf deiner Stufe zu jedem Wort, dann schreib deinen eigenen und bekomm einen Punkt zum Verbessern." },
+    ],
+    free: "{n} kostenlose Übersetzungen pro Woche",
+    fine: "Kostenlose Anmeldung mit Apple oder Google · braucht Internet",
+  },
   features: {
     eyebrow: 'Funktionen',
     titleLead: 'Kleine App,',
@@ -139,7 +159,7 @@ export const de: Dictionary = {
       {
         id: 'browse',
         title: 'Das Wörterbuch entdecken',
-        body: '7.972 Wörter mit Lesungen und Bedeutungen. N5 in der Gratisversion, alle Stufen mit Pro.',
+        body: 'Über 8.000 Wörter mit Lesungen und Bedeutungen. N5 in der Gratisversion, alle Stufen mit Pro.',
       },
       {
         id: 'themes',
@@ -153,8 +173,8 @@ export const de: Dictionary = {
       },
       {
         id: 'offline',
-        title: 'Komplett offline',
-        body: 'Der gesamte Datensatz steckt in der App. Lernen braucht keine Verbindung.',
+        title: "Ein Offline-Wörterbuch",
+        body: "Alle Wörter sind in der App, Lernen braucht keine Verbindung. Nur der Übersetzer geht online.",
       },
     ],
   },
@@ -194,11 +214,11 @@ export const de: Dictionary = {
       cta: 'N5-Wortschatz ansehen',
     },
     blurbs: {
-      n5: 'Die ersten 718 Wörter. Alles in der Gratisversion.',
+      n5: 'Die ersten 719 Wörter. Alles in der Gratisversion.',
       n4: 'Alltägliche Verben und Adjektive, die du wirklich hören wirst.',
       n3: 'Die Brückenstufe und der größte Sprung im Wortschatz.',
       n2: 'Japanisch aus Zeitung und Büro.',
-      n1: 'Die Kür – 2.699 Wörter, die die meisten Kurse nie erreichen.',
+      n1: 'Die Kür – 2.794 Wörter, die die meisten Kurse nie erreichen.',
     },
   },
   browse: {
@@ -225,9 +245,9 @@ export const de: Dictionary = {
   },
   pricing: {
     eyebrow: 'Preis',
-    titleLead: 'Ein Preis,',
-    titleAccent: 'für immer',
-    lede: 'Yumo Pro ist ein Einmalkauf. Kein Abo, keine Verlängerung, kein Konto zum Kündigen.',
+    titleLead: "Kostenlos starten,",
+    titleAccent: "für immer behalten",
+    lede: "Yumo Pro bleibt ein einmaliger Kauf, für immer deins. Pro+ ist das einzige Abo, und nur für unbegrenzte Übersetzungen.",
     freeName: 'Gratis',
     proName: 'Yumo Pro',
     once: 'einmalig',
@@ -238,6 +258,7 @@ export const de: Dictionary = {
       'Hiragana- und Katakana-Tabelle',
       'Aussprache und Strichfolge-Übung',
       'Favoriten, Mitteilungen und Designs',
+      "{free} Übersetzungen pro Woche",
     ],
     pro: [
       'Alle Stufen, N5 bis N1 – alle {total} Wörter',
@@ -247,32 +268,49 @@ export const de: Dictionary = {
       'Das ganze Wörterbuch entdecken',
       'Widget-Farben, Transparenz und Textfarbe',
     ],
+    plus: {
+      name: "Pro+",
+      tag: "Übersetzer",
+      month: "/ Monat",
+      monthly: "monatlich",
+      yearly: "jährlich",
+      orYearly: "oder {price} im Jahr, zwei Monate geschenkt",
+      cancel: "Jederzeit kündbar in den Einstellungen deines Apple-Kontos.",
+      items: [
+        "Unbegrenzte Übersetzungen, in beide Richtungen (faire Nutzung)",
+        "Jeder Satz zerlegt, Wort für Wort",
+        "Tonlage, Beispiele und Ausprobieren",
+      ],
+      creditsLead: "Noch kein Abo? Credit-Pakete, die nie verfallen:",
+      credits: "{n} Credits",
+      each: "{price} pro Stück",
+    },
   },
   privacy: {
     eyebrow: 'Datenschutz',
-    titleLead: 'Sie sammelt',
-    titleAccent: 'nichts',
-    lede: 'Kein Konto, kein Profil, keine Werbung. Deine Wörter und dein Fortschritt verlassen nie dein Handy.',
+    titleLead: "Sie will",
+    titleAccent: "fast nichts",
+    lede: "Kein Profil, keine Werbung. Wörter, Widget und Üben funktionieren ohne Konto; nur der Übersetzer braucht eins.",
     claims: [
       {
-        title: 'Kein Konto',
-        body: 'Es gibt nichts, wofür du dich anmelden müsstest. Yumo hat keinen Login, kein Profil und keine Cloud-Synchronisierung.',
+        title: "Ein Konto nur zum Übersetzen",
+        body: "Anmeldung mit Apple oder Google, nur für den Übersetzer. Deine Gratis-Übersetzungen, dein Verlauf und deine Käufe hängen am Konto, und du kannst es jederzeit in den Einstellungen löschen.",
       },
       {
-        title: 'Kein Tracking',
-        body: 'Keine Nutzungsanalyse, keine Absturzberichte, keine Werbe-IDs. Nichts folgt dir von App zu App.',
+        title: "Dein Satz, sonst nichts",
+        body: "Sätze übersetzt Claude, die KI von Anthropic. Der Yumo-Server schickt ihr nur den Satz, nichts, was dich identifiziert.",
       },
       {
-        title: 'Nichts verlässt das Gerät',
-        body: 'Einstellungen, gespeicherte Wörter und Fortschritt liegen lokal. Wer die App löscht, löscht alles.',
+        title: "Kein Tracking",
+        body: "Keine Nutzungsanalyse, keine Absturzberichte, keine Werbe-IDs. Nichts verfolgt dich über Apps hinweg.",
       },
       {
-        title: 'Offline aus Prinzip',
-        body: 'Der gesamte Datensatz steckt in der App, Lernen funktioniert im Flugmodus also mit Absicht und nicht zufällig.',
+        title: "Ein Offline-Wörterbuch",
+        body: "Alle Wörter sind in der App und funktionieren im Flugmodus. Gespeicherte Wörter und Fortschritt bleiben auf deinem Handy.",
       },
     ],
     exceptionBefore:
-      'Drei Ausnahmen: Wenn du Yumo Pro kaufst, geht dein Kauf an Apple oder Google und an RevenueCat, das ihn prüft, damit du ihn später wiederherstellen kannst; auf dem iPhone laufen die optionalen „News & updates“-Mitteilungen über OneSignal, das den Push-Token deines Geräts erhält; und wenn du den Satz auf dem Sperrbildschirm (Yumo Pro) einschaltest, gehen deine Sprache, deine Zeitzone und deine Wort-Einstellungen an den Yumo-Server, damit er die Karte starten kann. Alles steht ausführlich in der ',
+      "Was sonst dein Handy verlässt: Ein Kauf von Yumo Pro, Pro+ oder Credits geht an Apple und an RevenueCat, das ihn prüft, damit du ihn wiederherstellen kannst; die optionalen Neuigkeiten-Mitteilungen laufen über OneSignal, das das Push-Token deines Geräts erhält; und der Satz auf dem Sperrbildschirm (Yumo Pro) schickt Sprache, Zeitzone und Wort-Einstellungen an den Yumo-Server. Alles steht ausführlich in der ",
     exceptionLink: 'Datenschutzerklärung',
     exceptionAfter: ' (auf Englisch).',
   },
@@ -283,7 +321,23 @@ export const de: Dictionary = {
     items: [
       {
         q: 'Was ist Yumo?',
-        a: 'Yumo ist eine App für japanischen Wortschatz auf iPhone und Android. Ihr Widget zeigt dir alle paar Stunden ein neues japanisches Wort auf dem Sperr- oder Home-Bildschirm, und alles funktioniert offline. Die Stufe N5 ist kostenlos; ein einmaliger Kauf von Yumo Pro für {price} schaltet alle {total} Wörter frei, von N5 bis N1.',
+        a: "Yumo ist eine App zum Japanischlernen für iPhone und Android. Ihr Widget zeigt dir alle paar Stunden ein neues japanisches Wort auf dem Sperr- oder Home-Bildschirm, und auf dem iPhone macht ihr Übersetzer aus jedem Satz natürliches Japanisch und erklärt ihn Wort für Wort. Die Stufe N5 und {free} Übersetzungen pro Woche sind kostenlos; ein einmaliger Kauf von Yumo Pro für {price} schaltet alle {total} Wörter frei, von N5 bis N1, und Pro+ macht die Übersetzungen unbegrenzt.",
+      },
+      {
+        q: "Wie funktioniert der Übersetzer?",
+        a: "Tippe oder sprich einen Satz auf Deutsch, Englisch, Französisch, Spanisch, Koreanisch oder Vietnamesisch, oder auf Japanisch, und Yumo gibt dir die Übersetzung mit Kanji, Kana und Romaji. Dann zerlegt es den Satz Wort für Wort, zeigt ihn in drei Tonlagen und gibt dir Beispiele zum Üben.",
+      },
+      {
+        q: "Brauche ich ein Konto?",
+        a: "Nur für den Übersetzer: eine kostenlose Anmeldung mit Apple oder Google, damit deine Gratis-Übersetzungen und dein Verlauf mitkommen. Wörter, Widget, Kana und Üben funktionieren ohne Konto.",
+      },
+      {
+        q: "Wie viele Übersetzungen sind kostenlos?",
+        a: "{free} pro Woche, zurückgesetzt am Montag. Mit Pro+ sind sie unbegrenzt, oder du kaufst Credit-Pakete, die nie verfallen.",
+      },
+      {
+        q: "Funktioniert Yumo weiterhin offline?",
+        a: "Ja. Wörterbuch, Widget, Kana und Üben funktionieren offline. Der Übersetzer und der Satz auf dem Sperrbildschirm brauchen eine Verbindung.",
       },
       {
         q: 'Kann ich Hiragana und Katakana lernen?',
@@ -299,7 +353,7 @@ export const de: Dictionary = {
       },
       {
         q: 'Ist Yumo Pro ein Abo?',
-        a: 'Nein. Es ist ein Einmalkauf, verknüpft mit deinem App-Store- oder Google-Play-Konto, und auf jedem Gerät wiederherstellbar, auf dem du angemeldet bist.',
+        a: "Nein. Es ist ein Einmalkauf, verknüpft mit deinem App-Store- oder Google-Play-Konto, und auf jedem Gerät wiederherstellbar, auf dem du angemeldet bist. Pro+, für unbegrenzte Übersetzungen, ist das einzige Abo und jederzeit kündbar.",
       },
       {
         q: 'Ich höre nichts, wenn ich auf den Lautsprecher tippe.',
@@ -340,10 +394,10 @@ export const de: Dictionary = {
       '© 2026 Yumo von SofDji. Strichfolge-Diagramme © KanjiVG (Ulrich Apel), CC BY-SA 4.0. Die französischen, deutschen und spanischen Übersetzungen enthalten Daten aus JMdict/EDICT (EDRDG), verwendet unter CC BY-SA 4.0.',
   },
   meta: {
-    title: 'Yumo — Japanische Vokabeln auf deinem Sperrbildschirm',
+    title: "Yumo — Japanisch-Übersetzer und Wort-Widget",
     description:
-      'Alle paar Stunden ein neues japanisches Wort auf dem Sperrbildschirm deines iPhone oder dem Android-Home-Bildschirm. 7.972 Wörter von JLPT N5 bis N1, Hiragana und Katakana, komplett offline.',
+      "Alle paar Stunden ein neues japanisches Wort auf dem Sperrbildschirm, und ein KI-Übersetzer, der jeden Satz Wort für Wort erklärt. Über 8.000 Wörter von N5 bis N1.",
     ogDescription:
-      'Alle paar Stunden ein neues japanisches Wort. 7.972 Wörter, komplett offline, kein Konto.',
+      "Alle paar Stunden ein neues japanisches Wort, und ein Übersetzer, der dir den Satz beibringt. Über 8.000 Wörter, N5 bis N1.",
   },
 };

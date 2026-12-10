@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { APP_CARD, cumulativeWords, LEVELS, LEVEL_COLORS, TOTAL_WORDS, WORD_COUNTS } from '../tokens';
+import { APP_CARD, cumulativeWords, LEVELS, LEVEL_COLORS, TOTAL_WORDS, TOTAL_WORDS_FLOOR, WORD_COUNTS } from '../tokens';
 
 describe('tokens', () => {
   it('lists levels from easiest to hardest', () => {
@@ -18,14 +18,15 @@ describe('tokens', () => {
 
   it('carries the real dataset counts', () => {
     expect(WORD_COUNTS).toEqual({
-      n5: 718, n4: 668, n3: 2139, n2: 1748, n1: 2699,
+      n5: 719, n4: 674, n3: 2148, n2: 1756, n1: 2794,
     });
   });
 
   it('totals to the full dataset', () => {
     const summed = LEVELS.reduce((n, l) => n + WORD_COUNTS[l], 0);
     expect(summed).toBe(TOTAL_WORDS);
-    expect(TOTAL_WORDS).toBe(7972);
+    expect(TOTAL_WORDS).toBe(8091);
+    expect(TOTAL_WORDS).toBeGreaterThanOrEqual(TOTAL_WORDS_FLOOR);
   });
 
   // The pricing strip counts up these steps as its level pills fill, so the

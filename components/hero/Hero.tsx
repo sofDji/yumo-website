@@ -3,7 +3,7 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import type { Dictionary, Locale } from '@/lib/i18n';
 import { DURATION, EASE } from '@/lib/motion';
-import { APP_STORE_RATING, STORY_MAKER_LIVE } from '@/lib/site';
+import { APP_STORE_RATING, STORY_MAKER_LIVE, TRANSLATOR_LIVE } from '@/lib/site';
 import { WordFan } from './WordFan';
 
 export function Hero({
@@ -36,13 +36,26 @@ export function Hero({
           <span>
             <b className="font-semibold text-ink">{APP_STORE_RATING}</b> {t.onStore}
           </span>
-          {STORY_MAKER_LIVE && (
+          {/* The newest feature takes the "New" line: the Translator once it
+              is out, the story maker before it. */}
+          {TRANSLATOR_LIVE ? (
             <>
               <span aria-hidden className="opacity-40">
                 —
               </span>
-              <span>{t.isNew}</span>
+              <a href="#translator" className="text-accent underline-offset-4 hover:underline">
+                {t.isNewTranslator} →
+              </a>
             </>
+          ) : (
+            STORY_MAKER_LIVE && (
+              <>
+                <span aria-hidden className="opacity-40">
+                  —
+                </span>
+                <span>{t.isNew}</span>
+              </>
+            )
           )}
         </motion.p>
 
@@ -58,7 +71,7 @@ export function Hero({
         </motion.h1>
 
         <motion.p {...enter(0.15)} className="mt-6 max-w-[38rem] text-[17px] leading-relaxed text-muted">
-          {STORY_MAKER_LIVE ? t.ledeWithShare : t.lede}
+          {TRANSLATOR_LIVE ? t.ledeTranslator : STORY_MAKER_LIVE ? t.ledeWithShare : t.lede}
         </motion.p>
       </div>
 

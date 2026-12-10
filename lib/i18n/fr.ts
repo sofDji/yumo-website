@@ -38,6 +38,8 @@ export const fr: Dictionary = {
     ledeWithShare: "Un nouveau mot japonais sur votre écran verrouillé toutes les quelques heures, avec une vraie phrase pour le voir en contexte. Entraînez-vous, écrivez-le et, maintenant, partagez-le.",
     onStore: "sur l’App Store",
     isNew: "Nouveau : partage des mots en story",
+    isNewTranslator: "Nouveau : le Traducteur",
+    ledeTranslator: "Un nouveau mot japonais sur votre écran verrouillé toutes les quelques heures, et maintenant un traducteur qui vous apprend la phrase, pas seulement la réponse.",
     rated: "Noté {rating} sur 5",
   },
   how: {
@@ -108,6 +110,24 @@ export const fr: Dictionary = {
       },
     ],
   },
+  translator: {
+    eyebrow: "Nouveau · Traducteur",
+    titleLead: "Votre interprète",
+    titleAccent: "de poche",
+    lede: "Écrivez ou dites une phrase dans votre langue et obtenez un japonais naturel, avec les kanji, les kana et le romaji. Puis voyez comment elle est construite, mot à mot. Ça marche aussi dans l'autre sens, du japonais vers votre langue.",
+    shots: [
+      { alt: "Une phrase traduite en japonais, avec sa lecture et son romaji", caption: "Votre phrase, en japonais naturel" },
+      { alt: "Un mot de la phrase expliqué : sa lecture, son sens et son rôle", caption: "Chaque mot : ce qu'il veut dire et pourquoi il est là" },
+      { alt: "La même phrase en japonais familier, poli et soutenu", caption: "Familier, poli ou soutenu" },
+    ],
+    cards: [
+      { title: "Mot à mot", body: "Touchez un mot pour voir son sens et son rôle dans la phrase. Un verbe est découpé en morceaux." },
+      { title: "Trois tons", body: "La même phrase en familier, poli ou soutenu, et quand utiliser chacun." },
+      { title: "Des exemples, puis Essayer", body: "Des phrases d'exemple à votre niveau pour chaque mot, puis écrivez la vôtre et recevez une chose à corriger." },
+    ],
+    free: "{n} traductions gratuites chaque semaine",
+    fine: "Connexion gratuite avec Apple ou Google · connexion internet nécessaire",
+  },
   features: {
     eyebrow: 'Fonctionnalités',
     titleLead: 'Petite application,',
@@ -138,7 +158,7 @@ export const fr: Dictionary = {
       {
         id: 'browse',
         title: 'Parcourez le dictionnaire',
-        body: '7 972 mots avec lectures et traductions. N5 en version gratuite, tous les niveaux avec Pro.',
+        body: 'Plus de 8 000 mots avec lectures et traductions. N5 en version gratuite, tous les niveaux avec Pro.',
       },
       {
         id: 'themes',
@@ -152,8 +172,8 @@ export const fr: Dictionary = {
       },
       {
         id: 'offline',
-        title: 'Entièrement hors ligne',
-        body: "Tout le jeu de données est embarqué dans l'application. Apprendre ne demande aucune connexion.",
+        title: "Un dictionnaire hors ligne",
+        body: "Tous les mots sont dans l'app : apprendre ne demande aucune connexion. Seul le Traducteur passe par internet.",
       },
     ],
   },
@@ -194,11 +214,11 @@ export const fr: Dictionary = {
       cta: 'Parcourir le vocabulaire N5',
     },
     blurbs: {
-      n5: 'Les 718 premiers mots. Tout est inclus dans la version gratuite.',
+      n5: 'Les 719 premiers mots. Tout est inclus dans la version gratuite.',
       n4: 'Les verbes et adjectifs du quotidien, ceux que vous entendrez vraiment.',
       n3: 'Le niveau charnière, et le plus grand saut de vocabulaire.',
       n2: 'Le japonais de la presse et du travail.',
-      n1: "La longue traîne — 2 699 mots que la plupart des cours n'atteignent jamais.",
+      n1: "La longue traîne — 2 794 mots que la plupart des cours n'atteignent jamais.",
     },
   },
   browse: {
@@ -225,9 +245,9 @@ export const fr: Dictionary = {
   },
   pricing: {
     eyebrow: 'Tarif',
-    titleLead: 'Un seul prix,',
-    titleAccent: 'à vie',
-    lede: "Yumo Pro est un achat unique. Pas d'abonnement, pas de renouvellement, aucun compte à résilier.",
+    titleLead: "Gratuit pour commencer,",
+    titleAccent: "à vous pour toujours",
+    lede: "Yumo Pro reste un achat unique, à vous pour toujours. Pro+ est le seul abonnement, et seulement pour des traductions illimitées.",
     freeName: 'Gratuit',
     proName: 'Yumo Pro',
     once: 'une fois',
@@ -238,6 +258,7 @@ export const fr: Dictionary = {
       'Tableau des hiragana et katakana',
       'Prononciation et tracé des traits',
       'Favoris, notifications et thèmes',
+      "{free} traductions par semaine",
     ],
     pro: [
       'Tous les niveaux, du N5 au N1 — les {total} mots',
@@ -247,32 +268,49 @@ export const fr: Dictionary = {
       'Le dictionnaire complet',
       'Couleurs, transparence et couleur du texte du widget',
     ],
+    plus: {
+      name: "Pro+",
+      tag: "Traducteur",
+      month: "/ mois",
+      monthly: "mensuel",
+      yearly: "annuel",
+      orYearly: "ou {price} par an, deux mois offerts",
+      cancel: "Résiliable à tout moment dans les réglages de votre compte Apple.",
+      items: [
+        "Traductions illimitées, dans les deux sens (usage raisonnable)",
+        "Chaque phrase décomposée, mot à mot",
+        "Ton, exemples et Essayer",
+      ],
+      creditsLead: "Pas prêt pour un abonnement ? Des packs de crédits qui n'expirent jamais :",
+      credits: "{n} crédits",
+      each: "{price} l'unité",
+    },
   },
   privacy: {
     eyebrow: 'Confidentialité',
-    titleLead: 'Elle ne collecte',
-    titleAccent: 'rien',
-    lede: "Aucun compte, aucun profil, aucune publicité. Vos mots et votre progression ne quittent jamais votre téléphone.",
+    titleLead: "Elle ne demande",
+    titleAccent: "presque rien",
+    lede: "Aucun profil, aucune publicité. Les mots, le widget et l'entraînement marchent sans compte ; seul le Traducteur en demande un.",
     claims: [
       {
-        title: 'Aucun compte',
-        body: "Il n'y a rien à créer. Yumo n'a ni connexion, ni profil, ni synchronisation dans le cloud.",
+        title: "Un compte seulement pour traduire",
+        body: "Connexion avec Apple ou Google, uniquement pour le Traducteur. Vos traductions gratuites, votre historique et vos achats suivent le compte, que vous pouvez supprimer à tout moment dans les Réglages.",
       },
       {
-        title: 'Aucun pistage',
-        body: "Aucune analyse d'usage, aucun rapport de plantage, aucun identifiant publicitaire. Rien ne vous suit d'une app à l'autre.",
+        title: "Votre phrase, rien d'autre",
+        body: "Les phrases sont traduites par Claude, l'IA d'Anthropic. Le serveur de Yumo ne lui envoie que la phrase, rien qui vous identifie.",
       },
       {
-        title: 'Rien ne quitte l’appareil',
-        body: "Réglages, mots enregistrés et progression sont stockés localement. Supprimer l'application supprime tout.",
+        title: "Aucun pistage",
+        body: "Aucune statistique d'usage, aucun rapport de plantage, aucun identifiant publicitaire. Rien ne vous suit d'une app à l'autre.",
       },
       {
-        title: 'Hors ligne par conception',
-        body: "Tout le jeu de données est embarqué dans l'application : apprendre fonctionne en mode avion, par choix de conception et non par hasard.",
+        title: "Un dictionnaire hors ligne",
+        body: "Tous les mots sont dans l'app et marchent en mode avion. Vos mots enregistrés et votre progression restent sur votre téléphone.",
       },
     ],
     exceptionBefore:
-      "Trois exceptions : l'achat de Yumo Pro transmet votre achat à Apple ou Google et à RevenueCat, qui le valide pour vous permettre de le restaurer ensuite ; sur iPhone, les notifications facultatives « News & updates » passent par OneSignal, qui reçoit le jeton de notification de votre appareil ; et si vous activez la phrase sur l'écran verrouillé (Yumo Pro), votre langue, votre fuseau horaire et vos réglages de mots sont envoyés au serveur de Yumo pour lancer la carte. Tout est détaillé dans la ",
+      "Ce qui quitte aussi votre téléphone : un achat de Yumo Pro, Pro+ ou de crédits passe par Apple et RevenueCat, qui le valide pour que vous puissiez le restaurer ; les notifications facultatives Nouveautés passent par OneSignal, qui reçoit le jeton de notification de votre appareil ; et la Phrase sur l'écran verrouillé (Yumo Pro) envoie votre langue, votre fuseau horaire et vos réglages de mots au serveur de Yumo. Tout est détaillé dans la ",
     exceptionLink: 'politique de confidentialité',
     exceptionAfter: ' (en anglais).',
   },
@@ -283,7 +321,23 @@ export const fr: Dictionary = {
     items: [
       {
         q: "Qu'est-ce que Yumo ?",
-        a: "Yumo est une application de vocabulaire japonais pour iPhone et Android. Son widget affiche un nouveau mot japonais sur votre écran de verrouillage ou d'accueil toutes les quelques heures, entièrement hors ligne. Le niveau N5 est gratuit ; un achat unique de {price} pour Yumo Pro débloque les {total} mots, du N5 au N1.",
+        a: "Yumo est une application pour apprendre le japonais, sur iPhone et Android. Son widget affiche un nouveau mot japonais sur votre écran verrouillé ou d'accueil toutes les quelques heures, et sur iPhone son Traducteur transforme n'importe quelle phrase en japonais naturel et l'explique mot à mot. Le niveau N5 et {free} traductions par semaine sont gratuits ; un achat unique de {price} pour Yumo Pro débloque les {total} mots, du N5 au N1, et Pro+ rend les traductions illimitées.",
+      },
+      {
+        q: "Comment marche le Traducteur ?",
+        a: "Écrivez ou dites une phrase en français, anglais, allemand, espagnol, coréen ou vietnamien, ou en japonais, et Yumo vous donne la traduction avec les kanji, les kana et le romaji. Puis il décompose la phrase mot à mot, la montre en trois tons et vous donne des exemples pour vous entraîner.",
+      },
+      {
+        q: "Faut-il un compte ?",
+        a: "Seulement pour le Traducteur : une connexion gratuite avec Apple ou Google, pour que vos traductions gratuites et votre historique vous suivent. Les mots, le widget, les kana et l'entraînement marchent sans compte.",
+      },
+      {
+        q: "Combien de traductions sont gratuites ?",
+        a: "{free} par semaine, remises à zéro le lundi. Pro+ les rend illimitées, ou vous pouvez acheter des packs de crédits qui n'expirent jamais.",
+      },
+      {
+        q: "Yumo marche-t-il toujours hors ligne ?",
+        a: "Oui. Le dictionnaire, le widget, les kana et l'entraînement marchent hors ligne. Le Traducteur et la Phrase sur l'écran verrouillé ont besoin d'une connexion.",
       },
       {
         q: 'Puis-je apprendre les hiragana et les katakana ?',
@@ -299,7 +353,7 @@ export const fr: Dictionary = {
       },
       {
         q: 'Yumo Pro est-il un abonnement ?',
-        a: "Non. C'est un achat unique lié à votre compte App Store ou Google Play, restaurable sur tous les appareils où vous êtes connecté.",
+        a: "Non. C'est un achat unique lié à votre compte App Store ou Google Play, restaurable sur tous les appareils où vous êtes connecté. Pro+, pour des traductions illimitées, est le seul abonnement, résiliable à tout moment.",
       },
       {
         q: "Je n'entends rien quand je touche le haut-parleur.",
@@ -340,10 +394,10 @@ export const fr: Dictionary = {
       '© 2026 Yumo par SofDji. Diagrammes d’ordre des traits © KanjiVG (Ulrich Apel), CC BY-SA 4.0. Les traductions française, allemande et espagnole intègrent des données de JMdict/EDICT (EDRDG), utilisées sous licence CC BY-SA 4.0.',
   },
   meta: {
-    title: 'Yumo — Vocabulaire japonais sur votre écran de verrouillage',
+    title: "Yumo — Traducteur japonais et widget de mots",
     description:
-      "Un nouveau mot japonais toutes les quelques heures, sur l'écran verrouillé de l'iPhone ou l'écran d'accueil Android. 7 972 mots du N5 au N1, les hiragana et katakana, hors ligne.",
+      "Un nouveau mot japonais sur votre écran verrouillé toutes les quelques heures, et un traducteur IA qui explique chaque phrase mot à mot. Plus de 8 000 mots du N5 au N1.",
     ogDescription:
-      'Un nouveau mot japonais toutes les quelques heures. 7 972 mots, entièrement hors ligne, sans compte.',
+      "Un nouveau mot japonais toutes les quelques heures, et un traducteur qui vous apprend la phrase. Plus de 8 000 mots, du N5 au N1.",
   },
 };

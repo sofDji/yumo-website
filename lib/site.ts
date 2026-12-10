@@ -69,6 +69,18 @@ export const PRO_PRICE = '8.99';
 export const PRO_PRICE_LABEL = '$8.99';
 export const PRICE_CURRENCY = 'USD';
 
+// The Translator, launched with app 1.4.1: its section, the "New" line in the
+// hero, Pro+ in the pricing and the account and AI lines in the privacy
+// section. Pro+ and credit prices come from data/prices/ through
+// lib/app-store-prices, like Yumo Pro's local price.
+export const TRANSLATOR_LIVE: boolean = true;
+
+/** Free translations a week without Pro+, reset on Monday. Same as the app. */
+export const FREE_TRANSLATIONS = 3;
+
+/** The credit packs on sale, in the order the app's paywall lists them. */
+export const CREDIT_PACKS = [10, 30, 100] as const;
+
 export type StoreState = 'coming-soon' | 'ios' | 'android' | 'live';
 
 // Derived from the listings rather than set by hand, so the site can never

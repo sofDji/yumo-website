@@ -10,8 +10,8 @@
 // bug in the first and misleading markup in the second.
 
 import { fill, numberFormat, type Dictionary, type Locale } from './i18n';
-import { PLAY_STORE_URL, PRO_PRICE_LABEL } from './site';
-import { TOTAL_WORDS } from './tokens';
+import { FREE_TRANSLATIONS, PLAY_STORE_URL, PRO_PRICE_LABEL } from './site';
+import { totalWordsLabel } from './tokens';
 
 export function faqItems(
   locale: Locale,
@@ -21,8 +21,9 @@ export function faqItems(
 ): Dictionary['faq']['items'] {
   const nf = numberFormat(locale);
   const values = {
-    total: nf.format(TOTAL_WORDS),
+    total: totalWordsLabel(nf),
     price,
+    free: String(FREE_TRANSLATIONS),
     playSoon: PLAY_STORE_URL === '' ? t.playSoon : '',
   };
   // Trimmed, because an emptied trailing placeholder leaves its space behind.

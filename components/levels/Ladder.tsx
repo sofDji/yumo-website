@@ -12,7 +12,7 @@ import { WORDS } from '@/lib/words';
 // in the word, which is the only reason to stop there.
 const DWELL = 2600;
 
-// Bars are scaled against the largest level, not against the 7,972 total: as a
+// Bars are scaled against the largest level, not against the 8,091 total: as a
 // share of the whole, every bar would sit between 8% and 34% and the reader
 // would be comparing five short stubs.
 const MAX = Math.max(...LEVELS.map((l) => WORD_COUNTS[l]));

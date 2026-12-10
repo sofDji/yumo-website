@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/Button';
 import { Section } from '@/components/layout/Section';
 import Link from 'next/link';
 import { fill, localePath, type Dictionary, type Locale } from '@/lib/i18n';
-import { LEVEL_COLORS, LEVELS, TOTAL_WORDS, WORD_COUNTS, type Level } from '@/lib/tokens';
+import { LEVEL_COLORS, LEVELS, totalWordsLabel, WORD_COUNTS, type Level } from '@/lib/tokens';
 
 export function JlptLadder({
   t,
@@ -29,7 +29,7 @@ export function JlptLadder({
           {t.titleLead} <span className="font-serif font-normal italic">{t.titleAccent}</span>
         </>
       }
-      lede={fill(t.lede, { total: nf.format(TOTAL_WORDS) })}
+      lede={fill(t.lede, { total: totalWordsLabel(nf) })}
     >
       <Ladder t={t} counts={counts} locale={locale} />
 

@@ -11,6 +11,7 @@
 // and review markup the page does not back up is the one structured-data
 // offence that reliably earns a manual action.
 
+import { STORE_PRICES } from './app-store-prices';
 import { faqItems } from './faq';
 import { LOCALE_TAG, localePath, type Dictionary, type Locale } from './i18n';
 import {
@@ -20,6 +21,7 @@ import {
   SOCIAL,
   SUPPORT_EMAIL,
   storeState,
+  TRANSLATOR_LIVE,
   storeUrls,
   type StoreState,
 } from './site';
@@ -117,7 +119,7 @@ function application(locale: Locale, t: Dictionary) {
     inLanguage: LOCALE_TAG[locale],
     publisher: { '@id': ORG_ID },
     isAccessibleForFree: true,
-    // Two tiers, matching the two cards the pricing section renders.
+    // The tiers the pricing section renders.
     offers: [
       {
         '@type': 'Offer',
@@ -135,6 +137,16 @@ function application(locale: Locale, t: Dictionary) {
         // the app, so it is stated in the markup as well as on the page.
         category: 'one-time purchase',
       },
+      // Pro+, the Translator's subscription, at its US price like the others.
+      ...(TRANSLATOR_LIVE
+        ? (['plusMonthly', 'plusYearly'] as const).map((product) => ({
+            '@type': 'Offer',
+            name: `${t.pricing.plus.name} (${t.pricing.plus[product === 'plusMonthly' ? 'monthly' : 'yearly']})`,
+            price: STORE_PRICES[product].US[1].toFixed(2),
+            priceCurrency: STORE_PRICES[product].US[0],
+            category: 'subscription',
+          }))
+        : []),
     ],
     featureList: t.features.items.map((item) => item.title),
     // The word count is the site's most citable hard fact, and it reaches the

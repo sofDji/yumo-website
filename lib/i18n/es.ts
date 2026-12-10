@@ -41,6 +41,8 @@ export const es: Dictionary = {
     ledeWithShare: "Una nueva palabra en japonés en tu pantalla de bloqueo cada pocas horas, con una frase real para verla en contexto. Practícala, escríbela y ahora compártela.",
     onStore: "en la App Store",
     isNew: "Novedad: comparte palabras en Stories",
+    isNewTranslator: "Nuevo: el Traductor",
+    ledeTranslator: "Una palabra japonesa nueva en tu pantalla de bloqueo cada pocas horas, y ahora un traductor que te enseña la frase, no solo la respuesta.",
     rated: "Valorada con {rating} de 5",
   },
   how: {
@@ -111,6 +113,24 @@ export const es: Dictionary = {
       },
     ],
   },
+  translator: {
+    eyebrow: "Nuevo · Traductor",
+    titleLead: "Tu intérprete",
+    titleAccent: "de bolsillo",
+    lede: "Escribe o di una frase en tu idioma y obtén japonés natural, con kanji, kana y romaji. Luego mira cómo está construida, palabra por palabra. También funciona al revés, del japonés a tu idioma.",
+    shots: [
+      { alt: "Una frase traducida al japonés, con su lectura y su romaji", caption: "Tu frase, en japonés natural" },
+      { alt: "Una palabra de la frase explicada: su lectura, su significado y su papel", caption: "Cada palabra: qué significa y por qué está ahí" },
+      { alt: "La misma frase en japonés informal, cortés y formal", caption: "Informal, cortés o formal" },
+    ],
+    cards: [
+      { title: "Palabra por palabra", body: "Toca una palabra para ver qué significa y qué hace en la frase. Un verbo se separa en sus partes." },
+      { title: "Tres tonos", body: "La misma frase informal, cortés o formal, y cuándo usar cada una." },
+      { title: "Ejemplos, y luego Pruébalo", body: "Frases de ejemplo a tu nivel para cada palabra, luego escribe la tuya y recibe una cosa que corregir." },
+    ],
+    free: "{n} traducciones gratis cada semana",
+    fine: "Inicio de sesión gratis con Apple o Google · necesita conexión a internet",
+  },
   features: {
     eyebrow: 'Funciones',
     titleLead: 'App pequeña,',
@@ -141,7 +161,7 @@ export const es: Dictionary = {
       {
         id: 'browse',
         title: 'Explora el diccionario',
-        body: '7972 palabras con lecturas y significados. N5 en la versión gratuita, todos los niveles con Pro.',
+        body: 'Más de 8000 palabras con lecturas y significados. N5 en la versión gratuita, todos los niveles con Pro.',
       },
       {
         id: 'themes',
@@ -155,8 +175,8 @@ export const es: Dictionary = {
       },
       {
         id: 'offline',
-        title: 'Totalmente sin conexión',
-        body: 'Todos los datos vienen dentro de la app. Aprender no necesita conexión.',
+        title: "Un diccionario sin conexión",
+        body: "Todas las palabras están dentro de la app, así que aprender no necesita conexión. Solo el Traductor va por internet.",
       },
     ],
   },
@@ -196,11 +216,11 @@ export const es: Dictionary = {
       cta: 'Ver el vocabulario N5',
     },
     blurbs: {
-      n5: 'Las primeras 718 palabras. Todo en la versión gratuita.',
+      n5: 'Las primeras 719 palabras. Todo en la versión gratuita.',
       n4: 'Verbos y adjetivos cotidianos que de verdad vas a oír.',
       n3: 'El nivel puente, y el mayor salto de vocabulario.',
       n2: 'El japonés de la prensa y del trabajo.',
-      n1: 'La recta final: 2699 palabras a las que la mayoría de cursos nunca llega.',
+      n1: 'La recta final: 2794 palabras a las que la mayoría de cursos nunca llega.',
     },
   },
   browse: {
@@ -227,9 +247,9 @@ export const es: Dictionary = {
   },
   pricing: {
     eyebrow: 'Precio',
-    titleLead: 'Un solo precio,',
-    titleAccent: 'para siempre',
-    lede: 'Yumo Pro es una compra única. Sin suscripción, sin renovaciones, sin cuenta que cancelar.',
+    titleLead: "Gratis para empezar,",
+    titleAccent: "tuyo para siempre",
+    lede: "Yumo Pro sigue siendo una compra única, tuya para siempre. Pro+ es la única suscripción, y solo para traducciones ilimitadas.",
     freeName: 'Gratis',
     proName: 'Yumo Pro',
     once: 'una vez',
@@ -240,6 +260,7 @@ export const es: Dictionary = {
       'Tabla de hiragana y katakana',
       'Pronunciación y práctica de trazos',
       'Favoritos, notificaciones y temas',
+      "{free} traducciones a la semana",
     ],
     pro: [
       'Todos los niveles, de N5 a N1: las {total} palabras',
@@ -249,32 +270,49 @@ export const es: Dictionary = {
       'Explora el diccionario completo',
       'Colores, transparencia y color de texto del widget',
     ],
+    plus: {
+      name: "Pro+",
+      tag: "Traductor",
+      month: "/ mes",
+      monthly: "mensual",
+      yearly: "anual",
+      orYearly: "o {price} al año, dos meses gratis",
+      cancel: "Cancela cuando quieras en los ajustes de tu cuenta de Apple.",
+      items: [
+        "Traducciones ilimitadas, en los dos sentidos (uso razonable)",
+        "Cada frase desglosada, palabra por palabra",
+        "Tono, ejemplos y Pruébalo",
+      ],
+      creditsLead: "¿Aún no quieres suscribirte? Paquetes de créditos que nunca caducan:",
+      credits: "{n} créditos",
+      each: "{price} cada uno",
+    },
   },
   privacy: {
     eyebrow: 'Privacidad',
-    titleLead: 'No recopila',
-    titleAccent: 'nada',
-    lede: 'Sin cuenta, sin perfil, sin publicidad. Tus palabras y tu progreso nunca salen de tu teléfono.',
+    titleLead: "No pide",
+    titleAccent: "casi nada",
+    lede: "Sin perfil, sin publicidad. Las palabras, el widget y la práctica funcionan sin cuenta; solo el Traductor necesita una.",
     claims: [
       {
-        title: 'Sin cuenta',
-        body: 'No hay nada en lo que registrarse. Yumo no tiene inicio de sesión, ni perfil, ni sincronización en la nube.',
+        title: "Una cuenta solo para traducir",
+        body: "Inicia sesión con Apple o Google, solo para el Traductor. Tus traducciones gratis, tu historial y tus compras van con la cuenta, y puedes borrarla cuando quieras en Ajustes.",
       },
       {
-        title: 'Sin rastreo',
-        body: 'Sin analíticas de uso, sin informes de errores, sin identificadores publicitarios. Nada te sigue de una app a otra.',
+        title: "Tu frase, nada más",
+        body: "Las frases las traduce Claude, la IA de Anthropic. El servidor de Yumo solo le envía la frase, nada que te identifique.",
       },
       {
-        title: 'Nada sale del dispositivo',
-        body: 'Los ajustes, las palabras guardadas y el progreso se guardan en local. Borrar la app lo borra todo.',
+        title: "Sin rastreo",
+        body: "Sin analíticas de uso, sin informes de errores, sin identificadores publicitarios. Nada te sigue de una app a otra.",
       },
       {
-        title: 'Sin conexión por diseño',
-        body: 'Todos los datos vienen dentro de la app, así que aprender funciona en modo avión por diseño y no por casualidad.',
+        title: "Un diccionario sin conexión",
+        body: "Todas las palabras están en la app y funcionan en modo avión. Tus palabras guardadas y tu progreso se quedan en tu teléfono.",
       },
     ],
     exceptionBefore:
-      'Tres excepciones: al comprar Yumo Pro, tu compra se envía a Apple o Google y a RevenueCat, que la valida para que puedas restaurarla más adelante; en iPhone, las notificaciones opcionales «News & updates» pasan por OneSignal, que recibe el token de notificaciones de tu dispositivo; y si activas la frase en la pantalla de bloqueo (Yumo Pro), tu idioma, tu zona horaria y tus ajustes de palabras se envían al servidor de Yumo para que pueda iniciar la tarjeta. Las tres se describen en detalle en la ',
+      "Lo que más sale de tu teléfono: comprar Yumo Pro, Pro+ o créditos pasa por Apple y por RevenueCat, que valida la compra para que puedas restaurarla; las notificaciones opcionales de Novedades pasan por OneSignal, que recibe el token de notificaciones de tu dispositivo; y la Frase en la pantalla de bloqueo (Yumo Pro) envía tu idioma, tu zona horaria y tus ajustes de palabras al servidor de Yumo. Todo se explica en detalle en la ",
     exceptionLink: 'política de privacidad',
     exceptionAfter: ' (en inglés).',
   },
@@ -285,7 +323,23 @@ export const es: Dictionary = {
     items: [
       {
         q: '¿Qué es Yumo?',
-        a: 'Yumo es una app de vocabulario japonés para iPhone y Android. Su widget pone una palabra japonesa nueva en tu pantalla de bloqueo o de inicio cada pocas horas, y todo funciona sin conexión. El nivel N5 es gratis; una compra única de Yumo Pro por {price} desbloquea las {total} palabras, de N5 a N1.',
+        a: "Yumo es una app para aprender japonés en iPhone y Android. Su widget pone una palabra japonesa nueva en tu pantalla de bloqueo o de inicio cada pocas horas, y en iPhone su Traductor convierte cualquier frase en japonés natural y la explica palabra por palabra. El nivel N5 y {free} traducciones a la semana son gratis; una compra única de Yumo Pro por {price} desbloquea las {total} palabras, del N5 al N1, y Pro+ hace las traducciones ilimitadas.",
+      },
+      {
+        q: "¿Cómo funciona el Traductor?",
+        a: "Escribe o di una frase en español, inglés, francés, alemán, coreano o vietnamita, o en japonés, y Yumo te da la traducción con kanji, kana y romaji. Luego desglosa la frase palabra por palabra, te la muestra en tres tonos y te da ejemplos para practicar.",
+      },
+      {
+        q: "¿Necesito una cuenta?",
+        a: "Solo para el Traductor: un inicio de sesión gratis con Apple o Google, para que tus traducciones gratis y tu historial te sigan. Las palabras, el widget, los kana y la práctica funcionan sin cuenta.",
+      },
+      {
+        q: "¿Cuántas traducciones son gratis?",
+        a: "{free} a la semana, que se reinician el lunes. Con Pro+ son ilimitadas, o puedes comprar paquetes de créditos que nunca caducan.",
+      },
+      {
+        q: "¿Yumo sigue funcionando sin conexión?",
+        a: "Sí. El diccionario, el widget, los kana y la práctica funcionan sin conexión. El Traductor y la Frase en la pantalla de bloqueo necesitan conexión.",
       },
       {
         q: '¿Puedo aprender hiragana y katakana?',
@@ -301,7 +355,7 @@ export const es: Dictionary = {
       },
       {
         q: '¿Yumo Pro es una suscripción?',
-        a: 'No. Es una compra única vinculada a tu cuenta del App Store o de Google Play, y puedes restaurarla en cualquier dispositivo en el que inicies sesión.',
+        a: "No. Es una compra única vinculada a tu cuenta del App Store o de Google Play, y puedes restaurarla en cualquier dispositivo en el que inicies sesión. Pro+, para traducciones ilimitadas, es la única suscripción y puedes cancelarla cuando quieras.",
       },
       {
         q: 'No oigo nada al tocar el altavoz.',
@@ -342,10 +396,10 @@ export const es: Dictionary = {
       '© 2026 Yumo por SofDji. Diagramas de orden de trazos © KanjiVG (Ulrich Apel), CC BY-SA 4.0. Las traducciones al francés, alemán y español incluyen datos de JMdict/EDICT (EDRDG), usados bajo licencia CC BY-SA 4.0.',
   },
   meta: {
-    title: 'Yumo — Vocabulario japonés en tu pantalla de bloqueo',
+    title: "Yumo — Traductor de japonés y widget de palabras",
     description:
-      'Una palabra japonesa nueva en la pantalla de bloqueo del iPhone o la pantalla de inicio de Android cada pocas horas. 7972 palabras del JLPT N5 al N1, hiragana y katakana, sin conexión.',
+      "Una palabra japonesa nueva en tu pantalla de bloqueo cada pocas horas, y un traductor con IA que explica cada frase palabra por palabra. Más de 8000 palabras del N5 al N1.",
     ogDescription:
-      'Una palabra japonesa nueva cada pocas horas. 7972 palabras, sin conexión, sin cuentas.',
+      "Una palabra japonesa nueva cada pocas horas, y un traductor que te enseña la frase. Más de 8000 palabras, del N5 al N1.",
   },
 };

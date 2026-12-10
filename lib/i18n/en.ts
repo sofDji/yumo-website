@@ -43,6 +43,9 @@ export const en = {
     ledeWithShare: "A new Japanese word on your Lock Screen every few hours, with a real sentence to see it in. Practise it, write it, and now share it.",
     onStore: "on the App Store",
     isNew: "New: share words as Stories",
+    /** Replaces isNew while TRANSLATOR_LIVE; links to the Translator section. */
+    isNewTranslator: "New: the Translator",
+    ledeTranslator: "A new Japanese word on your Lock Screen every few hours, and now a translator that teaches you the sentence, not just the answer.",
     rated: "Rated {rating} out of 5",
   },
   how: {
@@ -113,6 +116,26 @@ export const en = {
       },
     ],
   },
+  // The Translator (app 1.4.1). Every claim here is from the app's
+  // yumo-translatooooor branch and its 1.4.1 App Store listing.
+  translator: {
+    eyebrow: 'New · Translator',
+    titleLead: 'Your pocket',
+    titleAccent: 'interpreter',
+    lede: 'Type or say a sentence in your language and get natural Japanese, with kanji, kana and romaji. Then see how it is built, word by word. It works the other way too, from Japanese into your language.',
+    shots: [
+      { alt: 'A sentence translated into Japanese, with its reading and romaji', caption: 'Your sentence, in natural Japanese' },
+      { alt: 'One word of the sentence explained: its reading, its meaning and its role', caption: 'Every word: what it means and why it is there' },
+      { alt: 'The same sentence in casual, polite and formal Japanese', caption: 'Casual, polite or formal' },
+    ],
+    cards: [
+      { title: 'Word by word', body: 'Tap any word to see what it means and what it does in the sentence. A verb is split into its pieces.' },
+      { title: 'Three tones', body: 'The same sentence casual, polite or formal, and when to use each one.' },
+      { title: 'Examples, then Try it', body: 'Example sentences at your level for any word, then write your own and get one thing to fix.' },
+    ],
+    free: '{n} free translations every week',
+    fine: 'Free sign-in with Apple or Google · needs an internet connection',
+  },
   features: {
     eyebrow: 'Features',
     titleLead: 'Small app,',
@@ -143,7 +166,7 @@ export const en = {
       {
         id: 'browse',
         title: 'Browse the dictionary',
-        body: '7,972 words with readings and meanings. N5 on the free tier, every level with Pro.',
+        body: '8,000+ words with readings and meanings. N5 on the free tier, every level with Pro.',
       },
       {
         id: 'themes',
@@ -157,8 +180,8 @@ export const en = {
       },
       {
         id: 'offline',
-        title: 'Completely offline',
-        body: 'The whole dataset ships inside the app. Learning needs no connection.',
+        title: 'An offline dictionary',
+        body: 'Every word ships inside the app, so learning needs no connection. Only the Translator goes online.',
       },
     ],
   },
@@ -198,11 +221,11 @@ export const en = {
       cta: 'Browse N5 vocabulary',
     },
     blurbs: {
-      n5: 'The first 718 words. Everything on the free tier.',
+      n5: 'The first 719 words. Everything on the free tier.',
       n4: 'Everyday verbs and adjectives you will actually hear.',
       n3: 'The bridge level, and the largest jump in vocabulary.',
       n2: 'Newspaper and workplace Japanese.',
-      n1: 'The long tail — 2,699 words most courses never reach.',
+      n1: 'The long tail — 2,794 words most courses never reach.',
     },
   },
   browse: {
@@ -229,9 +252,9 @@ export const en = {
   },
   pricing: {
     eyebrow: 'Pricing',
-    titleLead: 'One price,',
-    titleAccent: 'forever',
-    lede: 'Yumo Pro is a single purchase. No subscription, no renewal, no account to cancel.',
+    titleLead: 'Free to start,',
+    titleAccent: 'yours to keep',
+    lede: 'Yumo Pro is still a single purchase, yours forever. Pro+ is the only subscription, and only for unlimited translations.',
     freeName: 'Free',
     proName: 'Yumo Pro',
     once: 'once',
@@ -242,6 +265,7 @@ export const en = {
       'Hiragana and katakana chart',
       'Pronunciation and stroke practice',
       'Favourites, notifications and themes',
+      '{free} translations every week',
     ],
     pro: [
       'Every level, N5 to N1 — all {total} words',
@@ -251,32 +275,49 @@ export const en = {
       'Browse the full dictionary',
       'Widget colours, transparency and text colour',
     ],
+    plus: {
+      name: 'Pro+',
+      tag: 'Translator',
+      month: '/ month',
+      monthly: 'monthly',
+      yearly: 'yearly',
+      orYearly: 'or {price} a year, two months free',
+      cancel: 'Cancel anytime in your Apple account settings.',
+      items: [
+        'Unlimited translations, both ways (fair use)',
+        'Every sentence broken down, word by word',
+        'Tone, examples and Try it',
+      ],
+      creditsLead: 'Not ready to subscribe? Credit packs that never expire:',
+      credits: '{n} credits',
+      each: '{price} each',
+    },
   },
   privacy: {
     eyebrow: 'Privacy',
-    titleLead: 'It collects',
-    titleAccent: 'nothing',
-    lede: 'No account, no profile, no advertising. Your words and progress never leave your phone.',
+    titleLead: 'It asks for',
+    titleAccent: 'almost nothing',
+    lede: 'No profile, no advertising. The words, the widget and practice work with no account; only the Translator needs one.',
     claims: [
       {
-        title: 'No account',
-        body: 'There is nothing to sign up for. Yumo has no login, no profile and no cloud sync.',
+        title: 'An account only to translate',
+        body: 'Sign in with Apple or Google for the Translator alone. Your free translations, history and purchases follow the account, and you can delete it at any time in Settings.',
+      },
+      {
+        title: 'Your sentence, nothing else',
+        body: 'Sentences are translated by Claude, the AI made by Anthropic. Yumo’s server sends it the sentence alone, nothing that identifies you.',
       },
       {
         title: 'No tracking',
         body: 'No usage analytics, no crash reporting, no advertising identifiers. Nothing follows you across apps.',
       },
       {
-        title: 'Nothing leaves the device',
-        body: 'Settings, saved words and progress are stored locally. Deleting the app deletes all of it.',
-      },
-      {
-        title: 'Offline by design',
-        body: 'The whole dataset ships inside the app, so learning works in aeroplane mode by design rather than by accident.',
+        title: 'An offline dictionary',
+        body: 'Every word ships inside the app and works in aeroplane mode. Your saved words and progress stay on your phone.',
       },
     ],
     exceptionBefore:
-      'Three exceptions: buying Yumo Pro sends your purchase to Apple or Google and to RevenueCat, which validates it so you can restore it later; on iPhone, the optional News & updates notifications go through OneSignal, which receives your device’s push token; and if you turn on Sentence on the Lock Screen (Yumo Pro), your language, time zone and word settings go to Yumo’s server so it can start the card. All three are described in full in the ',
+      'What else leaves your phone: buying Yumo Pro, Pro+ or credits goes to Apple and to RevenueCat, which validates it so you can restore it later; the optional News & updates notifications go through OneSignal, which receives your device’s push token; and Sentence on the Lock Screen (Yumo Pro) sends your language, time zone and word settings to Yumo’s server. All of it is described in full in the ',
     exceptionLink: 'privacy policy',
     exceptionAfter: '.',
   },
@@ -292,7 +333,23 @@ export const en = {
       // product in a definition, and "Yumo" reads as a typo for similar names.
       {
         q: 'What is Yumo?',
-        a: 'Yumo is a Japanese vocabulary app for iPhone and Android. Its widget puts a new Japanese word on your Lock Screen or Home Screen every few hours, and everything works offline. The N5 level is free; a one-time {price} Yumo Pro purchase unlocks all {total} words, N5 to N1.',
+        a: 'Yumo is a Japanese learning app for iPhone and Android. Its widget puts a new Japanese word on your Lock Screen or Home Screen every few hours, and on iPhone its Translator turns any sentence into natural Japanese and explains it word by word. The N5 level and {free} translations a week are free; a one-time {price} Yumo Pro purchase unlocks all {total} words, N5 to N1, and Pro+ makes translations unlimited.',
+      },
+      {
+        q: 'How does the Translator work?',
+        a: 'Type or say a sentence in English, French, German, Spanish, Korean or Vietnamese, or in Japanese, and Yumo gives you the translation with kanji, kana and romaji. Then it breaks the sentence down word by word, shows it in three tones and gives you examples to practise with.',
+      },
+      {
+        q: 'Do I need an account?',
+        a: 'Only for the Translator: a free sign-in with Apple or Google, so your free translations and history follow you. The words, the widget, the kana and practice work with no account.',
+      },
+      {
+        q: 'How many translations are free?',
+        a: '{free} every week, reset on Monday. Pro+ makes them unlimited, or you can buy credit packs that never expire.',
+      },
+      {
+        q: 'Does Yumo still work offline?',
+        a: 'Yes. The dictionary, the widget, the kana and practice all work offline. The Translator and the Sentence on the Lock Screen need a connection.',
       },
       {
         q: 'Can I learn hiragana and katakana?',
@@ -308,7 +365,7 @@ export const en = {
       },
       {
         q: 'Is Yumo Pro a subscription?',
-        a: 'No. It is a single purchase tied to your App Store or Google Play account, restorable on any device you sign into.',
+        a: 'No. It is a single purchase tied to your App Store or Google Play account, restorable on any device you sign into. Pro+, for unlimited translations, is the only subscription, and you can cancel it at any time.',
       },
       {
         q: 'I hear nothing when I tap the speaker.',
@@ -351,11 +408,11 @@ export const en = {
       '© 2026 Yumo by SofDji. Stroke order diagrams © KanjiVG (Ulrich Apel), CC BY-SA 4.0. French, German and Spanish translations include data from JMdict/EDICT (EDRDG), used under CC BY-SA 4.0.',
   },
   meta: {
-    title: 'Yumo — Japanese vocabulary widget for your Lock Screen',
+    title: 'Yumo — Japanese translator and Lock Screen word widget',
     description:
-      'A new Japanese word on your iPhone Lock Screen or Android home screen every few hours. 7,972 words from JLPT N5 to N1, a hiragana and katakana chart, fully offline, no account.',
+      'A new Japanese word on your Lock Screen every few hours, and an AI translator that explains any sentence word by word. 8,000+ words from JLPT N5 to N1, an offline dictionary.',
     ogDescription:
-      'A new Japanese word every few hours. 7,972 words, fully offline, no accounts.',
+      'A new Japanese word every few hours, and a translator that teaches you the sentence. 8,000+ words, JLPT N5 to N1.',
   },
 };
 

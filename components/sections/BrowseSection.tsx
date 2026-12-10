@@ -3,7 +3,7 @@ import { Reveal } from '@/components/layout/Reveal';
 import { Section } from '@/components/layout/Section';
 import { fill, type Dictionary, type Locale } from '@/lib/i18n';
 import { sampleByLevel } from '@/lib/select-words';
-import { LEVELS, TOTAL_WORDS, WORD_COUNTS } from '@/lib/tokens';
+import { LEVELS, totalWordsLabel, WORD_COUNTS } from '@/lib/tokens';
 import { WORDS } from '@/lib/words';
 
 // One word per level, five rows. The illustration only needs to say that you
@@ -23,7 +23,7 @@ export function BrowseSection({
   nf: Intl.NumberFormat;
 }) {
   // Both counts go to every point; `fill` ignores the one a point does not use.
-  const counts = { total: nf.format(TOTAL_WORDS), n5: nf.format(WORD_COUNTS.n5) };
+  const counts = { total: totalWordsLabel(nf), n5: nf.format(WORD_COUNTS.n5) };
 
   return (
     <Section

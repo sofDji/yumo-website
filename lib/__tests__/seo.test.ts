@@ -8,11 +8,12 @@ import { N5_WORDS } from '../jlpt/n5';
 import { faqItems } from '../faq';
 import { SHARE_IMAGES, appBannerMetadata, shareMetadata } from '../metadata';
 import { ROUTES } from '../routes';
-import { TOTAL_WORDS, WORD_COUNTS } from '../tokens';
+import { totalWordsLabel, WORD_COUNTS } from '../tokens';
 import { homeGraph, jlptGraph, pageGraph } from '../schema';
 import { fill, numberFormat } from '../i18n';
 import { N5_COPY, PREVIEW_COPY } from '../jlpt/copy';
 import { LEVEL_LISTS } from '../jlpt/levels';
+import { STORE_PRICES } from '../app-store-prices';
 import {
   APP_STORE_ID,
   APP_STORE_URL,
@@ -223,7 +224,7 @@ describe('home JSON-LD', () => {
       // the grammar attaches to it.
       expect(text.startsWith('Yumo')).toBe(true);
       expect(text).toContain(PRO_PRICE_LABEL);
-      expect(text).toContain(new Intl.NumberFormat(LOCALE_TAG[locale]).format(TOTAL_WORDS));
+      expect(text).toContain(totalWordsLabel(new Intl.NumberFormat(LOCALE_TAG[locale])));
     }
   });
 
@@ -317,6 +318,38 @@ describe('share cards', () => {
     // the number on the card is typed out; this is what catches it drifting.
     const script = readFileSync('scripts/build-og.mjs', 'utf8');
     expect(script).toContain(`All ${N5_WORDS.length} words`);
+  });
+});
+
+describe('the Translator (app 1.4.1)', () => {
+  it('quotes Pro+ in the markup at the US storefront price', () => {
+    const offers = ofType(homeGraph('en', getDictionary('en')), 'MobileApplication').offers as Node[];
+    const subs = offers.filter((o) => o.category === 'subscription');
+    expect(subs.map((o) => o.price)).toEqual(['4.99', '49.90']);
+    expect(subs.every((o) => o.priceCurrency === 'USD')).toBe(true);
+  });
+
+  it('reads Pro+ and the credit packs for every storefront Yumo Pro has', () => {
+    const countries = Object.keys(STORE_PRICES.pro).sort();
+    for (const product of Object.keys(STORE_PRICES) as (keyof typeof STORE_PRICES)[]) {
+      expect(Object.keys(STORE_PRICES[product]).sort(), product).toEqual(countries);
+    }
+    expect(STORE_PRICES.plusMonthly.FR).toEqual(['EUR', 5.99]);
+    expect(STORE_PRICES.plusYearly.FR).toEqual(['EUR', 59.9]);
+    expect(STORE_PRICES.credits10.FR).toEqual(['EUR', 1.49]);
+  });
+
+  it('no longer promises what the Translator made untrue', () => {
+    // An account, an online service and a subscription now exist; a page
+    // still saying otherwise contradicts the app and its App Store listing.
+    for (const locale of LOCALES) {
+      const dict = getDictionary(locale);
+      const meta = `${dict.meta.description} ${dict.meta.ogDescription}`.toLowerCase();
+      for (const claim of ['no account', 'fully offline', 'sans compte', 'kein konto', 'sin cuenta', '계정 없음', 'không cần tài khoản']) {
+        expect(meta, `${locale} meta`).not.toContain(claim);
+      }
+      expect(dict.privacy.claims).toHaveLength(4);
+    }
   });
 });
 

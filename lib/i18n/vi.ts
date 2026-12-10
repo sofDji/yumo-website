@@ -40,6 +40,8 @@ export const vi: Dictionary = {
     ledeWithShare: "Vài giờ lại có một từ tiếng Nhật mới trên màn hình khóa, kèm một câu thật để thấy cách dùng. Luyện tập, tập viết và giờ còn chia sẻ được nữa.",
     onStore: "trên App Store",
     isNew: "Mới: chia sẻ từ thành Story",
+    isNewTranslator: "Mới: Trình dịch",
+    ledeTranslator: "Cứ vài giờ một từ tiếng Nhật mới trên màn hình khóa, và giờ còn có trình dịch dạy bạn cả câu, chứ không chỉ đưa ra đáp án.",
     rated: "Được đánh giá {rating} trên 5",
   },
   how: {
@@ -110,6 +112,24 @@ export const vi: Dictionary = {
       },
     ],
   },
+  translator: {
+    eyebrow: "Mới · Trình dịch",
+    titleLead: "Phiên dịch viên",
+    titleAccent: "bỏ túi",
+    lede: "Gõ hoặc nói một câu bằng ngôn ngữ của bạn và nhận tiếng Nhật tự nhiên, kèm kanji, kana và romaji. Rồi xem câu được ghép lại thế nào, từng từ một. Chiều ngược lại cũng được, từ tiếng Nhật sang ngôn ngữ của bạn.",
+    shots: [
+      { alt: "Một câu được dịch sang tiếng Nhật, kèm cách đọc và romaji", caption: "Câu của bạn, bằng tiếng Nhật tự nhiên" },
+      { alt: "Một từ trong câu được giải thích: cách đọc, nghĩa và vai trò", caption: "Từng từ: nghĩa là gì và vì sao ở đó" },
+      { alt: "Cùng một câu ở dạng thân mật, lịch sự và trang trọng", caption: "Thân mật, lịch sự hay trang trọng" },
+    ],
+    cards: [
+      { title: "Từng từ một", body: "Chạm vào một từ để xem nghĩa và vai trò của nó trong câu. Động từ được tách thành từng phần." },
+      { title: "Ba sắc thái", body: "Cùng một câu ở dạng thân mật, lịch sự hay trang trọng, và khi nào nên dùng." },
+      { title: "Ví dụ, rồi Thử viết", body: "Câu ví dụ đúng trình độ cho từng từ, rồi tự viết câu của bạn và nhận một điểm cần sửa." },
+    ],
+    free: "{n} lượt dịch miễn phí mỗi tuần",
+    fine: "Đăng nhập miễn phí bằng Apple hoặc Google · cần kết nối mạng",
+  },
   features: {
     eyebrow: 'Tính năng',
     titleLead: 'Ứng dụng nhỏ,',
@@ -140,7 +160,7 @@ export const vi: Dictionary = {
       {
         id: 'browse',
         title: 'Tra cứu từ điển',
-        body: '7.972 từ với cách đọc và nghĩa. N5 với bản miễn phí, mọi cấp độ với bản Pro.',
+        body: 'Hơn 8.000 từ với cách đọc và nghĩa. N5 với bản miễn phí, mọi cấp độ với bản Pro.',
       },
       {
         id: 'themes',
@@ -154,8 +174,8 @@ export const vi: Dictionary = {
       },
       {
         id: 'offline',
-        title: 'Hoàn toàn không cần mạng',
-        body: 'Toàn bộ dữ liệu nằm sẵn trong ứng dụng. Việc học không cần kết nối.',
+        title: "Từ điển ngoại tuyến",
+        body: "Mọi từ đều nằm sẵn trong app, nên học không cần mạng. Chỉ Trình dịch mới cần kết nối.",
       },
     ],
   },
@@ -194,11 +214,11 @@ export const vi: Dictionary = {
       cta: 'Xem từ vựng N5',
     },
     blurbs: {
-      n5: '718 từ đầu tiên. Tất cả đều có trong bản miễn phí.',
+      n5: '719 từ đầu tiên. Tất cả đều có trong bản miễn phí.',
       n4: 'Động từ và tính từ hằng ngày mà bạn thật sự sẽ nghe thấy.',
       n3: 'Cấp độ cầu nối, và là bước nhảy từ vựng lớn nhất.',
       n2: 'Tiếng Nhật của báo chí và nơi làm việc.',
-      n1: 'Phần đuôi dài: 2.699 từ mà hầu hết các khóa học không bao giờ chạm tới.',
+      n1: 'Phần đuôi dài: 2.794 từ mà hầu hết các khóa học không bao giờ chạm tới.',
     },
   },
   browse: {
@@ -225,9 +245,9 @@ export const vi: Dictionary = {
   },
   pricing: {
     eyebrow: 'Giá',
-    titleLead: 'Một mức giá,',
-    titleAccent: 'dùng mãi mãi',
-    lede: 'Yumo Pro chỉ trả một lần. Không thuê bao, không gia hạn, không có tài khoản nào phải hủy.',
+    titleLead: "Bắt đầu miễn phí,",
+    titleAccent: "mua một lần dùng mãi",
+    lede: "Yumo Pro vẫn là mua một lần, của bạn mãi mãi. Pro+ là gói đăng ký duy nhất, chỉ để dịch không giới hạn.",
     freeName: 'Miễn phí',
     proName: 'Yumo Pro',
     once: 'một lần',
@@ -238,6 +258,7 @@ export const vi: Dictionary = {
       'Bảng hiragana và katakana',
       'Phát âm và luyện viết theo nét',
       'Yêu thích, thông báo và giao diện',
+      "{free} lượt dịch mỗi tuần",
     ],
     pro: [
       'Mọi cấp độ từ N5 đến N1: toàn bộ {total} từ',
@@ -247,32 +268,49 @@ export const vi: Dictionary = {
       'Tra cứu toàn bộ từ điển',
       'Màu tiện ích, độ trong suốt và màu chữ',
     ],
+    plus: {
+      name: "Pro+",
+      tag: "Trình dịch",
+      month: "/ tháng",
+      monthly: "theo tháng",
+      yearly: "theo năm",
+      orYearly: "hoặc {price} mỗi năm, tặng hai tháng",
+      cancel: "Hủy bất cứ lúc nào trong cài đặt tài khoản Apple.",
+      items: [
+        "Dịch không giới hạn, cả hai chiều (sử dụng hợp lý)",
+        "Mọi câu được phân tích từng từ",
+        "Sắc thái, ví dụ và Thử viết",
+      ],
+      creditsLead: "Chưa muốn đăng ký? Gói lượt dịch không bao giờ hết hạn:",
+      credits: "{n} lượt",
+      each: "{price} mỗi lượt",
+    },
   },
   privacy: {
     eyebrow: 'Quyền riêng tư',
-    titleLead: 'Không thu thập',
-    titleAccent: 'gì cả',
-    lede: 'Không tài khoản, không hồ sơ, không quảng cáo. Từ và tiến độ của bạn không bao giờ rời khỏi điện thoại.',
+    titleLead: "Gần như",
+    titleAccent: "không cần gì",
+    lede: "Không hồ sơ, không quảng cáo. Từ vựng, tiện ích và luyện tập dùng được không cần tài khoản; chỉ Trình dịch mới cần.",
     claims: [
       {
-        title: 'Không tài khoản',
-        body: 'Không có gì để đăng ký. Yumo không có đăng nhập, không có hồ sơ và không đồng bộ đám mây.',
+        title: "Tài khoản chỉ để dịch",
+        body: "Đăng nhập bằng Apple hoặc Google, chỉ dành cho Trình dịch. Lượt dịch miễn phí, lịch sử và giao dịch mua đi theo tài khoản, và bạn có thể xóa tài khoản bất cứ lúc nào trong Cài đặt.",
       },
       {
-        title: 'Không theo dõi',
-        body: 'Không phân tích sử dụng, không báo cáo lỗi, không mã quảng cáo. Không có gì theo bạn qua các ứng dụng khác.',
+        title: "Chỉ câu của bạn, không gì khác",
+        body: "Câu được dịch bởi Claude, AI của Anthropic. Máy chủ Yumo chỉ gửi câu đó, không gửi gì để nhận ra bạn.",
       },
       {
-        title: 'Không có gì rời khỏi máy',
-        body: 'Cài đặt, từ đã lưu và tiến độ đều nằm trên máy. Xóa ứng dụng là xóa hết.',
+        title: "Không theo dõi",
+        body: "Không phân tích sử dụng, không báo cáo lỗi, không mã quảng cáo. Không gì theo bạn từ app này sang app khác.",
       },
       {
-        title: 'Không cần mạng ngay từ thiết kế',
-        body: 'Toàn bộ dữ liệu nằm sẵn trong ứng dụng, nên việc học chạy được ở chế độ máy bay là do thiết kế chứ không phải tình cờ.',
+        title: "Từ điển ngoại tuyến",
+        body: "Mọi từ đều nằm trong app và dùng được ở chế độ máy bay. Từ đã lưu và tiến độ của bạn ở lại trên điện thoại.",
       },
     ],
     exceptionBefore:
-      'Có ba ngoại lệ: khi mua Yumo Pro, giao dịch được gửi đến Apple hoặc Google và RevenueCat, bên xác nhận giao dịch để bạn có thể khôi phục sau này; trên iPhone, thông báo tùy chọn News & updates đi qua OneSignal, bên nhận mã thông báo đẩy của máy bạn; và nếu bạn bật Câu ví dụ trên màn hình khóa (Yumo Pro), ngôn ngữ, múi giờ và cài đặt từ của bạn được gửi đến máy chủ của Yumo để bắt đầu thẻ. Cả ba đều được mô tả đầy đủ trong ',
+      "Những gì khác rời khỏi điện thoại của bạn: mua Yumo Pro, Pro+ hoặc lượt dịch đi qua Apple và RevenueCat, nơi xác nhận giao dịch để bạn khôi phục sau này; thông báo Tin mới (không bắt buộc) đi qua OneSignal, nơi nhận mã thông báo đẩy của thiết bị; và Câu trên màn hình khóa (Yumo Pro) gửi ngôn ngữ, múi giờ và cài đặt từ của bạn tới máy chủ Yumo. Tất cả được mô tả đầy đủ trong ",
     exceptionLink: 'chính sách quyền riêng tư',
     exceptionAfter: ' (bằng tiếng Anh).',
   },
@@ -283,7 +321,23 @@ export const vi: Dictionary = {
     items: [
       {
         q: 'Yumo là gì?',
-        a: 'Yumo là ứng dụng học từ vựng tiếng Nhật cho iPhone và Android. Tiện ích của Yumo đưa một từ tiếng Nhật mới lên màn hình khóa hoặc màn hình chính sau mỗi vài giờ, và việc học không cần mạng. Cấp độ N5 miễn phí; mua Yumo Pro một lần với giá {price} để mở toàn bộ {total} từ, từ N5 đến N1.',
+        a: "Yumo là app học tiếng Nhật cho iPhone và Android. Tiện ích của Yumo đưa một từ tiếng Nhật mới lên màn hình khóa hoặc màn hình chính sau mỗi vài giờ, và trên iPhone, Trình dịch biến bất kỳ câu nào thành tiếng Nhật tự nhiên rồi giải thích từng từ. Cấp N5 và {free} lượt dịch mỗi tuần là miễn phí; mua Yumo Pro một lần với giá {price} để mở khóa toàn bộ {total} từ từ N5 đến N1, và Pro+ cho dịch không giới hạn.",
+      },
+      {
+        q: "Trình dịch hoạt động thế nào?",
+        a: "Gõ hoặc nói một câu bằng tiếng Việt, Anh, Pháp, Đức, Tây Ban Nha, Hàn hoặc tiếng Nhật, và Yumo đưa bản dịch kèm kanji, kana và romaji. Sau đó Yumo phân tích câu từng từ, cho xem ở ba sắc thái và đưa ví dụ để luyện tập.",
+      },
+      {
+        q: "Có cần tài khoản không?",
+        a: "Chỉ cần cho Trình dịch: đăng nhập miễn phí bằng Apple hoặc Google, để lượt dịch miễn phí và lịch sử đi theo bạn. Từ vựng, tiện ích, kana và luyện tập dùng được không cần tài khoản.",
+      },
+      {
+        q: "Được dịch miễn phí bao nhiêu lần?",
+        a: "{free} lượt mỗi tuần, đặt lại vào thứ Hai. Pro+ cho dịch không giới hạn, hoặc bạn có thể mua gói lượt dịch không bao giờ hết hạn.",
+      },
+      {
+        q: "Yumo vẫn dùng được khi không có mạng chứ?",
+        a: "Có. Từ điển, tiện ích, kana và luyện tập đều dùng được ngoại tuyến. Trình dịch và Câu trên màn hình khóa cần kết nối mạng.",
       },
       {
         q: 'Tôi có thể học hiragana và katakana không?',
@@ -299,7 +353,7 @@ export const vi: Dictionary = {
       },
       {
         q: 'Yumo Pro có phải là thuê bao không?',
-        a: 'Không. Đây là giao dịch một lần gắn với tài khoản App Store hoặc Google Play của bạn, có thể khôi phục trên mọi thiết bị bạn đăng nhập.',
+        a: "Không. Đây là giao dịch một lần gắn với tài khoản App Store hoặc Google Play của bạn, có thể khôi phục trên mọi thiết bị bạn đăng nhập. Pro+, để dịch không giới hạn, là gói đăng ký duy nhất và có thể hủy bất cứ lúc nào.",
       },
       {
         q: 'Tôi chạm vào loa nhưng không nghe thấy gì.',
@@ -340,10 +394,10 @@ export const vi: Dictionary = {
       '© 2026 Yumo by SofDji. Sơ đồ thứ tự nét © KanjiVG (Ulrich Apel), CC BY-SA 4.0. Bản dịch tiếng Pháp, Đức và Tây Ban Nha có dùng dữ liệu từ JMdict/EDICT (EDRDG), theo giấy phép CC BY-SA 4.0.',
   },
   meta: {
-    title: 'Yumo: tiện ích từ vựng tiếng Nhật cho màn hình khóa',
+    title: "Yumo — Dịch tiếng Nhật và tiện ích từ vựng",
     description:
-      'Cứ vài giờ một từ tiếng Nhật mới trên màn hình khóa iPhone hoặc màn hình chính Android. 7.972 từ từ JLPT N5 đến N1, bảng hiragana và katakana, không cần mạng, không cần tài khoản.',
+      "Cứ vài giờ một từ tiếng Nhật mới trên màn hình khóa, cùng trình dịch AI giải thích từng từ trong câu. Hơn 8.000 từ từ JLPT N5 đến N1.",
     ogDescription:
-      'Cứ vài giờ một từ tiếng Nhật mới. 7.972 từ, không cần mạng, không cần tài khoản.',
+      "Cứ vài giờ một từ tiếng Nhật mới, và trình dịch dạy bạn cả câu. Hơn 8.000 từ, từ N5 đến N1.",
   },
 };

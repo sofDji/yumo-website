@@ -12,10 +12,11 @@ import { Pricing } from '@/components/sections/Pricing';
 import { PrivacySection } from '@/components/sections/PrivacySection';
 import { ReviewsSection } from '@/components/sections/ReviewsSection';
 import { StorySection } from '@/components/sections/StorySection';
+import { TranslatorSection } from '@/components/sections/TranslatorSection';
 import { WidgetSection } from '@/components/sections/WidgetSection';
 import { faqItems } from '@/lib/faq';
 import { getDictionary, numberFormat, type Locale } from '@/lib/i18n';
-import { STORY_MAKER_LIVE } from '@/lib/site';
+import { STORY_MAKER_LIVE, TRANSLATOR_LIVE } from '@/lib/site';
 
 // Every locale route renders this; the only difference is the dictionary and
 // the number formatter, so the pages cannot drift structurally.
@@ -36,6 +37,9 @@ export function Landing({ locale }: { locale: Locale }) {
       <main className="overflow-x-clip">
         <Hero locale={locale} t={t.hero} getApp={t.nav.getApp} />
         <ReviewsSection locale={locale} t={t.reviews} rated={t.hero.rated} onStore={t.hero.onStore} />
+        {TRANSLATOR_LIVE && (
+          <TranslatorSection locale={locale} t={t.translator} getApp={t.nav.getIphone} />
+        )}
         <HowItWorks locale={locale} t={t.how} />
         <LockScreenSection locale={locale} t={t.lockScreen} />
         <WidgetSection locale={locale} t={t.homeScreen} />

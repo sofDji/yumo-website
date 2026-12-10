@@ -16,12 +16,22 @@ export const LEVEL_LABELS: Record<Level, string> = {
   n5: 'N5', n4: 'N4', n3: 'N3', n2: 'N2', n1: 'N1',
 };
 
-// Counted from assets/word-data.json on 2026-08-27.
+// Counted from assets/word-data.json on 2026-12-10 (the app's Extra words,
+// a Pro bonus outside the JLPT levels, are not counted).
 export const WORD_COUNTS: Record<Level, number> = {
-  n5: 718, n4: 668, n3: 2139, n2: 1748, n1: 2699,
+  n5: 719, n4: 674, n3: 2148, n2: 1756, n1: 2794,
 };
 
-export const TOTAL_WORDS = 7972;
+export const TOTAL_WORDS = 8091;
+
+// What prose says about the size of the dictionary: "8,000+", the figure the
+// App Store listing uses, so the two never disagree as the dataset grows.
+export const TOTAL_WORDS_FLOOR = 8000;
+
+/** "8,000+", "8 000+", "8.000+": the dictionary's size as prose quotes it. */
+export function totalWordsLabel(nf: Intl.NumberFormat): string {
+  return `${nf.format(TOTAL_WORDS_FLOOR)}+`;
+}
 
 // The dictionary assembling itself: the running total as each level unlocks,
 // N5 first. The last entry is TOTAL_WORDS by construction rather than by being

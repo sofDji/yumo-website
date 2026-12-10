@@ -8,9 +8,9 @@ import { LEVELS, LEVEL_COLORS, LEVEL_LABELS } from '@/lib/tokens';
 // table could not do in words: showing the size of the difference.
 //
 // Free lights N5 and leaves the other four hollow. Pro fills them in turn, and
-// the count climbs with them — 718, 1,386, 3,525, 5,273, 7,972 — so the number
+// the count climbs with them — 719, 1,393, 3,541, 5,297, 8,091 — so the number
 // beside the pills is the dictionary assembling itself rather than a figure
-// that merely appears. Free's count sits at 718 the whole time, right next to
+// that merely appears. Free's count sits at 719 the whole time, right next to
 // it. That comparison is the argument.
 const STEP = 700; // one level lighting up
 const HOLD = 1900; // the full set, before it starts over
@@ -47,7 +47,7 @@ export function LevelStrip({
               key={level}
               // Short on purpose. The count beside these updates instantly, so
               // a long fade let the number announce a level before its pill had
-              // finished arriving — 7,972 while N1 was still hollow.
+              // finished arriving — 8,091 while N1 was still hollow.
               className="rounded-full border px-2.5 py-0.5 text-[11px] font-bold transition-colors duration-200"
               style={
                 on
