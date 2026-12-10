@@ -10,7 +10,7 @@ import { SUPPORT_EMAIL } from '@/lib/site';
 const DESCRIPTION =
   'Aide pour le widget Yumo, la prononciation, les notifications, la restauration de Yumo Pro et les remboursements.';
 
-const TITLE = 'Assistance Yumo — widget, audio et achat Pro';
+const TITLE = "Aide : widget, audio et achat Pro — appli Yumo";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 
 export default function SupportFrPage() {
   return (
-    <LegalLayout locale="fr" path="support" title="Yumo — Assistance">
+    <LegalLayout locale="fr" path="support" title="Assistance">
       <JsonLd
         data={pageGraph({
           locale: 'fr',

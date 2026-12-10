@@ -10,7 +10,7 @@ import { SUPPORT_EMAIL } from '@/lib/site';
 const DESCRIPTION =
   'Trợ giúp về tiện ích Yumo, phát âm, thông báo, khôi phục Yumo Pro và hoàn tiền.';
 
-const TITLE = 'Hỗ trợ Yumo: tiện ích, âm thanh, Pro';
+const TITLE = "Trợ giúp tiện ích, âm thanh và Pro — ứng dụng Yumo";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 
 export default function SupportViPage() {
   return (
-    <LegalLayout locale="vi" path="support" title="Yumo: Hỗ trợ">
+    <LegalLayout locale="vi" path="support" title="Hỗ trợ">
       <JsonLd
         data={pageGraph({
           locale: 'vi',

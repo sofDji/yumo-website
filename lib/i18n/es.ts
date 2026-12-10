@@ -35,6 +35,8 @@ export const es: Dictionary = {
     dismiss: 'Cerrar',
   },
   hero: {
+    /** Inside the H1, above the headline: names the product for the brand query. */
+    brandLine: "Yumo · el widget de palabras japonesas y traductor",
     titleLead: 'Japonés, aprendido',
     titleAccent: 'sin esfuerzo',
     lede: "Una nueva palabra en japonés en tu pantalla de bloqueo cada pocas horas, con una frase real para verla en contexto. Practícala, escríbela y recuérdala sin esfuerzo.",
@@ -406,7 +408,7 @@ export const es: Dictionary = {
   meta: {
     title: "Yumo: aprende japonés — traductor y widget de palabras",
     description:
-      "Una palabra japonesa nueva en tu pantalla de bloqueo cada pocas horas, y un traductor con IA que explica cada frase palabra por palabra. Más de 8000 palabras del N5 al N1.",
+      "Yumo pone una palabra japonesa nueva en tu pantalla de bloqueo cada pocas horas, y su traductor con IA explica cada frase palabra por palabra. Más de 8000 palabras del N5 al N1.",
     ogDescription:
       "Una palabra japonesa nueva cada pocas horas, y un traductor que te enseña la frase. Más de 8000 palabras, del N5 al N1.",
   },

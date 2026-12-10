@@ -33,6 +33,8 @@ export const de: Dictionary = {
     dismiss: 'Schließen',
   },
   hero: {
+    /** Inside the H1, above the headline: names the product for the brand query. */
+    brandLine: "Yumo · das japanische Wort-Widget und Übersetzer",
     titleLead: 'Japanisch lernen,',
     titleAccent: 'ganz nebenbei',
     lede: "Alle paar Stunden ein neues japanisches Wort auf deinem Sperrbildschirm, mit einem echten Satz dazu. Übe es, schreibe es und behalte es ganz ohne Mühe.",
@@ -404,7 +406,7 @@ export const de: Dictionary = {
   meta: {
     title: "Yumo: Japanisch lernen — Übersetzer & Wort-Widget",
     description:
-      "Alle paar Stunden ein neues japanisches Wort auf dem Sperrbildschirm, und ein KI-Übersetzer, der jeden Satz Wort für Wort erklärt. Über 8.000 Wörter von N5 bis N1.",
+      "Yumo zeigt alle paar Stunden ein neues japanisches Wort auf dem Sperrbildschirm, und sein KI-Übersetzer erklärt jeden Satz Wort für Wort. Über 8.000 Wörter von N5 bis N1.",
     ogDescription:
       "Alle paar Stunden ein neues japanisches Wort, und ein Übersetzer, der dir den Satz beibringt. Über 8.000 Wörter, N5 bis N1.",
   },

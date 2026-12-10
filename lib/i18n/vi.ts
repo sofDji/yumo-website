@@ -34,6 +34,8 @@ export const vi: Dictionary = {
     dismiss: 'Đóng',
   },
   hero: {
+    /** Inside the H1, above the headline: names the product for the brand query. */
+    brandLine: "Yumo · tiện ích từ tiếng Nhật và trình dịch",
     titleLead: 'Học tiếng Nhật',
     titleAccent: 'thật nhẹ nhàng',
     lede: "Vài giờ lại có một từ tiếng Nhật mới trên màn hình khóa, kèm một câu thật để thấy cách dùng. Luyện tập, tập viết và nhớ từ thật nhẹ nhàng.",
@@ -404,7 +406,7 @@ export const vi: Dictionary = {
   meta: {
     title: "Yumo: Học tiếng Nhật — trình dịch và tiện ích từ vựng",
     description:
-      "Cứ vài giờ một từ tiếng Nhật mới trên màn hình khóa, cùng trình dịch AI giải thích từng từ trong câu. Hơn 8.000 từ từ JLPT N5 đến N1.",
+      "Yumo đưa một từ tiếng Nhật mới lên màn hình khóa sau mỗi vài giờ, và trình dịch AI giải thích từng từ trong câu. Hơn 8.000 từ từ JLPT N5 đến N1.",
     ogDescription:
       "Cứ vài giờ một từ tiếng Nhật mới, và trình dịch dạy bạn cả câu. Hơn 8.000 từ, từ N5 đến N1.",
   },

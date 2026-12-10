@@ -63,6 +63,12 @@ export function Hero({
           {...enter(0.05)}
           className="mt-5 text-[44px] font-semibold leading-[1.05] tracking-[-0.03em] md:text-[76px]"
         >
+          {/* The brand and what it is, inside the H1: the page Google should
+              show for "yumo" has to say Yumo in its main heading. Search
+              Console showed /support taking that query, whose H1 did. */}
+          <span className="mb-4 block text-[15px] font-medium leading-snug tracking-normal text-muted md:text-[17px]">
+            {t.brandLine}
+          </span>
           {t.titleLead}
           <br />
           <span className="font-serif text-[1.1em] font-normal italic tracking-[-0.01em] text-accent">

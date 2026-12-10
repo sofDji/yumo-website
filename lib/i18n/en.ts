@@ -37,6 +37,8 @@ export const en = {
     dismiss: 'Dismiss',
   },
   hero: {
+    /** Inside the H1, above the headline: names the product for the brand query. */
+    brandLine: "Yumo · the Japanese word widget and translator",
     titleLead: 'Japanese, learned',
     titleAccent: 'without trying',
     lede: "A new Japanese word on your Lock Screen every few hours, with a real sentence to see it in. Practise it, write it, and remember it without trying.",
@@ -418,7 +420,7 @@ export const en = {
   meta: {
     title: "Yumo: Learn Japanese — translator & Lock Screen widget",
     description:
-      'A new Japanese word on your Lock Screen every few hours, and an AI translator that explains any sentence word by word. 8,000+ words from JLPT N5 to N1, an offline dictionary.',
+      "Yumo puts a new Japanese word on your Lock Screen every few hours, and its AI translator explains any sentence word by word. 8,000+ words, JLPT N5 to N1.",
     ogDescription:
       'A new Japanese word every few hours, and a translator that teaches you the sentence. 8,000+ words, JLPT N5 to N1.',
   },

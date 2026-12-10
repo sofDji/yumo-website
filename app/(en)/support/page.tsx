@@ -10,7 +10,7 @@ import { SUPPORT_EMAIL } from '@/lib/site';
 const DESCRIPTION =
   'Help with the Yumo widget, pronunciation, notifications, restoring Yumo Pro and refunds.';
 
-const TITLE = 'Yumo Support — widget setup, audio and Pro';
+const TITLE = "Help with the widget, audio and Pro — Yumo app";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 
 export default function SupportPage() {
   return (
-    <LegalLayout locale="en" path="support" title="Yumo — Support">
+    <LegalLayout locale="en" path="support" title="Support">
       <JsonLd
         data={pageGraph({
           locale: 'en',
@@ -47,6 +47,10 @@ export default function SupportPage() {
       </p>
 
       <h2>Adding the widget</h2>
+      <p>
+        The <Link href="/japanese-widget">Japanese widget guide</Link> shows what each
+        widget size does and how to pick a level and a rhythm.
+      </p>
       <p>
         <strong>iPhone, Home Screen:</strong> touch and hold an empty area of the
         Home Screen, tap <strong>Edit</strong> then <strong>Add Widget</strong>,

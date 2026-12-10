@@ -10,7 +10,7 @@ import { SUPPORT_EMAIL } from '@/lib/site';
 const DESCRIPTION =
   'Yumo 위젯, 발음, 알림, Yumo Pro 복원, 환불에 관한 도움말.';
 
-const TITLE = 'Yumo 지원 — 위젯, 오디오, Pro';
+const TITLE = "위젯, 오디오, Pro 도움말 — Yumo 앱";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 
 export default function SupportKoPage() {
   return (
-    <LegalLayout locale="ko" path="support" title="Yumo — 지원">
+    <LegalLayout locale="ko" path="support" title="지원">
       <JsonLd
         data={pageGraph({
           locale: 'ko',

@@ -34,6 +34,8 @@ export const ko: Dictionary = {
     dismiss: '닫기',
   },
   hero: {
+    /** Inside the H1, above the headline: names the product for the brand query. */
+    brandLine: "Yumo · 일본어 단어 위젯과 번역기",
     titleLead: '애쓰지 않아도 익히는',
     titleAccent: '일본어',
     lede: "몇 시간마다 잠금 화면에 새로운 일본어 단어가 실제 예문과 함께 나타나요. 연습하고, 써 보고, 애쓰지 않아도 기억해요.",
@@ -405,7 +407,7 @@ export const ko: Dictionary = {
   meta: {
     title: "Yumo: 일본어 공부 — 번역기와 잠금 화면 단어 위젯",
     description:
-      "몇 시간마다 잠금 화면에 새로운 일본어 단어, 그리고 문장을 단어별로 설명하는 AI 번역기. JLPT N5부터 N1까지 8,000개 이상의 단어.",
+      "Yumo는 몇 시간마다 잠금 화면에 새로운 일본어 단어를 띄우고, AI 번역기가 문장을 단어별로 설명해 줘요. JLPT N5부터 N1까지 8,000개 이상의 단어.",
     ogDescription:
       "몇 시간마다 새로운 일본어 단어, 그리고 문장을 가르쳐 주는 번역기. 8,000개 이상의 단어, N5부터 N1까지.",
   },

@@ -105,6 +105,13 @@ export default function JlptHubPage() {
           </dl>
         </section>
 
+        <p className="mt-16 text-[15px] text-muted">
+          Want these words without studying them? The{' '}
+          <Link href="/japanese-widget" className="text-accent underline-offset-4 hover:underline">
+            Japanese word widget
+          </Link>{' '}
+          puts one on your Lock Screen every few hours, starting with N5.
+        </p>
       </main>
 
       <Footer locale="en" t={t.footer} />

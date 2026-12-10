@@ -18,9 +18,12 @@ const WORD: SiteWord = {
 export function LockScreenSection({
   locale,
   t,
+  guideLink = false,
 }: {
   locale: Locale;
   t: Dictionary['lockScreen'];
+  /** Links the English widget guide; off on the guide itself. */
+  guideLink?: boolean;
 }) {
   return (
     <Section
@@ -45,6 +48,11 @@ export function LockScreenSection({
                 <p className="mt-1.5 text-[15px] leading-relaxed text-muted">{pt.p}</p>
               </div>
             ))}
+            {guideLink && (
+              <a href="/japanese-widget" className="inline-block text-[15px] font-medium text-accent underline-offset-4 hover:underline">
+                How to add the Japanese widget →
+              </a>
+            )}
           </div>
         </Reveal>
       </div>
