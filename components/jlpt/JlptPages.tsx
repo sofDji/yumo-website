@@ -14,6 +14,8 @@ import {
 } from '@/lib/jlpt/copy';
 import { LEVEL_LISTS, levelPath } from '@/lib/jlpt/levels';
 import { SHARE_IMAGES, shareMetadata } from '@/lib/metadata';
+import { KANA_COPY } from '@/lib/reference/kana-copy';
+import { KANJI_COPY } from '@/lib/reference/kanji-copy';
 import { hreflang } from '@/lib/routes';
 import { jlptGraph } from '@/lib/schema';
 import { APP_STORE_URL, PRO_PRICE_LABEL } from '@/lib/site';
@@ -78,6 +80,24 @@ export function N5Page({ locale }: { locale: Locale }) {
       intro={copy.intro.map((p) => fill(p, values))}
       faq={faq}
       after={
+        <>
+        <p className="mt-12 flex flex-wrap gap-x-6 gap-y-2 text-[15px] font-medium">
+          {(
+            [
+              ['jlpt/n5-kanji', KANJI_COPY[locale].h1],
+              ['hiragana', KANA_COPY[locale].h1.hiragana],
+              ['katakana', KANA_COPY[locale].h1.katakana],
+            ] as const
+          ).map(([page, label]) => (
+            <Link
+              key={page}
+              href={localePath(locale, page)}
+              className="text-accent underline-offset-4 hover:underline"
+            >
+              {label} →
+            </Link>
+          ))}
+        </p>
         <aside className="mt-16 rounded-2xl border border-line bg-surface p-8 shadow-soft">
           <h2 className="text-xl font-semibold tracking-tight text-ink">{copy.aside.title}</h2>
           <p className="mt-3 text-[15px] leading-relaxed text-muted">
@@ -90,6 +110,7 @@ export function N5Page({ locale }: { locale: Locale }) {
             {copy.aside.cta}
           </Link>
         </aside>
+        </>
       }
     />
   );

@@ -2,6 +2,9 @@ import Link from 'next/link';
 import { Logo } from '@/components/ui/Logo';
 import { localePath, type Dictionary, type Locale } from '@/lib/i18n';
 import { SUPPORT_EMAIL } from '@/lib/site';
+import { KANA_COPY } from '@/lib/reference/kana-copy';
+import { TRANSLATOR_COPY } from '@/lib/reference/translator-copy';
+import { WIDGET_COPY } from '@/lib/reference/widget-copy';
 import { SocialLinks } from './SocialLinks';
 
 export function Footer({ locale, t }: { locale: Locale; t: Dictionary['footer'] }) {
@@ -34,13 +37,21 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary['footer'] 
           >
             {t.jlpt}
           </Link>
-          {/* The widget page is English only, so only the English footer
-              links it. */}
-          {locale === 'en' && (
-            <Link href="/japanese-widget" className="text-muted transition-colors hover:text-ink">
-              Japanese widget
-            </Link>
-          )}
+          <Link
+            href={localePath(locale, 'japanese-translator')}
+            className="text-muted transition-colors hover:text-ink"
+          >
+            {TRANSLATOR_COPY[locale].eyebrow}
+          </Link>
+          <Link
+            href={localePath(locale, 'japanese-widget')}
+            className="text-muted transition-colors hover:text-ink"
+          >
+            {WIDGET_COPY[locale].eyebrow}
+          </Link>
+          <Link href={localePath(locale, 'hiragana')} className="text-muted transition-colors hover:text-ink">
+            {KANA_COPY[locale].h1.hiragana}
+          </Link>
           {/* Privacy and terms are English only and binding. On the French
               pages they are marked so the language change is not a surprise. */}
           <Link href="/privacy" className="text-muted transition-colors hover:text-ink">

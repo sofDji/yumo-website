@@ -210,3 +210,15 @@ h1, h2, h3 { text-wrap: balance; }
     transition-duration: 0.001ms !important;
   }
 }
+
+/* A panel shown by a tap on the Translator page: a short rise into place. */
+@keyframes pop-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.pop-in:not([hidden]) {
+  animation: pop-in 0.25s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pop-in:not([hidden]) { animation: none; }
+}

@@ -41,7 +41,16 @@ export const LOCALE_TAG: Record<Locale, string> = {
 // is a legal act, not a copy task, and the App Store listing cites the
 // English URLs. The N5 word list is translated because the app carries every
 // meaning in every language; N4 to N1 and the /jlpt hub are English only.
-export const LOCALISED_ROUTES = ['', 'support', 'jlpt/n5'] as const;
+export const LOCALISED_ROUTES = [
+  '',
+  'support',
+  'jlpt/n5',
+  'jlpt/n5-kanji',
+  'hiragana',
+  'katakana',
+  'japanese-widget',
+  'japanese-translator',
+] as const;
 
 export function localePath(locale: Locale, path = ''): string {
   const clean = path.replace(/^\/+|\/+$/g, '');

@@ -2,7 +2,8 @@ import Image from 'next/image';
 import { Reveal } from '@/components/layout/Reveal';
 import { Section } from '@/components/layout/Section';
 import { Button } from '@/components/ui/Button';
-import { fill, LOCALE_NAME, LOCALES, type Dictionary, type Locale } from '@/lib/i18n';
+import { fill, localePath, LOCALE_NAME, LOCALES, type Dictionary, type Locale } from '@/lib/i18n';
+import { TRANSLATOR_COPY } from '@/lib/reference/translator-copy';
 import { APP_STORE_URL, FREE_TRANSLATIONS } from '@/lib/site';
 
 // The app's own screens, from the translator mockups on its
@@ -88,6 +89,14 @@ export function TranslatorSection({
         </span>
         <span className="text-[13px] text-muted">{t.fine}</span>
       </div>
+      <p className="mt-6 text-[15px]">
+        <a
+          href={localePath(locale, 'japanese-translator')}
+          className="font-medium text-accent underline-offset-4 hover:underline"
+        >
+          {TRANSLATOR_COPY[locale].examplesTitle} →
+        </a>
+      </p>
     </Section>
   );
 }

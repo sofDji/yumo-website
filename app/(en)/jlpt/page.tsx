@@ -110,7 +110,20 @@ export default function JlptHubPage() {
           <Link href="/japanese-widget" className="text-accent underline-offset-4 hover:underline">
             Japanese word widget
           </Link>{' '}
-          puts one on your Lock Screen every few hours, starting with N5.
+          puts one on your Lock Screen every few hours, starting with N5. For the characters
+          themselves, see the{' '}
+          <Link href="/jlpt/n5-kanji" className="text-accent underline-offset-4 hover:underline">
+            JLPT N5 kanji list
+          </Link>{' '}
+          and the{' '}
+          <Link href="/hiragana" className="text-accent underline-offset-4 hover:underline">
+            hiragana
+          </Link>{' '}
+          and{' '}
+          <Link href="/katakana" className="text-accent underline-offset-4 hover:underline">
+            katakana
+          </Link>{' '}
+          charts.
         </p>
       </main>
 

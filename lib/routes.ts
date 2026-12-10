@@ -46,8 +46,9 @@ const LOCALISED: Route[] = LOCALISED_ROUTES.flatMap((page) => {
   return Object.values(alternates).map((path) => ({
     path,
     alternates,
-    // The N5 list is the page people search for without knowing Yumo exists.
-    priority: page === '' ? 1 : page === 'jlpt/n5' ? 0.8 : 0.6,
+    // The reference pages are what people search for without knowing Yumo
+    // exists; support is for people who already have it.
+    priority: page === '' ? 1 : page === 'support' ? 0.6 : 0.8,
   }));
 });
 
@@ -57,8 +58,6 @@ export const ROUTES: Route[] = [
   // previews. Ranked above the legal pages and below the home page: it is what
   // someone searches for without already knowing the product exists.
   { path: '/jlpt', alternates: {}, priority: 0.8 },
-  // The widget itself, for people who search for one without knowing Yumo.
-  { path: '/japanese-widget', alternates: {}, priority: 0.8 },
   { path: '/jlpt/n4', alternates: {}, priority: 0.7 },
   { path: '/jlpt/n3', alternates: {}, priority: 0.7 },
   { path: '/jlpt/n2', alternates: {}, priority: 0.7 },

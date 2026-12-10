@@ -41,7 +41,7 @@ export function Landing({ locale }: { locale: Locale }) {
           <TranslatorSection locale={locale} t={t.translator} getApp={t.nav.getIphone} />
         )}
         <HowItWorks locale={locale} t={t.how} />
-        <LockScreenSection locale={locale} t={t.lockScreen} guideLink={locale === 'en'} />
+        <LockScreenSection locale={locale} t={t.lockScreen} guideLink />
         <WidgetSection locale={locale} t={t.homeScreen} />
         {STORY_MAKER_LIVE && <StorySection locale={locale} t={t.story} />}
         <Features t={t.features} />

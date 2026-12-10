@@ -14,6 +14,13 @@ import { fill, numberFormat } from '../i18n';
 import { N5_COPY, PREVIEW_COPY } from '../jlpt/copy';
 import { LEVEL_LISTS } from '../jlpt/levels';
 import { STORE_PRICES } from '../app-store-prices';
+import { N5_KANJI } from '../jlpt/n5-kanji';
+import { KANA_COPY } from '../reference/kana-copy';
+import { KANJI_COPY } from '../reference/kanji-copy';
+import { WIDGET_COPY } from '../reference/widget-copy';
+import { kanaMetadata, kanjiMetadata, translatorMetadata, widgetMetadata } from '../reference/metadata';
+import { TRANSLATOR_COPY } from '../reference/translator-copy';
+import { EXAMPLES, TONES } from '../reference/translator-ja';
 import {
   APP_STORE_ID,
   APP_STORE_URL,
@@ -75,7 +82,10 @@ describe('routes', () => {
         '/ko/support',
         '/vi/support',
         '/jlpt',
-        '/japanese-widget',
+        ...['japanese-widget', 'japanese-translator', 'hiragana', 'katakana', 'jlpt/n5-kanji'].flatMap((page) => [
+          `/${page}`,
+          ...['fr', 'de', 'es', 'ko', 'vi'].map((l) => `/${l}/${page}`),
+        ]),
         '/jlpt/n5',
         '/fr/jlpt/n5',
         '/de/jlpt/n5',
@@ -428,5 +438,91 @@ describe('home page titles', () => {
     for (const dict of LOCALES.map(getDictionary)) {
       expect([...dict.meta.title].length, dict.meta.title).toBeLessThanOrEqual(60);
     }
+  });
+});
+
+describe('reference pages (kana, N5 kanji, widget)', () => {
+  const keys = (text: string) => [...text.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort();
+
+  it('has the same placeholders and shape in every locale', () => {
+    const e = WIDGET_COPY.en;
+    for (const locale of LOCALES) {
+      const w = WIDGET_COPY[locale];
+      expect(keys(w.intro), locale).toEqual(keys(e.intro));
+      w.faq.forEach((item, i) => expect(keys(item.a), `${locale} faq ${i}`).toEqual(keys(e.faq[i].a)));
+      w.glance.forEach(([, v], i) => expect(keys(v), `${locale} glance ${i}`).toEqual(keys(e.glance[i][1])));
+      expect(w.faq.length).toBe(e.faq.length);
+      expect(w.glance.length).toBe(e.glance.length);
+      expect(w.compare.length).toBe(e.compare.length);
+      expect(w.steps.length).toBe(e.steps.length);
+      expect(keys(KANJI_COPY[locale].title)).toEqual(['n']);
+      expect(KANA_COPY[locale].faq.hiragana.length).toBe(KANA_COPY.en.faq.hiragana.length);
+      expect(KANA_COPY[locale].faq.katakana.length).toBe(KANA_COPY.en.faq.katakana.length);
+    }
+  });
+
+  it('keeps every title short, with the brand last', () => {
+    for (const locale of LOCALES) {
+      for (const meta of [
+        kanaMetadata(locale, 'hiragana'),
+        kanaMetadata(locale, 'katakana'),
+        kanjiMetadata(locale),
+        widgetMetadata(locale),
+        translatorMetadata(locale),
+      ]) {
+        const title = (meta.title as { absolute: string }).absolute;
+        expect(title.length, title).toBeLessThanOrEqual(62);
+        expect(title.endsWith('Yumo'), title).toBe(true);
+        expect(String(meta.description).length, title).toBeLessThanOrEqual(160);
+      }
+    }
+  });
+
+  it('lists 79 N5 kanji, each with a reading, a meaning and an example', () => {
+    expect(N5_KANJI).toHaveLength(79);
+    expect(new Set(N5_KANJI.map((k) => k.k)).size).toBe(79);
+    for (const k of N5_KANJI) {
+      expect(k.on.length + k.kun.length, k.k).toBeGreaterThan(0);
+      expect(k.example, k.k).not.toBeNull();
+      for (const locale of LOCALES) expect(k.meaning[locale], `${k.k} ${locale}`).not.toBe('');
+    }
+  });
+
+  it('ships llms.txt and pricing.md with the live prices', () => {
+    const llms = readFileSync('public/llms.txt', 'utf8');
+    const pricing = readFileSync('public/pricing.md', 'utf8');
+    expect(llms.startsWith('# Yumo')).toBe(true);
+    expect(pricing).toContain(`$${STORE_PRICES.pro.US[1]}`);
+    expect(pricing).toContain(`$${STORE_PRICES.plusMonthly.US[1]}`);
+    expect(llms).toContain(`US$${STORE_PRICES.pro.US[1]}`);
+    expect(llms).toContain(`${WORD_COUNTS.n5} JLPT N5 words`);
+  });
+});
+
+describe('the Translator page', () => {
+  it('has a meaning for every word, in every locale', () => {
+    for (const locale of LOCALES) {
+      const copy = TRANSLATOR_COPY[locale];
+      for (const example of EXAMPLES) {
+        const c = copy.examples[example.id];
+        expect(c.meanings.length, `${locale} ${example.id}`).toBe(example.tokens.length);
+        const pieces = example.tokens.find((t) => t.pieces)?.pieces;
+        expect(c.pieces?.length, `${locale} ${example.id} pieces`).toBe(pieces?.length);
+        expect(Boolean(c.input), `${locale} ${example.id} input`).toBe(example.direction === 'to_ja');
+        expect(Boolean(c.context), `${locale} ${example.id} context`).toBe(example.direction === 'from_ja');
+      }
+      expect(copy.faq.length).toBe(TRANSLATOR_COPY.en.faq.length);
+      expect(copy.features.length).toBe(TRANSLATOR_COPY.en.features.length);
+    }
+  });
+
+  it('spells each sentence out of its words', () => {
+    for (const example of EXAMPLES) {
+      expect(example.ja.startsWith(example.tokens.map((t) => t.ja).join('')), example.id).toBe(true);
+      for (const token of example.tokens) {
+        if (token.pieces) expect(token.pieces.join('')).toBe(token.ja);
+      }
+    }
+    for (const tone of Object.values(TONES)) expect(tone.ja).toContain(tone.mark);
   });
 });

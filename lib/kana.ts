@@ -52,3 +52,28 @@ export function toKatakana(text: string): string {
   }
   return out;
 }
+
+// The other two sections of the app's chart, drawn in full on the /hiragana
+// and /katakana reference pages. Same romaji as the app: ぢ and づ read ji and
+// zu, as they are pronounced.
+export const DAKUTEN_ROWS: (KanaCell | null)[][] = [
+  row('が:ga ぎ:gi ぐ:gu げ:ge ご:go'),
+  row('ざ:za じ:ji ず:zu ぜ:ze ぞ:zo'),
+  row('だ:da ぢ:ji づ:zu で:de ど:do'),
+  row('ば:ba び:bi ぶ:bu べ:be ぼ:bo'),
+  row('ぱ:pa ぴ:pi ぷ:pu ぺ:pe ぽ:po'),
+];
+
+export const COMBO_ROWS: (KanaCell | null)[][] = [
+  row('きゃ:kya きゅ:kyu きょ:kyo'),
+  row('しゃ:sha しゅ:shu しょ:sho'),
+  row('ちゃ:cha ちゅ:chu ちょ:cho'),
+  row('にゃ:nya にゅ:nyu にょ:nyo'),
+  row('ひゃ:hya ひゅ:hyu ひょ:hyo'),
+  row('みゃ:mya みゅ:myu みょ:myo'),
+  row('りゃ:rya りゅ:ryu りょ:ryo'),
+  row('ぎゃ:gya ぎゅ:gyu ぎょ:gyo'),
+  row('じゃ:ja じゅ:ju じょ:jo'),
+  row('びゃ:bya びゅ:byu びょ:byo'),
+  row('ぴゃ:pya ぴゅ:pyu ぴょ:pyo'),
+];

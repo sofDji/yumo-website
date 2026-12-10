@@ -1,0 +1,38 @@
+# Yumo
+
+> Yumo (App Store name: "Yumo: Learn Japanese & Kanji") is a Japanese vocabulary app for iPhone. Its Lock Screen and Home Screen widgets show a new Japanese word every few hours, with the kanji, the reading and the meaning, so you learn from screens you already look at. It covers more than 8,000 words graded by JLPT level, N5 to N1. The N5 level is free; Yumo Pro is a one-time purchase. An Android version is coming but is not on Google Play yet.
+
+Key facts, as of December 2026:
+
+- Platforms: iPhone (App Store). Android coming soon.
+- Free: the widgets, the 719 JLPT N5 words, the hiragana and katakana chart with stroke practice, and 3 translations a week.
+- Yumo Pro: one-time purchase, US$8.99 in the United States (local prices vary by App Store country). Unlocks all words N5 to N1, a new word every 1 to 4 hours, example sentences on the Lock Screen and the Auto path from N5 to N1. Not a subscription.
+- Pro+: optional subscription (US$4.99 a month or US$49.90 a year) for unlimited translations only.
+- Widgets: Lock Screen (rectangular and inline) and Home Screen (small and medium). Free users choose a new word every 6, 12 or 24 hours.
+- Word meanings in English, French, German, Spanish, Korean and Vietnamese. The website is in the same six languages.
+- Works offline, except the Translator and the Lock Screen example sentence.
+- No account needed, except for the Translator (Sign in with Apple or Google).
+- Translator (iPhone): translates between Japanese and English, French, German, Spanish, Korean or Vietnamese, both ways, by text or voice. Every translation comes with kanji, kana and romaji, a word-by-word breakdown (meaning, word type, role, verb pieces), a literal version, other possible meanings, and the sentence in casual, polite and formal Japanese. When you write Japanese, it fixes mistakes and explains why.
+
+## Pages
+
+- [Home](https://yumo.lol/): what the app does, pricing and FAQ
+- [Japanese translator that explains every word](https://yumo.lol/japanese-translator): the Yumo Translator, with example sentences broken down word by word, the three tones (casual, polite, formal) and prices
+- [Japanese word widget for iPhone](https://yumo.lol/japanese-widget): how the widget works, how to add it, Yumo at a glance, and how a widget differs from flashcard and course apps
+- [Pricing (Markdown)](https://yumo.lol/pricing.md): every plan and price in one file
+- [Support](https://yumo.lol/support): help with the widget, audio and purchases
+
+## Free Japanese references
+
+- [Hiragana chart](https://yumo.lol/hiragana): all 46 basic hiragana, 25 with dakuten, 33 combinations, with romaji
+- [Katakana chart](https://yumo.lol/katakana): the same chart in katakana
+- [JLPT N5 kanji list](https://yumo.lol/jlpt/n5-kanji): 79 kanji with on and kun readings, meanings, stroke counts and an example word
+- [JLPT N5 vocabulary list](https://yumo.lol/jlpt/n5): all 719 N5 words with readings and meanings
+- [JLPT levels](https://yumo.lol/jlpt): N5 to N1, with previews of N4 to N1
+
+Each page above also exists in French (/fr/...), German (/de/...), Spanish (/es/...), Korean (/ko/...) and Vietnamese (/vi/...), except the JLPT hub and the N4 to N1 previews.
+
+## Optional
+
+- [Privacy policy](https://yumo.lol/privacy)
+- [Terms](https://yumo.lol/terms)

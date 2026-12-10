@@ -1,0 +1,53 @@
+import type { Metadata } from 'next';
+import { fill, localePath, numberFormat, type Locale } from '../i18n';
+import type { LOCALISED_ROUTES } from '../i18n/locales';
+import { N5_KANJI } from '../jlpt/n5-kanji';
+import { shareMetadata } from '../metadata';
+import { hreflang } from '../routes';
+import { KANA_COPY, type Script } from './kana-copy';
+import { KANJI_COPY } from './kanji-copy';
+import { TRANSLATOR_COPY } from './translator-copy';
+import { WIDGET_COPY } from './widget-copy';
+
+// Titles, descriptions and hreflang for the reference pages. Kept apart from
+// the page components so tests can check them without rendering anything.
+
+type Page = (typeof LOCALISED_ROUTES)[number];
+
+function refMetadata(locale: Locale, page: Page, title: string, description: string): Metadata {
+  const path = localePath(locale, page);
+  // The brand goes last: these pages answer a question first, and the support
+  // pages showed that a brand-first title pulls brand searches away from home.
+  const full = title.includes('Yumo') ? title : `${title} — Yumo`;
+  return {
+    title: { absolute: full },
+    description,
+    alternates: { canonical: path, languages: hreflang(page) },
+    ...shareMetadata({ locale, path, title: full, description, type: 'article' }),
+  };
+}
+
+export function kanaMetadata(locale: Locale, script: Script): Metadata {
+  const copy = KANA_COPY[locale];
+  return refMetadata(locale, script, copy.title[script], copy.description[script]);
+}
+
+export function kanjiValues(locale: Locale) {
+  return { n: numberFormat(locale).format(N5_KANJI.length) };
+}
+
+export function kanjiMetadata(locale: Locale): Metadata {
+  const copy = KANJI_COPY[locale];
+  const values = kanjiValues(locale);
+  return refMetadata(locale, 'jlpt/n5-kanji', fill(copy.title, values), fill(copy.description, values));
+}
+
+export function widgetMetadata(locale: Locale): Metadata {
+  const copy = WIDGET_COPY[locale];
+  return refMetadata(locale, 'japanese-widget', copy.title, copy.description);
+}
+
+export function translatorMetadata(locale: Locale): Metadata {
+  const copy = TRANSLATOR_COPY[locale];
+  return refMetadata(locale, 'japanese-translator', copy.title, copy.description);
+}
