@@ -184,7 +184,7 @@ export const de: Dictionary = {
     eyebrow: 'Kana',
     titleLead: 'Fang dort an, wo Japanisch',
     titleAccent: 'anfängt',
-    tabTitle: 'Kana',
+    tabTitle: 'Üben',
     hiragana: 'Hiragana',
     katakana: 'Katakana',
     basic: 'Grundzeichen',
@@ -199,7 +199,7 @@ export const de: Dictionary = {
       },
       {
         h: 'Für alle kostenlos',
-        p: 'Der Kana-Tab gehört zur Gratisversion. Kein Pro, kein Konto, und er funktioniert offline wie der Rest von Yumo.',
+        p: 'Die Kana-Tabellen oben im Tab „Üben“ gehören zur Gratisversion. Kein Pro, kein Konto, und sie funktionieren offline wie der Rest von Yumo.',
       },
     ],
   },
@@ -224,10 +224,10 @@ export const de: Dictionary = {
     },
   },
   browse: {
-    eyebrow: 'Entdecken',
+    eyebrow: 'Wörterbuch',
     titleLead: 'Das ganze Wörterbuch,',
     titleAccent: 'durchsuchbar',
-    tabTitle: 'Entdecken',
+    tabTitle: 'Wörterbuch',
     searchPlaceholder: 'Suche Kanji, Kana, Romaji, Bedeutung…',
     all: 'Alle',
     points: [
@@ -237,7 +237,7 @@ export const de: Dictionary = {
       },
       {
         h: 'N5 gratis, alle Stufen mit Pro',
-        p: 'In der Gratisversion umfasst Entdecken die Stufe N5 – {n5} Wörter. Yumo Pro öffnet alle Stufen darüber.',
+        p: 'In der Gratisversion umfasst das Wörterbuch die Stufe N5 – {n5} Wörter. Yumo Pro öffnet alle Stufen darüber.',
       },
       {
         h: 'Offline, wie der Rest von Yumo',
@@ -348,7 +348,7 @@ export const de: Dictionary = {
       },
       {
         q: 'Kann ich Hiragana und Katakana lernen?',
-        a: 'Ja. Der Kana-Tab zeigt beide Schriften mit Romaji – Grundzeichen, Dakuten und Handakuten sowie Kombinationen – und ein Tipp auf ein Kana öffnet die Strichfolge-Übung. Das ist kostenlos, ganz ohne Yumo Pro.',
+        a: 'Ja. Die Kana-Tabellen oben im Tab „Üben“ zeigen beide Schriften mit Romaji – Grundzeichen, Dakuten und Handakuten sowie Kombinationen – und ein Tipp auf ein Kana öffnet die Strichfolge-Übung. Das ist kostenlos, ganz ohne Yumo Pro.',
       },
       {
         q: 'Warum hat sich das Wort nicht geändert?',

@@ -2,7 +2,7 @@ import type { Dictionary } from './en';
 
 // Typed as Dictionary, so a key added to en.ts and forgotten here fails the
 // build rather than silently rendering English inside a Korean page. Written
-// in 해요체 with the app's own terms (가나, 로마자, 탁음, 요음, 찾아보기), so
+// in 해요체 with the app's own terms (가나, 로마자, 탁음, 요음, 사전), so
 // the site and the screens it pictures use the same words.
 export const ko: Dictionary = {
   nav: {
@@ -185,7 +185,7 @@ export const ko: Dictionary = {
     eyebrow: '가나',
     titleLead: '일본어가 시작되는 곳에서',
     titleAccent: '시작하세요',
-    tabTitle: '가나',
+    tabTitle: '연습',
     hiragana: '히라가나',
     katakana: '가타카나',
     basic: '기본',
@@ -200,7 +200,7 @@ export const ko: Dictionary = {
       },
       {
         h: '누구나 무료',
-        p: '가나 탭은 무료 버전에 포함돼 있어요. Pro도, 계정도 필요 없고, Yumo의 다른 기능처럼 오프라인에서 작동해요.',
+        p: '연습 탭 맨 위의 가나 표는 무료 버전에 포함돼 있어요. Pro도, 계정도 필요 없고, Yumo의 다른 기능처럼 오프라인에서 작동해요.',
       },
     ],
   },
@@ -225,10 +225,10 @@ export const ko: Dictionary = {
     },
   },
   browse: {
-    eyebrow: '찾아보기',
+    eyebrow: '사전',
     titleLead: '사전 전체를',
     titleAccent: '검색해 보세요',
-    tabTitle: '찾아보기',
+    tabTitle: '사전',
     searchPlaceholder: '한자, 가나, 로마자, 뜻으로 검색…',
     all: '전체',
     points: [
@@ -238,7 +238,7 @@ export const ko: Dictionary = {
       },
       {
         h: 'N5는 무료, 모든 레벨은 Pro',
-        p: '무료 버전의 찾아보기는 N5 단어 {n5}개를 다뤄요. Yumo Pro를 사면 그 위의 모든 레벨이 열려요.',
+        p: '무료 버전의 사전은 N5 단어 {n5}개를 다뤄요. Yumo Pro를 사면 그 위의 모든 레벨이 열려요.',
       },
       {
         h: 'Yumo의 다른 기능처럼 오프라인으로',
@@ -349,7 +349,7 @@ export const ko: Dictionary = {
       },
       {
         q: '히라가나와 가타카나도 배울 수 있나요?',
-        a: '네. 가나 탭에서 두 문자를 로마자와 함께 보여 줘요. 기본 문자, 탁음과 반탁음, 요음이 있고, 가나를 탭하면 획순 연습이 열려요. Yumo Pro 구매 없이 무료예요.',
+        a: '네. 연습 탭 맨 위의 가나 표에서 두 문자를 로마자와 함께 보여 줘요. 기본 문자, 탁음과 반탁음, 요음이 있고, 가나를 탭하면 획순 연습이 열려요. Yumo Pro 구매 없이 무료예요.',
       },
       {
         q: '단어가 왜 바뀌지 않나요?',

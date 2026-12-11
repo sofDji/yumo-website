@@ -191,7 +191,7 @@ export const en = {
     eyebrow: 'Kana',
     titleLead: 'Start where Japanese',
     titleAccent: 'starts',
-    tabTitle: 'Kana',
+    tabTitle: 'Practice',
     hiragana: 'Hiragana',
     katakana: 'Katakana',
     basic: 'Basic',
@@ -206,7 +206,7 @@ export const en = {
       },
       {
         h: 'Free for everyone',
-        p: 'The Kana tab is part of the free tier. No Pro, no account, and it works offline like the rest of Yumo.',
+        p: 'The kana charts, at the top of the Practice tab, are part of the free tier. No Pro, no account, and they work offline like the rest of Yumo.',
       },
     ],
   },
@@ -231,10 +231,10 @@ export const en = {
     },
   },
   browse: {
-    eyebrow: 'Browse',
+    eyebrow: 'Dictionary',
     titleLead: 'The whole dictionary,',
     titleAccent: 'searchable',
-    tabTitle: 'Browse',
+    tabTitle: 'Dictionary',
     searchPlaceholder: 'Search kanji, kana, romaji, meaning…',
     all: 'All',
     points: [
@@ -244,7 +244,7 @@ export const en = {
       },
       {
         h: 'N5 free, every level with Pro',
-        p: 'On the free tier Browse covers N5 — {n5} words. Yumo Pro opens every level above it.',
+        p: 'On the free tier the Dictionary covers N5 — {n5} words. Yumo Pro opens every level above it.',
       },
       {
         h: 'Offline, like the rest of Yumo',
@@ -360,7 +360,7 @@ export const en = {
       },
       {
         q: 'Can I learn hiragana and katakana?',
-        a: 'Yes. The Kana tab shows both scripts with their romaji — the basic characters, dakuten and handakuten, and combinations — and tapping any kana opens stroke-order practice. It is free, with no Yumo Pro purchase needed.',
+        a: 'Yes. The kana charts at the top of the Practice tab show both scripts with their romaji — the basic characters, dakuten and handakuten, and combinations — and tapping any kana opens stroke-order practice. It is free, with no Yumo Pro purchase needed.',
       },
       {
         q: 'Why has the word not changed?',

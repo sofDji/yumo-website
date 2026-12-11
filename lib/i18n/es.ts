@@ -186,7 +186,7 @@ export const es: Dictionary = {
     eyebrow: 'Kana',
     titleLead: 'Empieza donde empieza',
     titleAccent: 'el japonés',
-    tabTitle: 'Kana',
+    tabTitle: 'Práctica',
     hiragana: 'Hiragana',
     katakana: 'Katakana',
     basic: 'Básicos',
@@ -201,7 +201,7 @@ export const es: Dictionary = {
       },
       {
         h: 'Gratis para todos',
-        p: 'La pestaña Kana forma parte de la versión gratuita. Sin Pro, sin cuenta, y funciona sin conexión como el resto de Yumo.',
+        p: 'Las tablas de kana, arriba de la pestaña Práctica, forman parte de la versión gratuita. Sin Pro, sin cuenta, y funcionan sin conexión como el resto de Yumo.',
       },
     ],
   },
@@ -226,10 +226,10 @@ export const es: Dictionary = {
     },
   },
   browse: {
-    eyebrow: 'Explorar',
+    eyebrow: 'Diccionario',
     titleLead: 'Todo el diccionario,',
     titleAccent: 'con buscador',
-    tabTitle: 'Explorar',
+    tabTitle: 'Diccionario',
     searchPlaceholder: 'Busca kanji, kana, romaji, significado…',
     all: 'Todos',
     points: [
@@ -239,7 +239,7 @@ export const es: Dictionary = {
       },
       {
         h: 'N5 gratis, todos los niveles con Pro',
-        p: 'En la versión gratuita, Explorar cubre N5: {n5} palabras. Yumo Pro abre todos los niveles superiores.',
+        p: 'En la versión gratuita, el Diccionario cubre N5: {n5} palabras. Yumo Pro abre todos los niveles superiores.',
       },
       {
         h: 'Sin conexión, como el resto de Yumo',
@@ -350,7 +350,7 @@ export const es: Dictionary = {
       },
       {
         q: '¿Puedo aprender hiragana y katakana?',
-        a: 'Sí. La pestaña Kana muestra los dos silabarios con su romaji (caracteres básicos, dakuten y handakuten, y combinaciones), y al tocar cualquier kana se abre la práctica del orden de trazos. Es gratis, sin necesidad de comprar Yumo Pro.',
+        a: 'Sí. Las tablas de kana, arriba de la pestaña Práctica, muestran los dos silabarios con su romaji (caracteres básicos, dakuten y handakuten, y combinaciones), y al tocar cualquier kana se abre la práctica del orden de trazos. Es gratis, sin necesidad de comprar Yumo Pro.',
       },
       {
         q: '¿Por qué no ha cambiado la palabra?',

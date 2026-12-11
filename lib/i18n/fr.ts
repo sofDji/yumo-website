@@ -183,7 +183,7 @@ export const fr: Dictionary = {
     eyebrow: 'Kana',
     titleLead: 'Commencez là où le japonais',
     titleAccent: 'commence',
-    tabTitle: 'Kana',
+    tabTitle: 'Pratique',
     hiragana: 'Hiragana',
     katakana: 'Katakana',
     basic: 'De base',
@@ -198,7 +198,7 @@ export const fr: Dictionary = {
       },
       {
         h: 'Gratuit pour tous',
-        p: "L'onglet Kana fait partie de la version gratuite. Pas de Pro, pas de compte, et il fonctionne hors ligne comme le reste de Yumo.",
+        p: "Les tableaux des kana, en haut de l'onglet Pratique, font partie de la version gratuite. Pas de Pro, pas de compte, et ils fonctionnent hors ligne comme le reste de Yumo.",
       },
     ],
   },
@@ -348,7 +348,7 @@ export const fr: Dictionary = {
       },
       {
         q: 'Puis-je apprendre les hiragana et les katakana ?',
-        a: "Oui. L'onglet Kana présente les deux alphabets avec leur romaji — caractères de base, dakuten et handakuten, et combinaisons — et toucher un kana ouvre l'entraînement à l'ordre des traits. C'est gratuit, sans achat de Yumo Pro.",
+        a: "Oui. Les tableaux des kana, en haut de l'onglet Pratique, présentent les deux alphabets avec leur romaji — caractères de base, dakuten et handakuten, et combinaisons — et toucher un kana ouvre l'entraînement à l'ordre des traits. C'est gratuit, sans achat de Yumo Pro.",
       },
       {
         q: "Pourquoi le mot n'a-t-il pas changé ?",

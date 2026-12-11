@@ -1,7 +1,7 @@
 // Copy for the /hiragana and /katakana reference pages, in every locale.
 //
 // Facts here are general facts about the Japanese writing system, or claims
-// the home page already makes about the app's Kana tab (both scripts with
+// the home page already makes about the app's kana charts (top of Practice) (both scripts with
 // romaji, stroke order practice, free). **bold** runs render through <Rich>.
 import type { Locale } from '../i18n/locales';
 
@@ -120,7 +120,7 @@ export const KANA_COPY: Record<Locale, KanaCopy> = {
     other: { hiragana: 'Katakana chart', katakana: 'Hiragana chart' },
     app: {
       title: 'Practise it in Yumo',
-      body: 'The Kana tab in Yumo has both charts with romaji. Tap a character to practise its stroke order with your finger. It is free, with no purchase needed.',
+      body: 'At the top of the Practice tab, Yumo has both charts with romaji. Tap a character to practise its stroke order with your finger. It is free, with no purchase needed.',
       cta: 'See Yumo',
     },
   },
@@ -213,7 +213,7 @@ export const KANA_COPY: Record<Locale, KanaCopy> = {
     other: { hiragana: 'Tableau des katakana', katakana: 'Tableau des hiragana' },
     app: {
       title: 'Entraînez-vous dans Yumo',
-      body: 'L’onglet Kana de Yumo contient les deux tableaux avec le romaji. Touchez un caractère pour vous entraîner à son ordre des traits avec le doigt. C’est gratuit, sans achat.',
+      body: 'En haut de l’onglet Pratique, Yumo contient les deux tableaux avec le romaji. Touchez un caractère pour vous entraîner à son ordre des traits avec le doigt. C’est gratuit, sans achat.',
       cta: 'Découvrir Yumo',
     },
   },
@@ -306,7 +306,7 @@ export const KANA_COPY: Record<Locale, KanaCopy> = {
     other: { hiragana: 'Katakana-Tabelle', katakana: 'Hiragana-Tabelle' },
     app: {
       title: 'Übe sie in Yumo',
-      body: 'Der Kana-Tab in Yumo enthält beide Tabellen mit Romaji. Tippe auf ein Zeichen, um seine Strichfolge mit dem Finger zu üben. Kostenlos, ohne Kauf.',
+      body: 'Oben im Tab „Üben“ hat Yumo beide Tabellen mit Romaji. Tippe auf ein Zeichen, um seine Strichfolge mit dem Finger zu üben. Kostenlos, ohne Kauf.',
       cta: 'Yumo ansehen',
     },
   },
@@ -399,7 +399,7 @@ export const KANA_COPY: Record<Locale, KanaCopy> = {
     other: { hiragana: 'Tabla de katakana', katakana: 'Tabla de hiragana' },
     app: {
       title: 'Practícalo en Yumo',
-      body: 'La pestaña Kana de Yumo tiene las dos tablas con romaji. Toca un carácter para practicar su orden de trazos con el dedo. Es gratis, sin compra.',
+      body: 'Arriba de la pestaña Práctica, Yumo tiene las dos tablas con romaji. Toca un carácter para practicar su orden de trazos con el dedo. Es gratis, sin compra.',
       cta: 'Ver Yumo',
     },
   },
@@ -492,7 +492,7 @@ export const KANA_COPY: Record<Locale, KanaCopy> = {
     other: { hiragana: '가타카나표', katakana: '히라가나표' },
     app: {
       title: 'Yumo에서 연습해 보세요',
-      body: 'Yumo의 가나 탭에 두 표가 로마자와 함께 있어요. 글자를 탭하면 손가락으로 획순을 연습할 수 있어요. 구매 없이 무료예요.',
+      body: 'Yumo의 연습 탭 맨 위에 두 표가 로마자와 함께 있어요. 글자를 탭하면 손가락으로 획순을 연습할 수 있어요. 구매 없이 무료예요.',
       cta: 'Yumo 보기',
     },
   },
@@ -585,7 +585,7 @@ export const KANA_COPY: Record<Locale, KanaCopy> = {
     other: { hiragana: 'Bảng chữ Katakana', katakana: 'Bảng chữ Hiragana' },
     app: {
       title: 'Luyện tập trong Yumo',
-      body: 'Tab Kana trong Yumo có cả hai bảng kèm romaji. Chạm vào một chữ để luyện thứ tự nét bằng ngón tay. Miễn phí, không cần mua.',
+      body: 'Ở đầu tab Luyện tập, Yumo có cả hai bảng kèm romaji. Chạm vào một chữ để luyện thứ tự nét bằng ngón tay. Miễn phí, không cần mua.',
       cta: 'Xem Yumo',
     },
   },

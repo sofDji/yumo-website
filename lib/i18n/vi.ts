@@ -185,7 +185,7 @@ export const vi: Dictionary = {
     eyebrow: 'Kana',
     titleLead: 'Bắt đầu từ nơi tiếng Nhật',
     titleAccent: 'bắt đầu',
-    tabTitle: 'Kana',
+    tabTitle: 'Luyện tập',
     hiragana: 'Hiragana',
     katakana: 'Katakana',
     basic: 'Cơ bản',
@@ -200,7 +200,7 @@ export const vi: Dictionary = {
       },
       {
         h: 'Miễn phí cho tất cả',
-        p: 'Tab Kana thuộc bản miễn phí. Không cần Pro, không cần tài khoản, và không cần mạng như phần còn lại của Yumo.',
+        p: 'Bảng kana ở đầu tab Luyện tập thuộc bản miễn phí. Không cần Pro, không cần tài khoản, và không cần mạng như phần còn lại của Yumo.',
       },
     ],
   },
@@ -224,10 +224,10 @@ export const vi: Dictionary = {
     },
   },
   browse: {
-    eyebrow: 'Tra cứu',
+    eyebrow: 'Từ điển',
     titleLead: 'Toàn bộ từ điển,',
     titleAccent: 'tìm được ngay',
-    tabTitle: 'Tra cứu',
+    tabTitle: 'Từ điển',
     searchPlaceholder: 'Tìm kanji, kana, romaji, nghĩa…',
     all: 'Tất cả',
     points: [
@@ -237,7 +237,7 @@ export const vi: Dictionary = {
       },
       {
         h: 'N5 miễn phí, mọi cấp độ với Pro',
-        p: 'Với bản miễn phí, phần Tra cứu gồm N5: {n5} từ. Yumo Pro mở tất cả các cấp độ cao hơn.',
+        p: 'Với bản miễn phí, phần Từ điển gồm N5: {n5} từ. Yumo Pro mở tất cả các cấp độ cao hơn.',
       },
       {
         h: 'Không cần mạng, như phần còn lại của Yumo',
@@ -348,7 +348,7 @@ export const vi: Dictionary = {
       },
       {
         q: 'Tôi có thể học hiragana và katakana không?',
-        a: 'Có. Tab Kana hiện cả hai bảng chữ cùng romaji: chữ cơ bản, dakuten và handakuten, và chữ ghép. Chạm vào bất kỳ kana nào để luyện thứ tự nét. Phần này miễn phí, không cần mua Yumo Pro.',
+        a: 'Có. Bảng kana ở đầu tab Luyện tập hiện cả hai bảng chữ cùng romaji: chữ cơ bản, dakuten và handakuten, và chữ ghép. Chạm vào bất kỳ kana nào để luyện thứ tự nét. Phần này miễn phí, không cần mua Yumo Pro.',
       },
       {
         q: 'Vì sao từ chưa đổi?',

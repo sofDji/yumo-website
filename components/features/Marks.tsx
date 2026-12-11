@@ -61,7 +61,7 @@ export function ScheduleMark() {
   );
 }
 
-// The app's Browse tab in miniature: a query part-typed, and the level filter
+// The app's Dictionary tab in miniature: a query part-typed, and the level filter
 // under it. あか is the reading of the word the meanings card is holding.
 export function BrowseMark() {
   return (
