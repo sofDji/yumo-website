@@ -20,7 +20,9 @@ export default function robots(): MetadataRoute.Robots {
         // seven pages; nothing under /_next/ is linked, so nothing is indexed.
       },
     ],
-    sitemap: `${SITE_URL}/sitemap.xml`,
+    // Both forms list the same pages; the text one is there because Search
+    // Console has never read the XML one (see app/sitemap.txt/route.ts).
+    sitemap: [`${SITE_URL}/sitemap.xml`, `${SITE_URL}/sitemap.txt`],
     // No `host:` line. It is a Yandex extension that Google ignores, and an
     // unrecognised directive in robots.txt is noise in a file whose whole job
     // is being unambiguous to a parser.

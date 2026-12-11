@@ -4,6 +4,7 @@ import { getDictionary } from '../i18n';
 import { LOCALES, LOCALE_TAG } from '../i18n/locales';
 import robots from '../../app/robots';
 import sitemap from '../../app/sitemap';
+import { GET } from '../../app/sitemap.txt/route';
 import { N5_WORDS } from '../jlpt/n5';
 import { faqItems } from '../faq';
 import { SHARE_IMAGES, appBannerMetadata, shareMetadata } from '../metadata';
@@ -154,6 +155,17 @@ describe('sitemap', () => {
     for (const entry of entries) {
       expect(Object.keys(entry)).toEqual(['url', 'lastModified', 'changeFrequency', 'priority']);
     }
+  });
+});
+
+describe('text sitemap', () => {
+  it('lists exactly the routes of the XML sitemap, one URL per line', async () => {
+    const body = await GET().text();
+    expect(body.trim().split('\n').sort()).toEqual(sitemap().map((e) => e.url).sort());
+  });
+
+  it('is named in robots.txt next to the XML one', () => {
+    expect([robots().sitemap].flat()).toEqual([`${SITE_URL}/sitemap.xml`, `${SITE_URL}/sitemap.txt`]);
   });
 });
 
