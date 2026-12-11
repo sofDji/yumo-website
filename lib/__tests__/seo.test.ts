@@ -33,6 +33,7 @@ import {
   SUPPORT_EMAIL,
   storeState,
   storeUrls,
+  WEB_APP_URL,
 } from '../site';
 
 type Node = Record<string, unknown>;
@@ -428,6 +429,38 @@ describe('Android FAQ answer', () => {
       const soon = getDictionary(locale).faq.playSoon;
       expect(androidAnswer(locale).includes(soon)).toBe(PLAY_STORE_URL === '');
       expect(androidAnswer(locale)).toBe(androidAnswer(locale).trim());
+    }
+  });
+});
+
+describe('Yumo on the web, in the Android answer', () => {
+  it('stays out of the answer until WEB_APP_URL is filled', () => {
+    for (const locale of LOCALES) {
+      const dict = getDictionary(locale);
+      const android = faqItems(locale, dict.faq).find((item) => item.q.includes('Android'))!.a;
+      const shown = WEB_APP_URL !== '' && PLAY_STORE_URL === '';
+      expect(android.includes(fill(dict.faq.webApp, { url: WEB_APP_URL })), locale).toBe(shown);
+      expect(android, locale).not.toMatch(/ {2}|\{/);
+    }
+  });
+
+  it('reads as a whole sentence once the address is filled in', () => {
+    for (const locale of LOCALES) {
+      const sentence = fill(getDictionary(locale).faq.webApp, { url: 'https://example.com' });
+      expect(sentence, locale).toContain('https://example.com');
+      expect(sentence, locale).not.toContain('{');
+    }
+  });
+});
+
+describe('"What is Yumo?" answer', () => {
+  it('names Android as available only once Play lists the app', () => {
+    for (const locale of LOCALES) {
+      const dict = getDictionary(locale);
+      const first = faqItems(locale, dict.faq)[0].a;
+      const expected = PLAY_STORE_URL === '' ? dict.faq.platformsSoon : dict.faq.platforms;
+      expect(first.includes(expected), locale).toBe(true);
+      expect(first.includes('{'), locale).toBe(false);
     }
   });
 });

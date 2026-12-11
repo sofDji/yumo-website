@@ -52,7 +52,7 @@ export function Landing({ locale }: { locale: Locale }) {
         <PrivacySection t={t.privacy} />
         {/* {price} stays a placeholder here: the FAQ fills it with the visitor's
             storefront price once it knows it. */}
-        <Faq locale={locale} t={{ ...t.faq, items: faqItems(locale, t.faq, '{price}') }} />
+        <Faq locale={locale} t={{ eyebrow: t.faq.eyebrow, title: t.faq.title, items: faqItems(locale, t.faq, '{price}') }} />
       </main>
       <Footer locale={locale} t={t.footer} />
     </>

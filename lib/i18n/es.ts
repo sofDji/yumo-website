@@ -321,11 +321,16 @@ export const es: Dictionary = {
   faq: {
     eyebrow: 'Preguntas',
     title: 'Antes de que preguntes',
-    playSoon: 'La versión para Android llegará pronto a Google Play.',
+    playSoon: 'Todavía no: estamos trabajando en la versión para Android, que aún no está en Google Play.',
+    // Fills {platforms} in the first answer: Android joins it once Play lists the app.
+    platforms: 'iPhone y Android',
+    platformsSoon: 'iPhone, con una versión para Android en camino',
+    // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
+    webApp: 'Mientras tanto, en un teléfono Android puedes usar Yumo en la web, en {url}: el Traductor y todas las funciones de la app, salvo el widget.',
     items: [
       {
         q: '¿Qué es Yumo?',
-        a: "Yumo es una app para aprender japonés en iPhone y Android. Su widget pone una palabra japonesa nueva en tu pantalla de bloqueo o de inicio cada pocas horas, y en iPhone su Traductor convierte cualquier frase en japonés natural y la explica palabra por palabra. El nivel N5 y {free} traducciones a la semana son gratis; una compra única de Yumo Pro por {price} desbloquea las {total} palabras, del N5 al N1, y Pro+ hace las traducciones ilimitadas.",
+        a: "Yumo es una app para aprender japonés en {platforms}. Su widget pone una palabra japonesa nueva en tu pantalla de bloqueo o de inicio cada pocas horas, y en iPhone su Traductor convierte cualquier frase en japonés natural y la explica palabra por palabra. El nivel N5 y {free} traducciones a la semana son gratis; una compra única de Yumo Pro por {price} desbloquea las {total} palabras, del N5 al N1, y Pro+ hace las traducciones ilimitadas.",
       },
       {
         q: "¿Cómo funciona el Traductor?",
@@ -353,7 +358,7 @@ export const es: Dictionary = {
       },
       {
         q: '¿Funciona en Android?',
-        a: 'Sí, como widget de pantalla de inicio. Los teléfonos Android no tienen widgets de pantalla de bloqueo, así que esa parte es solo para iPhone. {playSoon}',
+        a: '{playSoon} {web} En Android, Yumo es un widget de pantalla de inicio: los teléfonos Android no tienen widgets de pantalla de bloqueo, así que esa parte sigue siendo solo para iPhone.',
       },
       {
         q: '¿Yumo Pro es una suscripción?',

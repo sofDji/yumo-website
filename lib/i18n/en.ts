@@ -328,14 +328,19 @@ export const en = {
     title: 'Before you ask',
     // Fills {playSoon} in the Android answer until Google Play lists the app,
     // then lib/faq drops it.
-    playSoon: 'The Android version is coming to Google Play soon.',
+    playSoon: 'Not yet: we are working on the Android version, and it is not on Google Play yet.',
+    // Fills {platforms} in the first answer: Android joins it once Play lists the app.
+    platforms: 'iPhone and Android',
+    platformsSoon: 'iPhone, with an Android version in the works',
+    // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
+    webApp: 'In the meantime, on an Android phone you can use Yumo on the web at {url}: the Translator and every feature of the app, except the widget.',
     items: [
       // First, and so open by default: the one sentence an answer engine can
       // lift whole to say what Yumo is. Without it the page never names the
       // product in a definition, and "Yumo" reads as a typo for similar names.
       {
         q: 'What is Yumo?',
-        a: 'Yumo is a Japanese learning app for iPhone and Android. Its widget puts a new Japanese word on your Lock Screen or Home Screen every few hours, and on iPhone its Translator turns any sentence into natural Japanese and explains it word by word. The N5 level and {free} translations a week are free; a one-time {price} Yumo Pro purchase unlocks all {total} words, N5 to N1, and Pro+ makes translations unlimited.',
+        a: 'Yumo is a Japanese learning app for {platforms}. Its widget puts a new Japanese word on your Lock Screen or Home Screen every few hours, and on iPhone its Translator turns any sentence into natural Japanese and explains it word by word. The N5 level and {free} translations a week are free; a one-time {price} Yumo Pro purchase unlocks all {total} words, N5 to N1, and Pro+ makes translations unlimited.',
       },
       {
         q: 'How does the Translator work?',
@@ -363,7 +368,7 @@ export const en = {
       },
       {
         q: 'Does it work on Android?',
-        a: 'Yes, as a home-screen widget. Android phones have no Lock Screen widgets, so that part is iPhone only. {playSoon}',
+        a: '{playSoon} {web} On Android, Yumo is a home-screen widget: Android phones have no Lock Screen widgets, so that part stays iPhone only.',
       },
       {
         q: 'Is Yumo Pro a subscription?',

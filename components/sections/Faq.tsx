@@ -8,7 +8,12 @@ import { fill, type Dictionary, type Locale } from '@/lib/i18n';
 import { formatPrice } from '@/lib/local-price';
 import { EASE } from '@/lib/motion';
 
-export function Faq({ locale, t }: { locale: Locale; t: Dictionary['faq'] }) {
+// Only what the accordion shows: the placeholder texts in Dictionary['faq']
+// (playSoon, platforms, webApp) are already filled into the answers, and
+// passing them would ship them, unused, in the page's client payload.
+type FaqCopy = Pick<Dictionary['faq'], 'eyebrow' | 'title' | 'items'>;
+
+export function Faq({ locale, t }: { locale: Locale; t: FaqCopy }) {
   const [open, setOpen] = useState(0);
   const price = formatPrice(useLocalPrice(), locale);
   const reduced = useReducedMotion();

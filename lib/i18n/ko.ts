@@ -320,11 +320,16 @@ export const ko: Dictionary = {
   faq: {
     eyebrow: '질문',
     title: '자주 묻는 질문',
-    playSoon: 'Android 버전은 곧 Google Play에 출시돼요.',
+    playSoon: '아직은 아니에요. Android 버전을 만들고 있고, 아직 Google Play에는 없어요.',
+    // Fills {platforms} in the first answer: Android joins it once Play lists the app.
+    platforms: 'iPhone과 Android용',
+    platformsSoon: 'iPhone용(Android 버전 준비 중)',
+    // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
+    webApp: '그동안 Android 휴대폰에서는 웹({url})에서 Yumo를 쓸 수 있어요. 위젯을 빼고 번역기와 앱의 모든 기능이 있어요.',
     items: [
       {
         q: 'Yumo는 어떤 앱인가요?',
-        a: "Yumo는 iPhone과 Android용 일본어 학습 앱이에요. 위젯이 몇 시간마다 잠금 화면이나 홈 화면에 새로운 일본어 단어를 띄워 주고, iPhone에서는 번역기가 어떤 문장이든 자연스러운 일본어로 바꾸고 단어별로 설명해 줘요. N5 레벨과 매주 번역 {free}회는 무료이고, {price}의 Yumo Pro를 한 번 구매하면 N5부터 N1까지 {total}개 단어가 모두 열리며, Pro+는 번역을 무제한으로 만들어 줘요.",
+        a: "Yumo는 {platforms} 일본어 학습 앱이에요. 위젯이 몇 시간마다 잠금 화면이나 홈 화면에 새로운 일본어 단어를 띄워 주고, iPhone에서는 번역기가 어떤 문장이든 자연스러운 일본어로 바꾸고 단어별로 설명해 줘요. N5 레벨과 매주 번역 {free}회는 무료이고, {price}의 Yumo Pro를 한 번 구매하면 N5부터 N1까지 {total}개 단어가 모두 열리며, Pro+는 번역을 무제한으로 만들어 줘요.",
       },
       {
         q: "번역기는 어떻게 작동하나요?",
@@ -352,7 +357,7 @@ export const ko: Dictionary = {
       },
       {
         q: 'Android에서도 쓸 수 있나요?',
-        a: '네, 홈 화면 위젯으로 쓸 수 있어요. Android 휴대폰에는 잠금 화면 위젯이 없어서 그 부분은 iPhone 전용이에요. {playSoon}',
+        a: '{playSoon} {web} Android에서 Yumo는 홈 화면 위젯으로 동작해요. Android 휴대폰에는 잠금 화면 위젯이 없어서 그 부분은 iPhone 전용이에요.',
       },
       {
         q: 'Yumo Pro는 구독인가요?',

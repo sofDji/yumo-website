@@ -319,11 +319,16 @@ export const vi: Dictionary = {
   faq: {
     eyebrow: 'Câu hỏi',
     title: 'Trước khi bạn hỏi',
-    playSoon: 'Phiên bản Android sắp có trên Google Play.',
+    playSoon: 'Chưa có: chúng tôi đang phát triển phiên bản Android, hiện chưa có trên Google Play.',
+    // Fills {platforms} in the first answer: Android joins it once Play lists the app.
+    platforms: 'iPhone và Android',
+    platformsSoon: 'iPhone, phiên bản Android đang được phát triển',
+    // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
+    webApp: 'Trong lúc chờ, trên điện thoại Android bạn có thể dùng Yumo trên web tại {url}: có Trình dịch và mọi tính năng của app, trừ tiện ích.',
     items: [
       {
         q: 'Yumo là gì?',
-        a: "Yumo là app học tiếng Nhật cho iPhone và Android. Tiện ích của Yumo đưa một từ tiếng Nhật mới lên màn hình khóa hoặc màn hình chính sau mỗi vài giờ, và trên iPhone, Trình dịch biến bất kỳ câu nào thành tiếng Nhật tự nhiên rồi giải thích từng từ. Cấp N5 và {free} lượt dịch mỗi tuần là miễn phí; mua Yumo Pro một lần với giá {price} để mở khóa toàn bộ {total} từ từ N5 đến N1, và Pro+ cho dịch không giới hạn.",
+        a: "Yumo là app học tiếng Nhật cho {platforms}. Tiện ích của Yumo đưa một từ tiếng Nhật mới lên màn hình khóa hoặc màn hình chính sau mỗi vài giờ, và trên iPhone, Trình dịch biến bất kỳ câu nào thành tiếng Nhật tự nhiên rồi giải thích từng từ. Cấp N5 và {free} lượt dịch mỗi tuần là miễn phí; mua Yumo Pro một lần với giá {price} để mở khóa toàn bộ {total} từ từ N5 đến N1, và Pro+ cho dịch không giới hạn.",
       },
       {
         q: "Trình dịch hoạt động thế nào?",
@@ -351,7 +356,7 @@ export const vi: Dictionary = {
       },
       {
         q: 'Yumo có chạy trên Android không?',
-        a: 'Có, dưới dạng tiện ích màn hình chính. Điện thoại Android không có tiện ích màn hình khóa, nên phần đó chỉ có trên iPhone. {playSoon}',
+        a: '{playSoon} {web} Trên Android, Yumo là tiện ích màn hình chính: điện thoại Android không có tiện ích màn hình khóa, nên phần đó chỉ có trên iPhone.',
       },
       {
         q: 'Yumo Pro có phải là thuê bao không?',

@@ -15,6 +15,13 @@ export const APP_STORE_URL: string =
   APP_STORE_ID === '' ? '' : `https://apps.apple.com/app/yumo-learn-japanese-kanji/id${APP_STORE_ID}`;
 export const PLAY_STORE_URL: string = '';
 
+// Yumo on the web: the Translator and every app feature except the widget,
+// in a browser. Same launch switch as the stores: while it is empty nothing
+// mentions it. Fill it on release day and the Android FAQ answer starts
+// pointing Android visitors there (until Google Play lists the app). Also add
+// it to public/llms.txt by hand that day.
+export const WEB_APP_URL: string = '';
+
 // The average App Store rating, shown without a count while the count is small.
 // Update it by hand from App Store Connect.
 export const APP_STORE_RATING = '4.9';

@@ -319,11 +319,16 @@ export const de: Dictionary = {
   faq: {
     eyebrow: 'Fragen',
     title: 'Bevor du fragst',
-    playSoon: 'Die Android-Version kommt bald zu Google Play.',
+    playSoon: 'Noch nicht: Wir arbeiten an der Android-Version, bei Google Play gibt es sie noch nicht.',
+    // Fills {platforms} in the first answer: Android joins it once Play lists the app.
+    platforms: 'iPhone und Android',
+    platformsSoon: 'iPhone, eine Android-Version ist in Arbeit',
+    // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
+    webApp: 'Bis dahin kannst du Yumo auf einem Android-Handy im Web nutzen, unter {url}: mit dem Übersetzer und allen Funktionen der App, außer dem Widget.',
     items: [
       {
         q: 'Was ist Yumo?',
-        a: "Yumo ist eine App zum Japanischlernen für iPhone und Android. Ihr Widget zeigt dir alle paar Stunden ein neues japanisches Wort auf dem Sperr- oder Home-Bildschirm, und auf dem iPhone macht ihr Übersetzer aus jedem Satz natürliches Japanisch und erklärt ihn Wort für Wort. Die Stufe N5 und {free} Übersetzungen pro Woche sind kostenlos; ein einmaliger Kauf von Yumo Pro für {price} schaltet alle {total} Wörter frei, von N5 bis N1, und Pro+ macht die Übersetzungen unbegrenzt.",
+        a: "Yumo ist eine App zum Japanischlernen für {platforms}. Ihr Widget zeigt dir alle paar Stunden ein neues japanisches Wort auf dem Sperr- oder Home-Bildschirm, und auf dem iPhone macht ihr Übersetzer aus jedem Satz natürliches Japanisch und erklärt ihn Wort für Wort. Die Stufe N5 und {free} Übersetzungen pro Woche sind kostenlos; ein einmaliger Kauf von Yumo Pro für {price} schaltet alle {total} Wörter frei, von N5 bis N1, und Pro+ macht die Übersetzungen unbegrenzt.",
       },
       {
         q: "Wie funktioniert der Übersetzer?",
@@ -351,7 +356,7 @@ export const de: Dictionary = {
       },
       {
         q: 'Funktioniert es auf Android?',
-        a: 'Ja, als Widget für den Home-Bildschirm. Android-Handys haben keine Sperrbildschirm-Widgets, diesen Teil gibt es also nur auf dem iPhone. {playSoon}',
+        a: '{playSoon} {web} Auf Android ist Yumo ein Widget für den Home-Bildschirm: Android-Handys haben keine Sperrbildschirm-Widgets, dieser Teil bleibt also dem iPhone vorbehalten.',
       },
       {
         q: 'Ist Yumo Pro ein Abo?',

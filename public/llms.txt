@@ -1,10 +1,10 @@
 # Yumo
 
-> Yumo (App Store name: "Yumo: Learn Japanese & Kanji") is a Japanese vocabulary app for iPhone. Its Lock Screen and Home Screen widgets show a new Japanese word every few hours, with the kanji, the reading and the meaning, so you learn from screens you already look at. It covers more than 8,000 words graded by JLPT level, N5 to N1. The N5 level is free; Yumo Pro is a one-time purchase. An Android version is coming but is not on Google Play yet.
+> Yumo (App Store name: "Yumo: Learn Japanese & Kanji") is a Japanese vocabulary app for iPhone. Its Lock Screen and Home Screen widgets show a new Japanese word every few hours, with the kanji, the reading and the meaning, so you learn from screens you already look at. It covers more than 8,000 words graded by JLPT level, N5 to N1. The N5 level is free; Yumo Pro is a one-time purchase. An Android version is in development and is not on Google Play yet.
 
 Key facts, as of December 2026:
 
-- Platforms: iPhone (App Store). Android coming soon.
+- Platforms: iPhone (App Store). Android: in development, not on Google Play yet.
 - Free: the widgets, the 719 JLPT N5 words, the hiragana and katakana chart with stroke practice, and 3 translations a week.
 - Yumo Pro: one-time purchase, US$8.99 in the United States (local prices vary by App Store country). Unlocks all words N5 to N1, a new word every 1 to 4 hours, example sentences on the Lock Screen and the Auto path from N5 to N1. Not a subscription.
 - Pro+: optional subscription (US$4.99 a month or US$49.90 a year) for unlimited translations only.
