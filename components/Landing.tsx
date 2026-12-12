@@ -3,6 +3,7 @@ import { NavBar } from '@/components/chrome/NavBar';
 import { Hero } from '@/components/hero/Hero';
 import { BrowseSection } from '@/components/sections/BrowseSection';
 import { Faq } from '@/components/sections/Faq';
+import { DevicesSection } from '@/components/sections/DevicesSection';
 import { Features } from '@/components/sections/Features';
 import { HowItWorks } from '@/components/sections/HowItWorks';
 import { JlptLadder } from '@/components/sections/JlptLadder';
@@ -16,6 +17,7 @@ import { TranslatorSection } from '@/components/sections/TranslatorSection';
 import { WidgetSection } from '@/components/sections/WidgetSection';
 import { faqItems } from '@/lib/faq';
 import { getDictionary, numberFormat, type Locale } from '@/lib/i18n';
+import { WEB_APP_LIVE } from '@/lib/web-app';
 import { STORY_MAKER_LIVE, TRANSLATOR_LIVE } from '@/lib/site';
 
 // Every locale route renders this; the only difference is the dictionary and
@@ -40,6 +42,7 @@ export function Landing({ locale }: { locale: Locale }) {
         {TRANSLATOR_LIVE && (
           <TranslatorSection locale={locale} t={t.translator} getApp={t.nav.getIphone} />
         )}
+        {WEB_APP_LIVE && <DevicesSection locale={locale} />}
         <HowItWorks locale={locale} t={t.how} />
         <LockScreenSection locale={locale} t={t.lockScreen} guideLink />
         <WidgetSection locale={locale} t={t.homeScreen} />

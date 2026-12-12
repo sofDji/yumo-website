@@ -1,6 +1,7 @@
 'use client';
 
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
+import { useReducedMotion } from '@/lib/use-reduced-motion';
 import { useEffect, useState } from 'react';
 import { EASE } from '@/lib/motion';
 import type { Locale } from '@/lib/i18n';

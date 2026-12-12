@@ -333,7 +333,7 @@ export const en = {
     platforms: 'iPhone and Android',
     platformsSoon: 'iPhone, with an Android version in the works',
     // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
-    webApp: 'In the meantime, on an Android phone you can use Yumo on the web at {url}: the Translator and every feature of the app, except the widget.',
+    webApp: 'In the meantime, on an Android phone you can use Yumo on the web at {url}: the Translator, the dictionary, the kana charts and practice.',
     items: [
       // First, and so open by default: the one sentence an answer engine can
       // lift whole to say what Yumo is. Without it the page never names the

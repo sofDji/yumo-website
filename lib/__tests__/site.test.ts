@@ -79,26 +79,26 @@ describe('store listings', () => {
 describe('floating app banner', () => {
   it('offers nothing while no store lists the app', () => {
     for (const ua of Object.values(UA)) {
-      expect(bannerStore(ua, 'coming-soon')).toBeNull();
+      expect(bannerStore(ua, 'coming-soon', false)).toBeNull();
     }
   });
 
   it('never sends an Android phone to the App Store', () => {
-    expect(bannerStore(UA.android, 'ios')).toBeNull();
-    expect(bannerStore(UA.iphone, 'ios')).toBe('ios');
-    expect(bannerStore(UA.desktop, 'ios')).toBe('ios');
+    expect(bannerStore(UA.android, 'ios', false)).toBeNull();
+    expect(bannerStore(UA.iphone, 'ios', false)).toBe('ios');
+    expect(bannerStore(UA.desktop, 'ios', false)).toBe('ios');
   });
 
   it('never sends an iPhone to Google Play', () => {
-    expect(bannerStore(UA.iphone, 'android')).toBeNull();
-    expect(bannerStore(UA.android, 'android')).toBe('android');
-    expect(bannerStore(UA.desktop, 'android')).toBe('android');
+    expect(bannerStore(UA.iphone, 'android', false)).toBeNull();
+    expect(bannerStore(UA.android, 'android', false)).toBe('android');
+    expect(bannerStore(UA.desktop, 'android', false)).toBe('android');
   });
 
   it("offers each visitor their own phone's store once both are live", () => {
-    expect(bannerStore(UA.iphone, 'live')).toBe('ios');
-    expect(bannerStore(UA.android, 'live')).toBe('android');
-    expect(bannerStore(UA.desktop, 'live')).toBe('ios');
+    expect(bannerStore(UA.iphone, 'live', false)).toBe('ios');
+    expect(bannerStore(UA.android, 'live', false)).toBe('android');
+    expect(bannerStore(UA.desktop, 'live', false)).toBe('ios');
   });
 
   it('reads the real listings by default', () => {

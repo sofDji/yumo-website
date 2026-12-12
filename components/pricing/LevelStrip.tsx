@@ -1,6 +1,6 @@
 'use client';
 
-import { useReducedMotion } from 'framer-motion';
+import { useReducedMotion } from '@/lib/use-reduced-motion';
 import { useEffect, useState } from 'react';
 import { LEVELS, LEVEL_COLORS, LEVEL_LABELS } from '@/lib/tokens';
 

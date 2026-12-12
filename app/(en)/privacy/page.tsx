@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective December 3, 2026">
+    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective December 12, 2026">
       <JsonLd
         data={pageGraph({
           locale: 'en',
@@ -170,6 +170,20 @@ export default function PrivacyPage() {
         can see your device&apos;s IP address as with any web request. We
         don&apos;t receive the link or the image. Sharing the finished image is
         up to you, through the apps you choose.
+      </p>
+
+      <h2>Yumo on the web</h2>
+      <p>
+        Yumo also runs in a browser, at{' '}
+        <a href="https://app.yumo.lol">app.yumo.lol</a>. It needs an account, the
+        same one as the app&apos;s Translator, and what is said above about that
+        account and your translations applies there too. It uses cookies only to
+        keep you signed in and remember your language. Your saved words and
+        practice progress stay in your browser&apos;s storage. If you speak a
+        sentence, your browser turns it into text: some browsers, such as Chrome,
+        send the audio to their maker to do so. A sentence you type on this
+        website is not sent to us until you are signed in there. It waits in your
+        browser, and is then translated like any other.
       </p>
 
       <h2>This website</h2>

@@ -1,6 +1,6 @@
 'use client';
 
-import { useReducedMotion } from 'framer-motion';
+import { useReducedMotion } from '@/lib/use-reduced-motion';
 import { useEffect, useState } from 'react';
 import type { Dictionary } from '@/lib/i18n';
 import { BASIC_ROWS, toKatakana } from '@/lib/kana';

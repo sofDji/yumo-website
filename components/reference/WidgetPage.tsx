@@ -1,6 +1,6 @@
 import { LockScreenSection } from '@/components/sections/LockScreenSection';
 import { WidgetSection } from '@/components/sections/WidgetSection';
-import { StoreCta } from '@/components/ui/StoreCta';
+import { Stores } from '@/components/ui/StoreCta';
 import { plain } from '@/components/jlpt/Rich';
 import { fill, getDictionary, localePath, numberFormat, type Locale } from '@/lib/i18n';
 import { WIDGET_COPY } from '@/lib/reference/widget-copy';
@@ -49,7 +49,7 @@ export function WidgetPage({ locale }: { locale: Locale }) {
         <>
           <p className="max-w-prose text-[17px]">{plain(fill(copy.intro, values))}</p>
           <div className="pt-4">
-            <StoreCta t={t.cta} />
+            <Stores t={t.cta} />
           </div>
         </>
       }

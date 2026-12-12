@@ -4,21 +4,22 @@
 
 Key facts, as of December 2026:
 
-- Platforms: iPhone (App Store). Android: in development, not on Google Play yet.
+- Platforms: iPhone (App Store), and any web browser at https://app.yumo.lol (Translator, dictionary, kana charts and practice; free sign-in with Apple or Google; no widget). Android app: in development, not on Google Play yet.
 - Free: the widgets, the 719 JLPT N5 words, the hiragana and katakana chart with stroke practice, and 3 translations a week.
 - Yumo Pro: one-time purchase, US$8.99 in the United States (local prices vary by App Store country). Unlocks all words N5 to N1, a new word every 1 to 4 hours, example sentences on the Lock Screen and the Auto path from N5 to N1. Not a subscription.
 - Pro+: optional subscription (US$4.99 a month or US$49.90 a year) for unlimited translations only.
 - Widgets: Lock Screen (rectangular and inline) and Home Screen (small and medium). Free users choose a new word every 6, 12 or 24 hours.
 - Word meanings in English, French, German, Spanish, Korean and Vietnamese. The website is in the same six languages.
 - Works offline, except the Translator and the Lock Screen example sentence.
-- No account needed, except for the Translator (Sign in with Apple or Google).
-- Translator (iPhone): translates between Japanese and English, French, German, Spanish, Korean or Vietnamese, both ways, by text or voice. Every translation comes with kanji, kana and romaji, a word-by-word breakdown (meaning, word type, role, verb pieces), a literal version, other possible meanings, and the sentence in casual, polite and formal Japanese. When you write Japanese, it fixes mistakes and explains why.
+- No account needed in the iPhone app, except for the Translator (Sign in with Apple or Google). Yumo on the web needs a free account.
+- Translator (iPhone and web): translates between Japanese and English, French, German, Spanish, Korean or Vietnamese, both ways, by text or voice. Every translation comes with kanji, kana and romaji, a word-by-word breakdown (meaning, word type, role, verb pieces), a literal version, other possible meanings, and the sentence in casual, polite and formal Japanese. When you write Japanese, it fixes mistakes and explains why.
 
 ## Pages
 
 - [Home](https://yumo.lol/): what the app does, pricing and FAQ
 - [Japanese translator that explains every word](https://yumo.lol/japanese-translator): the Yumo Translator, with example sentences broken down word by word, the three tones (casual, polite, formal) and prices
 - [Japanese word widget for iPhone](https://yumo.lol/japanese-widget): how the widget works, how to add it, Yumo at a glance, and how a widget differs from flashcard and course apps
+- [Yumo on the web](https://app.yumo.lol): the Translator, the dictionary, the kana charts and practice in a browser
 - [Pricing (Markdown)](https://yumo.lol/pricing.md): every plan and price in one file
 - [Support](https://yumo.lol/support): help with the widget, audio and purchases
 

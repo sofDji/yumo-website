@@ -1,6 +1,7 @@
 'use client';
 
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
+import { useReducedMotion } from '@/lib/use-reduced-motion';
 import { useState } from 'react';
 import { Section } from '@/components/layout/Section';
 import { useLocalPrice } from '@/components/ui/LocalPrice';

@@ -6,7 +6,12 @@ import { Logo } from '@/components/ui/Logo';
 import { Pill } from '@/components/ui/Pill';
 import { localePath, type Dictionary, type Locale } from '@/lib/i18n';
 import { APP_STORE_URL, PLAY_STORE_URL, storeState, type StoreState } from '@/lib/site';
+import { ON_STORE, ON_WEB, WEB_APP_LIVE, webAppLink } from '@/lib/web-app';
+import { WEB_COPY } from '@/lib/web-copy';
 import { LanguageMenu } from './LanguageMenu';
+
+const BUTTON =
+  'inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-accent px-3.5 py-2 text-xs font-semibold text-ground shadow-soft transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-px hover:shadow-lift';
 
 export function NavBar({
   locale,
@@ -29,6 +34,20 @@ export function NavBar({
     android: { href: PLAY_STORE_URL, label: t.getAndroid },
     live: { href: `${localePath(locale)}#pricing`, label: t.getApp },
   };
+
+  const storeButton =
+    state === 'coming-soon' ? (
+      <Pill tone="accent">{t.comingSoon}</Pill>
+    ) : (
+      <Link href={store[state].href} className={BUTTON}>
+        {state === 'ios' && <AppleLogo className="-mt-0.5 h-3.5 w-3.5" />}
+        {/* Under 400px the platform label crowds the logo and the language
+            switch ("Télécharger pour iPhone" clips at 320px), so small
+            phones get the short label. The Apple mark still names the platform. */}
+        <span className="hidden min-[400px]:inline">{store[state].label}</span>
+        <span className="min-[400px]:hidden">{t.getApp}</span>
+      </Link>
+    );
 
   return (
     <div className="sticky top-4 z-50 px-4">
@@ -61,20 +80,17 @@ export function NavBar({
 
         <span className="col-start-3 flex items-center justify-self-end gap-2">
           <LanguageMenu locale={locale} path={path} label={t.language} />
-          {state === 'coming-soon' ? (
-            <Pill tone="accent">{t.comingSoon}</Pill>
+          {WEB_APP_LIVE ? (
+            <>
+              <span className={ON_STORE}>{storeButton}</span>
+              <span className={ON_WEB}>
+                <a href={webAppLink(locale)} className={BUTTON}>
+                  {WEB_COPY[locale].open}
+                </a>
+              </span>
+            </>
           ) : (
-            <Link
-              href={store[state].href}
-              className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-accent px-3.5 py-2 text-xs font-semibold text-ground shadow-soft transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-px hover:shadow-lift"
-            >
-              {state === 'ios' && <AppleLogo className="-mt-0.5 h-3.5 w-3.5" />}
-              {/* Under 400px the platform label crowds the logo and the language
-                  switch ("Télécharger pour iPhone" clips at 320px), so small
-                  phones get the short label. The Apple mark still names the platform. */}
-              <span className="hidden min-[400px]:inline">{store[state].label}</span>
-              <span className="min-[400px]:hidden">{t.getApp}</span>
-            </Link>
+            storeButton
           )}
         </span>
       </nav>

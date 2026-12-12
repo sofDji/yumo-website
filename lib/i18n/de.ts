@@ -324,7 +324,7 @@ export const de: Dictionary = {
     platforms: 'iPhone und Android',
     platformsSoon: 'iPhone, eine Android-Version ist in Arbeit',
     // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
-    webApp: 'Bis dahin kannst du Yumo auf einem Android-Handy im Web nutzen, unter {url}: mit dem Übersetzer und allen Funktionen der App, außer dem Widget.',
+    webApp: 'Bis dahin kannst du Yumo auf einem Android-Handy im Web nutzen, unter {url}: mit dem Übersetzer, dem Wörterbuch, den Kana-Tabellen und Übungen.',
     items: [
       {
         q: 'Was ist Yumo?',

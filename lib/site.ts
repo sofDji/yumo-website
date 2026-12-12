@@ -16,11 +16,21 @@ export const APP_STORE_URL: string =
 export const PLAY_STORE_URL: string = '';
 
 // Yumo on the web: the Translator and every app feature except the widget,
-// in a browser. Same launch switch as the stores: while it is empty nothing
-// mentions it. Fill it on release day and the Android FAQ answer starts
-// pointing Android visitors there (until Google Play lists the app). Also add
-// it to public/llms.txt by hand that day.
-export const WEB_APP_URL: string = '';
+// in a browser. Same switch as the stores: while it is empty nothing
+// mentions it. With it, computers and Android phones are
+// offered the web app (nav, hero, Translator, pricing, banner, FAQ), while
+// iPhones keep the App Store. See lib/web-app. public/llms.txt names it by hand.
+//
+// No trailing slash. NEXT_PUBLIC_WEB_APP_URL previews the pages with it on,
+// without touching this file: NEXT_PUBLIC_WEB_APP_URL=http://localhost:3000 npm run dev
+export const WEB_APP_URL: string = process.env.NEXT_PUBLIC_WEB_APP_URL ?? 'https://app.yumo.lol';
+
+// Whether the web app sells anything. It does once its Vercel project has the
+// RevenueCat web key (NEXT_PUBLIC_REVENUECAT_WEB_KEY): until then its offers say
+// purchases are off, and a Yumo Pro bought on iPhone does not show there. Turning
+// this on adds the buttons on the offers and the lines about buying on the web.
+// Check the web prices against the App Store's that day, and public/pricing.md.
+export const WEB_SALES: boolean = false;
 
 // The average App Store rating, shown without a count while the count is small.
 // Update it by hand from App Store Connect.
@@ -126,9 +136,17 @@ export const STORE_NAME: Record<Store, string> = {
  * use. Desktop visitors are offered whichever store is live, the App Store
  * first.
  */
-export function bannerStore(userAgent: string, state: StoreState = storeState()): Store | null {
+export function bannerStore(
+  userAgent: string,
+  state: StoreState = storeState(),
+  web: boolean = WEB_APP_URL !== '',
+): Store | 'web' | null {
   const android = /Android/i.test(userAgent);
   const ios = /iPhone|iPad|iPod/i.test(userAgent);
+
+  // The web app, once it is out, for whoever has no store of their own.
+  const playLive = state === 'android' || state === 'live';
+  if (web && !ios && !(android && playLive)) return 'web';
 
   switch (state) {
     case 'coming-soon':

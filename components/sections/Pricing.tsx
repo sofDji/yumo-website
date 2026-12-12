@@ -5,7 +5,9 @@ import { LevelStrip } from '@/components/pricing/LevelStrip';
 import { StoreCta } from '@/components/ui/StoreCta';
 import { LocalPrice } from '@/components/ui/LocalPrice';
 import { fill, type Dictionary, type Locale } from '@/lib/i18n';
-import { CREDIT_PACKS, FREE_TRANSLATIONS, TRANSLATOR_LIVE } from '@/lib/site';
+import { CREDIT_PACKS, FREE_TRANSLATIONS, TRANSLATOR_LIVE, WEB_SALES } from '@/lib/site';
+import { ON_WEB, WEB_APP_LIVE, webAppLink } from '@/lib/web-app';
+import { WEB_COPY } from '@/lib/web-copy';
 import { cumulativeWords, LEVEL_COLORS, totalWordsLabel, WORD_COUNTS } from '@/lib/tokens';
 
 // Every claim below is taken from resolveFrequency and resolveLevelForWindow
@@ -13,19 +15,56 @@ import { cumulativeWords, LEVEL_COLORS, totalWordsLabel, WORD_COUNTS } from '@/l
 // an earlier design doc described Browse as fully free and the code does not.
 
 
+type Item = string | { text: string; iphone: true };
+
+/** On the web too, an offer lists what only the iPhone app does: nobody should
+ *  buy Yumo Pro on an Android phone for a widget it does not have. */
+function IphoneTag() {
+  return (
+    <span className="ml-2 inline-block whitespace-nowrap rounded-full border border-white/20 px-2 text-[11px] leading-[18px] text-muted">
+      iPhone
+    </span>
+  );
+}
+
+/** Marks the lines at `only` as iPhone-only, where the web app is sold beside it. */
+function withTags(items: string[], only: number[]): Item[] {
+  if (!WEB_APP_LIVE) return items;
+  // One line already says "(iPhone)" in words; the tag replaces it.
+  return items.map((s, i) => (only.includes(i) ? { text: s.replace(/\s*\(iPhone\)/, ''), iphone: true } : s));
+}
+
+function Offer({ href, label, featured = false }: { href: string; label: string; featured?: boolean }) {
+  return (
+    <span className={ON_WEB}>
+      <a
+        href={href}
+        className={`mt-6 block rounded-full px-5 py-3 text-center text-[15px] transition-all duration-300 hover:-translate-y-0.5 ${
+          featured ? 'bg-accent font-semibold text-[#15160F] shadow-soft' : 'border border-line font-medium text-ink hover:border-accent/40'
+        }`}
+      >
+        {label}
+      </a>
+    </span>
+  );
+}
+
 function Tier({
   name,
   price,
   suffix,
   strip,
   items,
+  offer,
   featured = false,
 }: {
   name: string;
   price: ReactNode;
   suffix?: string;
   strip: ReactNode;
-  items: string[];
+  items: Item[];
+  /** The button that opens this offer in the web app, once it is out. */
+  offer?: ReactNode;
   featured?: boolean;
 }) {
   return (
@@ -53,16 +92,23 @@ function Tier({
       </p>
 
       <div className="mt-7">{strip}</div>
+      {offer}
 
       <ul className="mt-7 space-y-3 border-t border-line pt-7 text-[15px] text-muted">
-        {items.map((f) => (
-          <li key={f} className="flex gap-3">
-            <span aria-hidden className="text-accent">
-              ·
-            </span>
-            {f}
-          </li>
-        ))}
+        {items.map((item) => {
+          const { text, iphone } = typeof item === 'string' ? { text: item, iphone: false } : item;
+          return (
+            <li key={text} className="flex gap-3">
+              <span aria-hidden className="text-accent">
+                ·
+              </span>
+              <span>
+                {text}
+                {iphone && <IphoneTag />}
+              </span>
+            </li>
+          );
+        })}
       </ul>
     </div>
   );
@@ -85,6 +131,16 @@ export function Pricing({
 }) {
   const total = totalWordsLabel(nf);
   const n5 = nf.format(WORD_COUNTS.n5);
+  const web = WEB_COPY[locale];
+
+  const free = t.free
+    // The weekly translations line belongs to the Translator.
+    .filter((s) => TRANSLATOR_LIVE || !s.includes('{free}'))
+    .map((s) => fill(s, { n5, total, free: String(FREE_TRANSLATIONS) }));
+  const pro = t.pro.map((s) => fill(s, { n5, total }));
+  // Two of the free lines mix what the web has with what it has not, so they
+  // are split differently once both versions are on sale.
+  if (WEB_APP_LIVE) free.splice(4, 2, web.audioSaved, web.strokesThemes);
 
   // Formatted here: Intl.NumberFormat is a class instance, and only plain
   // values cross into a client component.
@@ -101,16 +157,19 @@ export function Pricing({
       }
       lede={t.lede}
     >
+      {WEB_APP_LIVE && WEB_SALES && (
+        <p className="-mt-6 mb-8 text-[15px] text-muted">
+          <b className="font-semibold text-ink">{web.boughtLead}</b> {web.bought}
+        </p>
+      )}
       <div className={`grid gap-5 md:grid-cols-2 ${TRANSLATOR_LIVE ? 'lg:grid-cols-3' : ''}`}>
         <Reveal>
           <Tier
             name={t.freeName}
             price={<LocalPrice locale={locale} free />}
             strip={<LevelStrip counts={counts} />}
-            items={t.free
-              // The weekly translations line belongs to the Translator.
-              .filter((s) => TRANSLATOR_LIVE || !s.includes('{free}'))
-              .map((s) => fill(s, { n5, total, free: String(FREE_TRANSLATIONS) }))}
+            items={withTags(free, [1, 2, 5])}
+            offer={WEB_APP_LIVE && <Offer href={webAppLink(locale)} label={web.startFree} />}
           />
         </Reveal>
 
@@ -141,7 +200,8 @@ export function Pricing({
                 price={<LocalPrice locale={locale} />}
                 suffix={t.once}
                 strip={<LevelStrip counts={counts} pro />}
-                items={t.pro.map((s) => fill(s, { n5, total }))}
+                items={withTags(pro, [1, 2, 3, 5])}
+                offer={WEB_APP_LIVE && WEB_SALES && <Offer href={webAppLink(locale, { paywall: 'pro' })} label={web.getPro} featured />}
                 featured
               />
             </div>
@@ -156,7 +216,7 @@ export function Pricing({
       </div>
 
       <div className="mt-12 flex justify-center">
-        <StoreCta t={cta} />
+        <StoreCta locale={locale} t={cta} offers />
       </div>
     </Section>
   );
@@ -184,6 +244,10 @@ function PlusTier({ locale, t }: { locale: Locale; t: Dictionary['pricing']['plu
         <FillPrice template={t.orYearly} locale={locale} product="plusYearly" />
       </p>
 
+      {WEB_APP_LIVE && WEB_SALES && (
+        <Offer href={webAppLink(locale, { paywall: 'plus' })} label={WEB_COPY[locale].choosePlus} />
+      )}
+
       <ul className="mt-7 space-y-3 border-t border-line pt-7 text-[15px] text-muted">
         {t.items.map((f) => (
           <li key={f} className="flex gap-3">
@@ -210,7 +274,7 @@ function PlusTier({ locale, t }: { locale: Locale; t: Dictionary['pricing']['plu
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-[12px] text-muted">{t.cancel}</p>
+        <p className="mt-4 text-[12px] text-muted">{WEB_APP_LIVE && WEB_SALES ? WEB_COPY[locale].cancel : t.cancel}</p>
       </div>
     </div>
   );

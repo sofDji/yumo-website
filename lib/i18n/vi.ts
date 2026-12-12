@@ -324,7 +324,7 @@ export const vi: Dictionary = {
     platforms: 'iPhone và Android',
     platformsSoon: 'iPhone, phiên bản Android đang được phát triển',
     // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
-    webApp: 'Trong lúc chờ, trên điện thoại Android bạn có thể dùng Yumo trên web tại {url}: có Trình dịch và mọi tính năng của app, trừ tiện ích.',
+    webApp: 'Trong lúc chờ, trên điện thoại Android bạn có thể dùng Yumo trên web tại {url}: có Trình dịch, từ điển, bảng kana và phần luyện tập.',
     items: [
       {
         q: 'Yumo là gì?',

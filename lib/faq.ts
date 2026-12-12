@@ -12,6 +12,7 @@
 
 import { fill, numberFormat, type Dictionary, type Locale } from './i18n';
 import { FREE_TRANSLATIONS, PLAY_STORE_URL, PRO_PRICE_LABEL, WEB_APP_URL } from './site';
+import { WEB_COPY } from './web-copy';
 import { totalWordsLabel } from './tokens';
 
 export function faqItems(
@@ -31,5 +32,10 @@ export function faqItems(
     web: WEB_APP_URL !== '' && PLAY_STORE_URL === '' ? fill(t.webApp, { url: WEB_APP_URL }) : '',
   };
   // An emptied placeholder leaves its spaces behind: collapse them, then trim.
-  return t.items.map((item) => ({ q: item.q, a: fill(item.a, values).replace(/ {2,}/g, ' ').trim() }));
+  const items = t.items.map((item) => ({ q: item.q, a: fill(item.a, values).replace(/ {2,}/g, ' ').trim() }));
+  if (WEB_APP_URL === '') return items;
+
+  // Right after "What is Yumo?", once there is a web app to talk about.
+  const copy = WEB_COPY[locale];
+  return [items[0], { q: copy.faqQ, a: fill(copy.faqA, { url: WEB_APP_URL }) }, ...items.slice(1)];
 }

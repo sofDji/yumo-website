@@ -223,7 +223,8 @@ describe('home JSON-LD', () => {
       const faq = ofType(graph, 'FAQPage');
       const questions = faq.mainEntity as Node[];
       const dict = getDictionary(locale as (typeof LOCALES)[number]);
-      expect(questions).toHaveLength(dict.faq.items.length);
+      // One more once the web app is out: "Can I use Yumo on a computer?".
+      expect(questions).toHaveLength(dict.faq.items.length + (WEB_APP_URL === '' ? 0 : 1));
 
       for (const q of questions) {
         const text = (q.acceptedAnswer as Node).text as string;

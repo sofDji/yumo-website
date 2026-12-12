@@ -1,6 +1,7 @@
 'use client';
 
-import { useInView, useReducedMotion } from 'framer-motion';
+import { useInView } from 'framer-motion';
+import { useReducedMotion } from '@/lib/use-reduced-motion';
 import { useEffect, useRef, useState } from 'react';
 import { Reveal } from '@/components/layout/Reveal';
 import type { Dictionary, Locale } from '@/lib/i18n';

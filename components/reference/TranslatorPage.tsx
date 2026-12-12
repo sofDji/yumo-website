@@ -101,7 +101,7 @@ export function TranslatorPage({ locale }: { locale: Locale }) {
             </p>
           ))}
           <div className="pt-4">
-            <StoreCta t={t.cta} />
+            <StoreCta locale={locale} t={t.cta} />
           </div>
         </>
       }
@@ -206,7 +206,7 @@ export function TranslatorPage({ locale }: { locale: Locale }) {
           ))}
         </ul>
         <div className="mt-8">
-          <StoreCta t={t.cta} />
+          <StoreCta locale={locale} t={t.cta} />
         </div>
       </Section>
     </RefShell>

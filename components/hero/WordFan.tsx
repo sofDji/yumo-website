@@ -75,7 +75,7 @@ function Card({ word, locale, cta }: { word: FanWord; locale: Locale; cta?: { hr
   );
 }
 
-export function WordFan({ locale, getApp }: { locale: Locale; getApp: string }) {
+export function WordFan({ locale, getApp }: { locale: Locale; getApp: string | null }) {
   const href = APP_STORE_URL || PLAY_STORE_URL;
   return (
     <div className="word-fan relative mx-auto mt-12 md:mt-14" aria-label="">
@@ -97,7 +97,7 @@ export function WordFan({ locale, getApp }: { locale: Locale; getApp: string }) 
               } as CSSProperties
             }
           >
-            <Card word={word} locale={locale} cta={i === 2 && href ? { href, label: getApp } : undefined} />
+            <Card word={word} locale={locale} cta={i === 2 && href && getApp ? { href, label: getApp } : undefined} />
           </article>
         );
       })}

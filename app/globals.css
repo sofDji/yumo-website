@@ -119,6 +119,14 @@ h1, h2, h3 { text-wrap: balance; }
 .stage-widget { box-shadow: 0 3cqw 9cqw -3cqw color-mix(in srgb, var(--glow) 35%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.35); }
 .stage-lifted { box-shadow: 0 2cqw 8cqw -2cqw rgba(233, 236, 165, 0.3); }
 
+/* One block per device, picked before paint by deviceScript (lib/web-app).
+   Without the script, the computer's version shows. */
+.on-desktop, .on-ios, .on-android { display: none; }
+html:not([data-device]) .on-desktop,
+html[data-device='desktop'] .on-desktop,
+html[data-device='ios'] .on-ios,
+html[data-device='android'] .on-android { display: contents; }
+
 .hero-glow {
   background-image:
     radial-gradient(circle at 18% 22%, rgba(233, 236, 165, 0.12), transparent 30%),

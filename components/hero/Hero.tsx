@@ -1,10 +1,69 @@
 'use client';
 
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
+import { useReducedMotion } from '@/lib/use-reduced-motion';
 import type { Dictionary, Locale } from '@/lib/i18n';
 import { DURATION, EASE } from '@/lib/motion';
-import { APP_STORE_RATING, STORY_MAKER_LIVE, TRANSLATOR_LIVE } from '@/lib/site';
+import { APP_STORE_RATING, APP_STORE_URL, PLAY_STORE_URL, STORY_MAKER_LIVE, TRANSLATOR_LIVE } from '@/lib/site';
+import { AppleLogo } from '@/components/ui/AppleLogo';
+import { Button } from '@/components/ui/Button';
+import { SentenceBox } from '@/components/ui/SentenceBox';
+import { WEB_APP_LIVE, webAppLink } from '@/lib/web-app';
+import { WEB_COPY } from '@/lib/web-copy';
 import { WordFan } from './WordFan';
+
+const LEDE = 'mx-auto mt-6 max-w-[38rem] text-[17px] leading-relaxed text-muted';
+const UNDER = 'mt-4 text-[14px] text-muted';
+
+/**
+ * Under the headline once the web app is out, one version per device: a
+ * computer writes its first sentence right here, an iPhone gets the App Store,
+ * an Android phone the web app (or Google Play once it lists the app).
+ */
+function WebEntry({ locale, lede }: { locale: Locale; lede: string }) {
+  const t = WEB_COPY[locale];
+  return (
+    <>
+      <div className="on-desktop">
+        <p className={LEDE}>{t.heroLede}</p>
+        <div className="mx-auto mt-7 max-w-[640px]">
+          <SentenceBox locale={locale} />
+        </div>
+        {APP_STORE_URL !== '' && (
+          <p className={UNDER}>
+            {t.lockScreenLead}{' '}
+            <a href={APP_STORE_URL} className="whitespace-nowrap text-accent underline-offset-4 hover:underline">
+              <AppleLogo className="-mt-1 mr-1 inline h-4 w-4" />
+              {t.forIphone} →
+            </a>
+          </p>
+        )}
+      </div>
+
+      <div className="on-ios">
+        <p className={LEDE}>{lede}</p>
+        {APP_STORE_URL !== '' && (
+          <p data-store-cta className="mt-7">
+            <Button href={APP_STORE_URL}>{t.download}</Button>
+          </p>
+        )}
+        <p className={UNDER}>
+          <a href={webAppLink(locale)} className="text-ink underline underline-offset-4">
+            {t.orBrowser}
+          </a>
+        </p>
+      </div>
+
+      <div className="on-android">
+        <p className={LEDE}>{PLAY_STORE_URL === '' ? t.androidLede : lede}</p>
+        <p data-store-cta className="mt-7">
+          <Button href={PLAY_STORE_URL || webAppLink(locale)}>{PLAY_STORE_URL === '' ? t.open : t.downloadAndroid}</Button>
+        </p>
+        {PLAY_STORE_URL === '' && <p className={UNDER}>{t.androidSoon}</p>}
+      </div>
+    </>
+  );
+}
 
 export function Hero({
   locale,
@@ -19,7 +78,9 @@ export function Hero({
 
   const enter = (delay: number) =>
     reduced
-      ? {}
+      ? // Not {}: the static HTML starts hidden, so the resting state has to be
+        // set here or the text would stay invisible.
+        { animate: { opacity: 1, y: 0, filter: 'blur(0px)' }, transition: { duration: 0 } }
       : {
           initial: { opacity: 0, y: 16, filter: 'blur(8px)' },
           animate: { opacity: 1, y: 0, filter: 'blur(0px)' },
@@ -76,12 +137,19 @@ export function Hero({
           </span>
         </motion.h1>
 
-        <motion.p {...enter(0.15)} className="mt-6 max-w-[38rem] text-[17px] leading-relaxed text-muted">
-          {TRANSLATOR_LIVE ? t.ledeTranslator : STORY_MAKER_LIVE ? t.ledeWithShare : t.lede}
-        </motion.p>
+        {WEB_APP_LIVE ? (
+          <motion.div {...enter(0.15)} className="w-full">
+            <WebEntry locale={locale} lede={t.ledeTranslator} />
+          </motion.div>
+        ) : (
+          <motion.p {...enter(0.15)} className={LEDE}>
+            {TRANSLATOR_LIVE ? t.ledeTranslator : STORY_MAKER_LIVE ? t.ledeWithShare : t.lede}
+          </motion.p>
+        )}
       </div>
 
-      <WordFan locale={locale} getApp={getApp} />
+      {/* With the web app out, the buttons above replace the one on the card. */}
+      <WordFan locale={locale} getApp={WEB_APP_LIVE ? null : getApp} />
     </header>
   );
 }

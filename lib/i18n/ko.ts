@@ -325,7 +325,7 @@ export const ko: Dictionary = {
     platforms: 'iPhone과 Android용',
     platformsSoon: 'iPhone용(Android 버전 준비 중)',
     // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
-    webApp: '그동안 Android 휴대폰에서는 웹({url})에서 Yumo를 쓸 수 있어요. 위젯을 빼고 번역기와 앱의 모든 기능이 있어요.',
+    webApp: '그동안 Android 휴대폰에서는 웹({url})에서 Yumo를 쓸 수 있어요. 번역기, 사전, 가나표, 연습이 있어요.',
     items: [
       {
         q: 'Yumo는 어떤 앱인가요?',

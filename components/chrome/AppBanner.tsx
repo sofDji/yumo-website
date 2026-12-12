@@ -4,8 +4,10 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { AppleLogo } from '@/components/ui/AppleLogo';
-import type { Dictionary } from '@/lib/i18n';
+import type { Dictionary, Locale } from '@/lib/i18n';
 import { APP_STORE_RATING, STORE_NAME, STORE_URL, bannerStore, type Store } from '@/lib/site';
+import { webAppLink } from '@/lib/web-app';
+import { WEB_COPY } from '@/lib/web-copy';
 
 const DISMISSED_KEY = 'yumo.appBanner.dismissed';
 
@@ -18,8 +20,8 @@ const DISMISSED_KEY = 'yumo.appBanner.dismissed';
 //
 // Which store it offers is decided in the browser (see bannerStore), so the
 // static HTML ships without it and it slides in after hydration.
-export function AppBanner({ t }: { t: Dictionary['appBanner'] }) {
-  const [store, setStore] = useState<Store | null>(null);
+export function AppBanner({ locale, t }: { locale: Locale; t: Dictionary['appBanner'] }) {
+  const [store, setStore] = useState<Store | 'web' | null>(null);
   const [dismissed, setDismissed] = useState(true);
   const [ctaOnScreen, setCtaOnScreen] = useState(true);
 
@@ -56,7 +58,8 @@ export function AppBanner({ t }: { t: Dictionary['appBanner'] }) {
 
   const visible = !ctaOnScreen;
   // The full store title, wrapping onto a second line on a narrow phone.
-  const title = STORE_NAME[store];
+  const web = store === 'web';
+  const title = web ? 'Yumo' : STORE_NAME[store];
 
   function dismiss() {
     setDismissed(true);
@@ -90,16 +93,22 @@ export function AppBanner({ t }: { t: Dictionary['appBanner'] }) {
           <div className="min-w-0 flex-1">
             <p className="text-[15px] font-semibold leading-tight text-ink">{title}</p>
             <p className="mt-0.5 text-[12px] leading-tight text-muted">
-              <span aria-hidden className="tracking-[0.08em] text-accent">★★★★★</span> {APP_STORE_RATING}
+              {web ? (
+                WEB_COPY[locale].noInstall
+              ) : (
+                <>
+                  <span aria-hidden className="tracking-[0.08em] text-accent">★★★★★</span> {APP_STORE_RATING}
+                </>
+              )}
             </p>
           </div>
 
           <Link
-            href={STORE_URL[store]}
+            href={web ? webAppLink(locale) : STORE_URL[store]}
             className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-accent px-3.5 py-2 text-sm font-semibold text-[#15160F] transition-transform duration-300 hover:-translate-y-px"
           >
             {store === 'ios' && <AppleLogo className="-mt-0.5 h-3.5 w-3.5" />}
-            {t.get}
+            {web ? WEB_COPY[locale].openShort : t.get}
           </Link>
 
           <button
