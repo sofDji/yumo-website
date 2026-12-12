@@ -82,12 +82,12 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
   en: {
     title: 'Japanese Translator that Explains Every Word',
     description:
-      'Translate into Japanese and see how the sentence is built: every word explained, casual, polite or formal, with kanji, kana and romaji. On iPhone, free to try.',
+      'Translate into Japanese and see how it is built: every word explained, casual, polite or formal, with kanji, kana and romaji. Free, online or on iPhone.',
     eyebrow: 'Yumo Translator',
     h1: 'A Japanese translator that explains every word',
     intro: [
       'The **Yumo Translator** turns a sentence in your language into natural Japanese, with kanji, kana and romaji, then shows you how it is built: **every word, what it means and why it is there**. It also translates Japanese into your language, and gives you the same sentence casual, polite or formal.',
-      'It is in the Yumo app for iPhone. {free} translations a week are free.',
+      'Use it online, in your browser, or in the Yumo app for iPhone. {free} translations a week are free.',
     ],
     ui: {
       pos: { noun: 'NOUN', verb: 'VERB', adjective: 'ADJECTIVE', adverb: 'ADVERB', particle: 'PARTICLE', auxiliary: 'ENDING' },
@@ -209,20 +209,20 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
         a: 'It needs an internet connection and a free sign-in with Apple or Google. The rest of Yumo, the dictionary and the widgets, works offline with no account.',
       },
       {
-        q: 'Is it on Android?',
-        a: 'The Translator is on iPhone. The Android version of Yumo is not on Google Play yet.',
+        q: 'Can I use it on a computer or an Android phone?',
+        a: 'Yes, in your browser, at app.yumo.lol, with nothing to install. On iPhone it is in the Yumo app. The Android app is not on Google Play yet.',
       },
     ],
   },
   fr: {
     title: 'Traducteur japonais qui explique chaque mot',
     description:
-      'Traduisez en japonais et voyez comment la phrase est construite : chaque mot expliqué, en familier, poli ou soutenu, avec kanji, kana et romaji. Sur iPhone.',
+      'Traduisez en japonais et comprenez la phrase : chaque mot expliqué, en familier, poli ou soutenu, avec kanji, kana et romaji. En ligne ou sur iPhone.',
     eyebrow: 'Le Traducteur Yumo',
     h1: 'Un traducteur japonais qui explique chaque mot',
     intro: [
       'Le **Traducteur Yumo** transforme une phrase de votre langue en japonais naturel, avec kanji, kana et romaji, puis vous montre comment elle est construite : **chaque mot, ce qu’il veut dire et pourquoi il est là**. Il traduit aussi le japonais vers votre langue, et donne la même phrase en familier, poli ou soutenu.',
-      'Il est dans l’app Yumo pour iPhone. {free} traductions par semaine sont gratuites.',
+      'Utilisez-le en ligne, dans votre navigateur, ou dans l’app Yumo pour iPhone. {free} traductions par semaine sont gratuites.',
     ],
     ui: {
       pos: { noun: 'NOM', verb: 'VERBE', adjective: 'ADJECTIF', adverb: 'ADVERBE', particle: 'PARTICULE', auxiliary: 'TERMINAISON' },
@@ -344,20 +344,20 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
         a: 'Il faut une connexion internet et une connexion gratuite avec Apple ou Google. Le reste de Yumo, le dictionnaire et les widgets, marche hors ligne et sans compte.',
       },
       {
-        q: 'Est-il disponible sur Android ?',
-        a: 'Le Traducteur est sur iPhone. La version Android de Yumo n’est pas encore sur Google Play.',
+        q: 'Puis-je l’utiliser sur un ordinateur ou un téléphone Android ?',
+        a: 'Oui, dans votre navigateur, sur app.yumo.lol, sans rien installer. Sur iPhone, il est dans l’app Yumo. L’app Android n’est pas encore sur Google Play.',
       },
     ],
   },
   de: {
     title: 'Japanisch-Übersetzer, der jedes Wort erklärt',
     description:
-      'Übersetze ins Japanische und sieh, wie der Satz gebaut ist: jedes Wort erklärt, locker, höflich oder förmlich, mit Kanji, Kana und Romaji. Fürs iPhone.',
+      'Übersetze ins Japanische und versteh den Satz: jedes Wort erklärt, locker, höflich oder förmlich, mit Kanji, Kana und Romaji. Online oder auf dem iPhone.',
     eyebrow: 'Der Yumo-Übersetzer',
     h1: 'Ein Japanisch-Übersetzer, der jedes Wort erklärt',
     intro: [
       'Der **Yumo-Übersetzer** macht aus einem Satz in deiner Sprache natürliches Japanisch, mit Kanji, Kana und Romaji, und zeigt dir dann, wie er gebaut ist: **jedes Wort, was es bedeutet und warum es dasteht**. Er übersetzt auch Japanisch in deine Sprache und zeigt denselben Satz locker, höflich oder förmlich.',
-      'Er steckt in der Yumo-App fürs iPhone. {free} Übersetzungen pro Woche sind kostenlos.',
+      'Du nutzt ihn online im Browser oder in der Yumo-App fürs iPhone. {free} Übersetzungen pro Woche sind kostenlos.',
     ],
     ui: {
       pos: { noun: 'NOMEN', verb: 'VERB', adjective: 'ADJEKTIV', adverb: 'ADVERB', particle: 'PARTIKEL', auxiliary: 'ENDUNG' },
@@ -479,20 +479,20 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
         a: 'Er braucht eine Internetverbindung und eine kostenlose Anmeldung mit Apple oder Google. Der Rest von Yumo, Wörterbuch und Widgets, funktioniert offline und ohne Konto.',
       },
       {
-        q: 'Gibt es ihn für Android?',
-        a: 'Der Übersetzer ist auf dem iPhone. Die Android-Version von Yumo ist noch nicht bei Google Play.',
+        q: 'Kann ich ihn am Computer oder auf einem Android-Handy nutzen?',
+        a: 'Ja, im Browser unter app.yumo.lol, ohne Installation. Auf dem iPhone steckt er in der Yumo-App. Die Android-App ist noch nicht bei Google Play.',
       },
     ],
   },
   es: {
     title: 'Traductor de japonés que explica cada palabra',
     description:
-      'Traduce al japonés y mira cómo se construye la frase: cada palabra explicada, en tono informal, cortés o formal, con kanji, kana y romaji. Para iPhone.',
+      'Traduce al japonés y mira cómo se construye la frase: cada palabra explicada, en tono informal, cortés o formal, con kanji, kana y romaji. Online o en iPhone.',
     eyebrow: 'El Traductor de Yumo',
     h1: 'Un traductor de japonés que explica cada palabra',
     intro: [
       'El **Traductor de Yumo** convierte una frase de tu idioma en japonés natural, con kanji, kana y romaji, y luego te enseña cómo está construida: **cada palabra, qué significa y por qué está ahí**. También traduce del japonés a tu idioma, y te da la misma frase en tono informal, cortés o formal.',
-      'Está en la app Yumo para iPhone. {free} traducciones a la semana son gratis.',
+      'Úsalo online, en tu navegador, o en la app Yumo para iPhone. {free} traducciones a la semana son gratis.',
     ],
     ui: {
       pos: { noun: 'SUSTANTIVO', verb: 'VERBO', adjective: 'ADJETIVO', adverb: 'ADVERBIO', particle: 'PARTÍCULA', auxiliary: 'TERMINACIÓN' },
@@ -614,20 +614,20 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
         a: 'Necesita conexión a internet y un inicio de sesión gratuito con Apple o Google. El resto de Yumo, el diccionario y los widgets, funciona sin conexión y sin cuenta.',
       },
       {
-        q: '¿Está en Android?',
-        a: 'El Traductor está en iPhone. La versión de Yumo para Android aún no está en Google Play.',
+        q: '¿Puedo usarlo en un ordenador o en un teléfono Android?',
+        a: 'Sí, en tu navegador, en app.yumo.lol, sin instalar nada. En iPhone está en la app Yumo. La app para Android aún no está en Google Play.',
       },
     ],
   },
   ko: {
     title: '단어 하나하나 설명해 주는 일본어 번역기',
     description:
-      '일본어로 번역하고 문장이 어떻게 만들어졌는지 보세요. 단어마다 설명하고, 반말·존댓말·격식체로, 한자·가나·로마자와 함께 보여 줘요. iPhone용.',
+      '일본어로 번역하고 문장이 어떻게 만들어졌는지 보세요. 단어마다 설명하고, 반말·존댓말·격식체로, 한자·가나·로마자와 함께 보여 줘요. 웹과 iPhone에서.',
     eyebrow: 'Yumo 번역기',
     h1: '단어 하나하나 설명해 주는 일본어 번역기',
     intro: [
       '**Yumo 번역기**는 내 언어로 쓴 문장을 자연스러운 일본어로 바꾸고 한자, 가나, 로마자를 함께 보여 줘요. 그리고 문장이 어떻게 만들어졌는지 알려 줘요. **단어마다 무슨 뜻인지, 왜 거기 있는지**까지요. 일본어를 내 언어로 번역할 수도 있고, 같은 문장을 반말, 존댓말, 격식체로 보여 줘요.',
-      'iPhone용 Yumo 앱에 들어 있어요. 매주 {free}회 번역은 무료예요.',
+      '웹 브라우저나 iPhone용 Yumo 앱에서 쓸 수 있어요. 매주 {free}회 번역은 무료예요.',
     ],
     ui: {
       pos: { noun: '명사', verb: '동사', adjective: '형용사', adverb: '부사', particle: '조사', auxiliary: '어미' },
@@ -749,20 +749,20 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
         a: '인터넷 연결과 Apple 또는 Google 무료 로그인이 필요해요. 사전과 위젯 등 나머지 Yumo 기능은 오프라인에서 계정 없이 작동해요.',
       },
       {
-        q: 'Android에서도 쓸 수 있나요?',
-        a: '번역기는 iPhone에서 쓸 수 있어요. Android용 Yumo는 아직 Google Play에 없어요.',
+        q: '컴퓨터나 Android 휴대폰에서도 쓸 수 있나요?',
+        a: '네, 설치 없이 브라우저에서 app.yumo.lol로 쓸 수 있어요. iPhone에서는 Yumo 앱에 들어 있어요. Android 앱은 아직 Google Play에 없어요.',
       },
     ],
   },
   vi: {
     title: 'Trình dịch tiếng Nhật giải thích từng từ',
     description:
-      'Dịch sang tiếng Nhật và xem câu được ghép thế nào: giải thích từng từ, sắc thái thân mật, lịch sự hay trang trọng, kèm kanji, kana và romaji. Cho iPhone.',
+      'Dịch sang tiếng Nhật và hiểu cả câu: giải thích từng từ, sắc thái thân mật, lịch sự hay trang trọng, kèm kanji, kana và romaji. Trên web và iPhone.',
     eyebrow: 'Trình dịch Yumo',
     h1: 'Trình dịch tiếng Nhật giải thích từng từ',
     intro: [
       '**Trình dịch Yumo** chuyển một câu trong ngôn ngữ của bạn thành tiếng Nhật tự nhiên, kèm kanji, kana và romaji, rồi cho bạn thấy câu được ghép thế nào: **từng từ, nghĩa là gì và vì sao nó ở đó**. Nó cũng dịch tiếng Nhật sang ngôn ngữ của bạn, và đưa ra cùng một câu ở sắc thái thân mật, lịch sự hay trang trọng.',
-      'Trình dịch có trong app Yumo cho iPhone. Mỗi tuần có {free} lượt dịch miễn phí.',
+      'Dùng trực tuyến ngay trong trình duyệt, hoặc trong app Yumo cho iPhone. Mỗi tuần có {free} lượt dịch miễn phí.',
     ],
     ui: {
       pos: { noun: 'DANH TỪ', verb: 'ĐỘNG TỪ', adjective: 'TÍNH TỪ', adverb: 'TRẠNG TỪ', particle: 'TRỢ TỪ', auxiliary: 'ĐUÔI TỪ' },
@@ -884,8 +884,8 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
         a: 'Cần kết nối mạng và đăng nhập miễn phí bằng Apple hoặc Google. Phần còn lại của Yumo, từ điển và tiện ích, dùng được ngoại tuyến, không cần tài khoản.',
       },
       {
-        q: 'Có trên Android không?',
-        a: 'Trình dịch có trên iPhone. Bản Android của Yumo chưa có trên Google Play.',
+        q: 'Có dùng được trên máy tính hay điện thoại Android không?',
+        a: 'Có, ngay trong trình duyệt tại app.yumo.lol, không cần cài đặt. Trên iPhone, Trình dịch có trong app Yumo. App Android chưa có trên Google Play.',
       },
     ],
   },

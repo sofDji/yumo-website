@@ -419,6 +419,12 @@ describe('JLPT word lists', () => {
 });
 
 describe('Smart App Banner', () => {
+  it('names the web app as a free application of its own', () => {
+    const app = ofType(homeGraph('en', getDictionary('en')), 'WebApplication');
+    expect(app.url).toBe(WEB_APP_URL);
+    expect((app.offers as Node).price).toBe('0');
+  });
+
   it('offers the App Store listing to iPhone visitors', () => {
     // Safari turns this into the "Get" bar above the page. It must name the
     // listing the buttons link, or the bar and the buttons send people to

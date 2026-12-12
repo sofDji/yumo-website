@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { Fragment } from 'react';
+import { SentenceBox } from '@/components/ui/SentenceBox';
 import { StoreCta } from '@/components/ui/StoreCta';
 import { LocalPrice } from '@/components/ui/LocalPrice';
 import { fill, getDictionary, localePath, numberFormat, type Locale } from '@/lib/i18n';
@@ -8,6 +9,7 @@ import { TRANSLATOR_COPY } from '@/lib/reference/translator-copy';
 import { EXAMPLES, THANKS, TONES, type Tone } from '@/lib/reference/translator-ja';
 import { jlptGraph } from '@/lib/schema';
 import { FREE_TRANSLATIONS } from '@/lib/site';
+import { ON_STORE, ON_WEB, WEB_APP_LIVE } from '@/lib/web-app';
 import { RefShell } from './RefShell';
 import { ExampleCard } from './ExampleCard';
 import { FixDemo } from './FixDemo';
@@ -100,8 +102,20 @@ export function TranslatorPage({ locale }: { locale: Locale }) {
               <Copy text={withFree(p)} locale={locale} />
             </p>
           ))}
+          {/* Whoever searched for a translator gets one: the box here, the App Store on an iPhone. */}
           <div className="pt-4">
-            <StoreCta locale={locale} t={t.cta} />
+            {WEB_APP_LIVE ? (
+              <>
+                <div className={ON_WEB}>
+                  <SentenceBox locale={locale} />
+                </div>
+                <div className={ON_STORE}>
+                  <StoreCta locale={locale} t={t.cta} />
+                </div>
+              </>
+            ) : (
+              <StoreCta locale={locale} t={t.cta} />
+            )}
           </div>
         </>
       }

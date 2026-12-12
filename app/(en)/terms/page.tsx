@@ -6,7 +6,7 @@ import { pageGraph } from '@/lib/schema';
 import { SUPPORT_EMAIL } from '@/lib/site';
 
 const DESCRIPTION =
-  'The terms covering Yumo, the one-time Yumo Pro purchase, the Translator with its Pro+ subscription and credits: acceptable use, refunds, and the open dictionary data Yumo credits.';
+  'The terms for Yumo, the one-time Yumo Pro purchase, and the Translator with its Pro+ subscription and credits: acceptable use, refunds and data credits.';
 
 const TITLE = 'Yumo Terms of Use — the app, Pro, Pro+ and attribution';
 

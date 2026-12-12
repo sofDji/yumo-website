@@ -23,14 +23,17 @@ import {
   SUPPORT_EMAIL,
   storeState,
   TRANSLATOR_LIVE,
+  WEB_APP_URL,
   storeUrls,
   type StoreState,
 } from './site';
+import { WEB_COPY } from './web-copy';
 
 /** Stable @id anchors, so the nodes below can reference each other by URI. */
 const ORG_ID = `${SITE_URL}/#organization`;
 const SITE_ID = `${SITE_URL}/#website`;
 const APP_ID = `${SITE_URL}/#app`;
+const WEB_APP_ID = `${SITE_URL}/#web-app`;
 
 /**
  * The dictionaries hold a couple of `&apos;` escapes because the FAQ renders
@@ -162,6 +165,30 @@ function application(locale: Locale, t: Dictionary) {
 }
 
 /**
+ * Yumo in a browser, as its own entity: the mobile app's operatingSystem says
+ * iOS, which answer engines read as "not on a computer, not on Android". Only
+ * the free tier is offered, since nothing is sold there yet (WEB_SALES).
+ */
+function webApplication(locale: Locale, t: Dictionary) {
+  return {
+    '@type': 'WebApplication',
+    '@id': WEB_APP_ID,
+    name: 'Yumo',
+    alternateName: 'Yumo on the web',
+    description: WEB_COPY[locale].androidLede,
+    url: WEB_APP_URL,
+    applicationCategory: 'EducationalApplication',
+    applicationSubCategory: 'Language Learning',
+    operatingSystem: 'Any',
+    browserRequirements: 'Requires JavaScript',
+    inLanguage: LOCALE_TAG[locale],
+    publisher: { '@id': ORG_ID },
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', name: t.pricing.freeName, price: '0', priceCurrency: PRICE_CURRENCY, category: 'free' },
+  };
+}
+
+/**
  * The FAQ the page already shows, restated for answer engines. This is what
  * makes the site eligible for People Also Ask and quotable by Perplexity and
  * ChatGPT Search — the questions are real user questions and the answers are
@@ -192,6 +219,7 @@ export function homeGraph(locale: Locale, t: Dictionary) {
       organization(),
       webSite(locale, t),
       application(locale, t),
+      ...(WEB_APP_URL === '' ? [] : [webApplication(locale, t)]),
       faqPage(locale, t),
     ],
   };

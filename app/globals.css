@@ -127,6 +127,13 @@ html[data-device='desktop'] .on-desktop,
 html[data-device='ios'] .on-ios,
 html[data-device='android'] .on-android { display: contents; }
 
+/* The hero's entrance. It never starts fully hidden: the text has to be there at the
+   first paint, with or without JavaScript. */
+@keyframes hero-enter {
+  from { opacity: 0.3; transform: translateY(16px); filter: blur(6px); }
+}
+.hero-enter { animation: hero-enter 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+
 .hero-glow {
   background-image:
     radial-gradient(circle at 18% 22%, rgba(233, 236, 165, 0.12), transparent 30%),

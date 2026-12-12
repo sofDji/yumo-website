@@ -331,7 +331,7 @@ export const en = {
     playSoon: 'Not yet: we are working on the Android version, and it is not on Google Play yet.',
     // Fills {platforms} in the first answer: Android joins it once Play lists the app.
     platforms: 'iPhone and Android',
-    platformsSoon: 'iPhone, with an Android version in the works',
+    platformsSoon: 'iPhone and the web, with an Android version in the works',
     // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
     webApp: 'In the meantime, on an Android phone you can use Yumo on the web at {url}: the Translator, the dictionary, the kana charts and practice.',
     items: [
@@ -340,7 +340,7 @@ export const en = {
       // product in a definition, and "Yumo" reads as a typo for similar names.
       {
         q: 'What is Yumo?',
-        a: 'Yumo is a Japanese learning app for {platforms}. Its widget puts a new Japanese word on your Lock Screen or Home Screen every few hours, and on iPhone its Translator turns any sentence into natural Japanese and explains it word by word. The N5 level and {free} translations a week are free; a one-time {price} Yumo Pro purchase unlocks all {total} words, N5 to N1, and Pro+ makes translations unlimited.',
+        a: 'Yumo is a Japanese learning app for {platforms}. Its widget puts a new Japanese word on your Lock Screen or Home Screen every few hours, and its Translator turns any sentence into natural Japanese and explains it word by word. The N5 level and {free} translations a week are free; a one-time {price} Yumo Pro purchase unlocks all {total} words, N5 to N1, and Pro+ makes translations unlimited.',
       },
       {
         q: 'How does the Translator work?',

@@ -324,13 +324,13 @@ export const es: Dictionary = {
     playSoon: 'Todavía no: estamos trabajando en la versión para Android, que aún no está en Google Play.',
     // Fills {platforms} in the first answer: Android joins it once Play lists the app.
     platforms: 'iPhone y Android',
-    platformsSoon: 'iPhone, con una versión para Android en camino',
+    platformsSoon: 'iPhone y en la web, con una versión para Android en camino',
     // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
     webApp: 'Mientras tanto, en un teléfono Android puedes usar Yumo en la web, en {url}: el Traductor, el diccionario, las tablas de kana y la práctica.',
     items: [
       {
         q: '¿Qué es Yumo?',
-        a: "Yumo es una app para aprender japonés en {platforms}. Su widget pone una palabra japonesa nueva en tu pantalla de bloqueo o de inicio cada pocas horas, y en iPhone su Traductor convierte cualquier frase en japonés natural y la explica palabra por palabra. El nivel N5 y {free} traducciones a la semana son gratis; una compra única de Yumo Pro por {price} desbloquea las {total} palabras, del N5 al N1, y Pro+ hace las traducciones ilimitadas.",
+        a: "Yumo es una app para aprender japonés en {platforms}. Su widget pone una palabra japonesa nueva en tu pantalla de bloqueo o de inicio cada pocas horas, y su Traductor convierte cualquier frase en japonés natural y la explica palabra por palabra. El nivel N5 y {free} traducciones a la semana son gratis; una compra única de Yumo Pro por {price} desbloquea las {total} palabras, del N5 al N1, y Pro+ hace las traducciones ilimitadas.",
       },
       {
         q: "¿Cómo funciona el Traductor?",
@@ -413,7 +413,7 @@ export const es: Dictionary = {
   meta: {
     title: "Yumo: aprende japonés — traductor y widget de palabras",
     description:
-      "Yumo pone una palabra japonesa nueva en tu pantalla de bloqueo cada pocas horas, y su traductor con IA explica cada frase palabra por palabra. Más de 8000 palabras del N5 al N1.",
+      "Yumo pone palabras japonesas nuevas en tu pantalla de bloqueo, y su traductor con IA explica cada frase palabra por palabra. Más de 8000 palabras, N5 a N1.",
     ogDescription:
       "Una palabra japonesa nueva cada pocas horas, y un traductor que te enseña la frase. Más de 8000 palabras, del N5 al N1.",
   },

@@ -322,13 +322,13 @@ export const fr: Dictionary = {
     playSoon: "Pas encore : nous travaillons sur la version Android, qui n'est pas encore sur Google Play.",
     // Fills {platforms} in the first answer: Android joins it once Play lists the app.
     platforms: 'iPhone et Android',
-    platformsSoon: 'iPhone, avec une version Android en préparation',
+    platformsSoon: 'iPhone et sur le web, avec une version Android en préparation',
     // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
     webApp: "En attendant, sur un téléphone Android, vous pouvez utiliser Yumo sur le web, sur {url} : le Traducteur, le dictionnaire, les tableaux des kana et l'entraînement.",
     items: [
       {
         q: "Qu'est-ce que Yumo ?",
-        a: "Yumo est une application pour apprendre le japonais, sur {platforms}. Son widget affiche un nouveau mot japonais sur votre écran verrouillé ou d'accueil toutes les quelques heures, et sur iPhone son Traducteur transforme n'importe quelle phrase en japonais naturel et l'explique mot à mot. Le niveau N5 et {free} traductions par semaine sont gratuits ; un achat unique de {price} pour Yumo Pro débloque les {total} mots, du N5 au N1, et Pro+ rend les traductions illimitées.",
+        a: "Yumo est une application pour apprendre le japonais, sur {platforms}. Son widget affiche un nouveau mot japonais sur votre écran verrouillé ou d'accueil toutes les quelques heures, et son Traducteur transforme n'importe quelle phrase en japonais naturel et l'explique mot à mot. Le niveau N5 et {free} traductions par semaine sont gratuits ; un achat unique de {price} pour Yumo Pro débloque les {total} mots, du N5 au N1, et Pro+ rend les traductions illimitées.",
       },
       {
         q: "Comment marche le Traducteur ?",
@@ -411,7 +411,7 @@ export const fr: Dictionary = {
   meta: {
     title: "Yumo : apprendre le japonais — traducteur et widget",
     description:
-      "Yumo affiche un nouveau mot japonais sur votre écran verrouillé toutes les quelques heures, et son traducteur IA explique chaque phrase mot à mot. Plus de 8 000 mots du N5 au N1.",
+      "Yumo affiche un nouveau mot japonais sur votre écran verrouillé, et son traducteur IA explique chaque phrase mot à mot. Plus de 8 000 mots, du N5 au N1.",
     ogDescription:
       "Un nouveau mot japonais toutes les quelques heures, et un traducteur qui vous apprend la phrase. Plus de 8 000 mots, du N5 au N1.",
   },

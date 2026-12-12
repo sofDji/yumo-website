@@ -322,13 +322,13 @@ export const de: Dictionary = {
     playSoon: 'Noch nicht: Wir arbeiten an der Android-Version, bei Google Play gibt es sie noch nicht.',
     // Fills {platforms} in the first answer: Android joins it once Play lists the app.
     platforms: 'iPhone und Android',
-    platformsSoon: 'iPhone, eine Android-Version ist in Arbeit',
+    platformsSoon: 'iPhone und Web, eine Android-Version ist in Arbeit',
     // Fills {web} in the Android answer once lib/site has WEB_APP_URL.
     webApp: 'Bis dahin kannst du Yumo auf einem Android-Handy im Web nutzen, unter {url}: mit dem Übersetzer, dem Wörterbuch, den Kana-Tabellen und Übungen.',
     items: [
       {
         q: 'Was ist Yumo?',
-        a: "Yumo ist eine App zum Japanischlernen für {platforms}. Ihr Widget zeigt dir alle paar Stunden ein neues japanisches Wort auf dem Sperr- oder Home-Bildschirm, und auf dem iPhone macht ihr Übersetzer aus jedem Satz natürliches Japanisch und erklärt ihn Wort für Wort. Die Stufe N5 und {free} Übersetzungen pro Woche sind kostenlos; ein einmaliger Kauf von Yumo Pro für {price} schaltet alle {total} Wörter frei, von N5 bis N1, und Pro+ macht die Übersetzungen unbegrenzt.",
+        a: "Yumo ist eine App zum Japanischlernen für {platforms}. Ihr Widget zeigt dir alle paar Stunden ein neues japanisches Wort auf dem Sperr- oder Home-Bildschirm, und ihr Übersetzer macht aus jedem Satz natürliches Japanisch und erklärt ihn Wort für Wort. Die Stufe N5 und {free} Übersetzungen pro Woche sind kostenlos; ein einmaliger Kauf von Yumo Pro für {price} schaltet alle {total} Wörter frei, von N5 bis N1, und Pro+ macht die Übersetzungen unbegrenzt.",
       },
       {
         q: "Wie funktioniert der Übersetzer?",
@@ -411,7 +411,7 @@ export const de: Dictionary = {
   meta: {
     title: "Yumo: Japanisch lernen — Übersetzer & Wort-Widget",
     description:
-      "Yumo zeigt alle paar Stunden ein neues japanisches Wort auf dem Sperrbildschirm, und sein KI-Übersetzer erklärt jeden Satz Wort für Wort. Über 8.000 Wörter von N5 bis N1.",
+      "Yumo zeigt neue japanische Wörter auf dem Sperrbildschirm, und sein KI-Übersetzer erklärt jeden Satz Wort für Wort. Über 8.000 Wörter, N5 bis N1.",
     ogDescription:
       "Alle paar Stunden ein neues japanisches Wort, und ein Übersetzer, der dir den Satz beibringt. Über 8.000 Wörter, N5 bis N1.",
   },

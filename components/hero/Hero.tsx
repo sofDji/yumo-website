@@ -1,9 +1,4 @@
-'use client';
-
-import { motion } from 'framer-motion';
-import { useReducedMotion } from '@/lib/use-reduced-motion';
 import type { Dictionary, Locale } from '@/lib/i18n';
-import { DURATION, EASE } from '@/lib/motion';
 import { APP_STORE_RATING, APP_STORE_URL, PLAY_STORE_URL, STORY_MAKER_LIVE, TRANSLATOR_LIVE } from '@/lib/site';
 import { AppleLogo } from '@/components/ui/AppleLogo';
 import { Button } from '@/components/ui/Button';
@@ -74,23 +69,13 @@ export function Hero({
   t: Dictionary['hero'];
   getApp: string;
 }) {
-  const reduced = useReducedMotion();
-
-  const enter = (delay: number) =>
-    reduced
-      ? // Not {}: the static HTML starts hidden, so the resting state has to be
-        // set here or the text would stay invisible.
-        { animate: { opacity: 1, y: 0, filter: 'blur(0px)' }, transition: { duration: 0 } }
-      : {
-          initial: { opacity: 0, y: 16, filter: 'blur(8px)' },
-          animate: { opacity: 1, y: 0, filter: 'blur(0px)' },
-          transition: { duration: DURATION.slow, ease: EASE, delay },
-        };
-
+  // The entrance is plain CSS (hero-enter in globals.css), so the headline shows with the
+  // first paint. Animated from JavaScript, it stayed invisible until the scripts had run:
+  // 5 seconds on a slow phone, and it is what Google times (LCP).
   return (
     <header className="hero-glow relative -mt-[72px] overflow-hidden pt-[112px] md:pt-[128px]">
       <div className="relative mx-auto flex w-full max-w-4xl flex-col items-center px-6 text-center">
-        <motion.p {...enter(0)} className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-[13px] text-muted">
+        <p className="hero-enter flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-[13px] text-muted">
           <span aria-hidden className="tracking-[0.1em] text-accent">
             ★★★★★
           </span>
@@ -118,11 +103,10 @@ export function Hero({
               </>
             )
           )}
-        </motion.p>
+        </p>
 
-        <motion.h1
-          {...enter(0.05)}
-          className="mt-5 text-[44px] font-semibold leading-[1.05] tracking-[-0.03em] md:text-[76px]"
+        <h1
+          className="hero-enter mt-5 text-[44px] font-semibold leading-[1.05] tracking-[-0.03em] md:text-[76px]"
         >
           {/* The brand and what it is, inside the H1: the page Google should
               show for "yumo" has to say Yumo in its main heading. Search
@@ -135,16 +119,16 @@ export function Hero({
           <span className="font-serif text-[1.1em] font-normal italic tracking-[-0.01em] text-accent">
             {t.titleAccent}
           </span>
-        </motion.h1>
+        </h1>
 
         {WEB_APP_LIVE ? (
-          <motion.div {...enter(0.15)} className="w-full">
+          <div className="hero-enter w-full [animation-delay:0.1s]">
             <WebEntry locale={locale} lede={t.ledeTranslator} />
-          </motion.div>
+          </div>
         ) : (
-          <motion.p {...enter(0.15)} className={LEDE}>
+          <p className={`hero-enter ${LEDE}`}>
             {TRANSLATOR_LIVE ? t.ledeTranslator : STORY_MAKER_LIVE ? t.ledeWithShare : t.lede}
-          </motion.p>
+          </p>
         )}
       </div>
 
