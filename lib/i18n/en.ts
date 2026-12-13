@@ -319,7 +319,7 @@ export const en = {
       },
     ],
     exceptionBefore:
-      'What else leaves your phone: buying Yumo Pro, Pro+ or credits goes to Apple and to RevenueCat, which validates it so you can restore it later; the optional News & updates notifications go through OneSignal, which receives your device’s push token; and Sentence on the Lock Screen (Yumo Pro) sends your language, time zone and word settings to Yumo’s server. All of it is described in full in the ',
+      'What else leaves your phone: buying Yumo Pro, Pro+ or credits goes to Apple (or, on the web, to Stripe, which takes the card payment) and to RevenueCat, which validates it so you can restore it later; the optional News & updates notifications go through OneSignal, which receives your device’s push token; and Sentence on the Lock Screen (Yumo Pro) sends your language, time zone and word settings to Yumo’s server. All of it is described in full in the ',
     exceptionLink: 'privacy policy',
     exceptionAfter: '.',
   },

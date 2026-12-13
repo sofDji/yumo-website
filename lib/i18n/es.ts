@@ -314,7 +314,7 @@ export const es: Dictionary = {
       },
     ],
     exceptionBefore:
-      "Lo que más sale de tu teléfono: comprar Yumo Pro, Pro+ o créditos pasa por Apple y por RevenueCat, que valida la compra para que puedas restaurarla; las notificaciones opcionales de Novedades pasan por OneSignal, que recibe el token de notificaciones de tu dispositivo; y la Frase en la pantalla de bloqueo (Yumo Pro) envía tu idioma, tu zona horaria y tus ajustes de palabras al servidor de Yumo. Todo se explica en detalle en la ",
+      "Lo que más sale de tu teléfono: comprar Yumo Pro, Pro+ o créditos pasa por Apple (o, en la web, por Stripe, que cobra el pago con tarjeta) y por RevenueCat, que valida la compra para que puedas restaurarla; las notificaciones opcionales de Novedades pasan por OneSignal, que recibe el token de notificaciones de tu dispositivo; y la Frase en la pantalla de bloqueo (Yumo Pro) envía tu idioma, tu zona horaria y tus ajustes de palabras al servidor de Yumo. Todo se explica en detalle en la ",
     exceptionLink: 'política de privacidad',
     exceptionAfter: ' (en inglés).',
   },

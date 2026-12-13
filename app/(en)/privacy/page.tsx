@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective December 12, 2026">
+    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective December 14, 2026">
       <JsonLd
         data={pageGraph({
           locale: 'en',
@@ -139,16 +139,21 @@ export default function PrivacyPage() {
       <h2>Purchases</h2>
       <p>
         Yumo offers Yumo Pro, a one-time purchase, and for the Translator the
-        Pro+ subscription and credit packs, all processed by Apple&apos;s App
-        Store or Google Play. To validate purchases and enable restoring them,
+        Pro+ subscription and credit packs. In the app they are processed by
+        Apple&apos;s App Store or Google Play. On the web (app.yumo.lol) they are
+        paid by card through{' '}
+        <a href="https://stripe.com/privacy">Stripe</a>, which receives your card
+        details, your email address, your country and the purchase, to take the
+        payment, work out the tax, prevent fraud and send the receipt. To
+        validate purchases and enable restoring them,
         Yumo uses <a href="https://www.revenuecat.com/privacy">RevenueCat</a>,
         which receives an app-generated identifier and your purchase history for
         this app. Once you sign in to the Translator, that identifier is your
         Yumo account identifier, so your purchases follow your account, and
         RevenueCat tells our server when you buy, renew, cancel or get a refund.
-        It is used for no purpose other than making your purchases work. Payment
-        details are handled entirely by Apple or Google and never reach Yumo or
-        RevenueCat.
+        It is used for no purpose other than making your purchases work. Card
+        and payment details are handled entirely by Apple, Google or Stripe and
+        never reach Yumo or RevenueCat.
       </p>
 
       <h2>What we never collect</h2>

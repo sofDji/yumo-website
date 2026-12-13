@@ -312,7 +312,7 @@ export const vi: Dictionary = {
       },
     ],
     exceptionBefore:
-      "Những gì khác rời khỏi điện thoại của bạn: mua Yumo Pro, Pro+ hoặc lượt dịch đi qua Apple và RevenueCat, nơi xác nhận giao dịch để bạn khôi phục sau này; thông báo Tin mới (không bắt buộc) đi qua OneSignal, nơi nhận mã thông báo đẩy của thiết bị; và Câu trên màn hình khóa (Yumo Pro) gửi ngôn ngữ, múi giờ và cài đặt từ của bạn tới máy chủ Yumo. Tất cả được mô tả đầy đủ trong ",
+      "Những gì khác rời khỏi điện thoại của bạn: mua Yumo Pro, Pro+ hoặc lượt dịch đi qua Apple (hoặc, trên web, qua Stripe, nơi xử lý thanh toán bằng thẻ) và RevenueCat, nơi xác nhận giao dịch để bạn khôi phục sau này; thông báo Tin mới (không bắt buộc) đi qua OneSignal, nơi nhận mã thông báo đẩy của thiết bị; và Câu trên màn hình khóa (Yumo Pro) gửi ngôn ngữ, múi giờ và cài đặt từ của bạn tới máy chủ Yumo. Tất cả được mô tả đầy đủ trong ",
     exceptionLink: 'chính sách quyền riêng tư',
     exceptionAfter: ' (bằng tiếng Anh).',
   },

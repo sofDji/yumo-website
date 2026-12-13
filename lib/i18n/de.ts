@@ -312,7 +312,7 @@ export const de: Dictionary = {
       },
     ],
     exceptionBefore:
-      "Was sonst dein Handy verlässt: Ein Kauf von Yumo Pro, Pro+ oder Credits geht an Apple und an RevenueCat, das ihn prüft, damit du ihn wiederherstellen kannst; die optionalen Neuigkeiten-Mitteilungen laufen über OneSignal, das das Push-Token deines Geräts erhält; und der Satz auf dem Sperrbildschirm (Yumo Pro) schickt Sprache, Zeitzone und Wort-Einstellungen an den Yumo-Server. Alles steht ausführlich in der ",
+      "Was sonst dein Handy verlässt: Ein Kauf von Yumo Pro, Pro+ oder Credits geht an Apple (oder im Web an Stripe, das die Kartenzahlung abwickelt) und an RevenueCat, das ihn prüft, damit du ihn wiederherstellen kannst; die optionalen Neuigkeiten-Mitteilungen laufen über OneSignal, das das Push-Token deines Geräts erhält; und der Satz auf dem Sperrbildschirm (Yumo Pro) schickt Sprache, Zeitzone und Wort-Einstellungen an den Yumo-Server. Alles steht ausführlich in der ",
     exceptionLink: 'Datenschutzerklärung',
     exceptionAfter: ' (auf Englisch).',
   },

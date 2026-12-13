@@ -313,7 +313,7 @@ export const ko: Dictionary = {
       },
     ],
     exceptionBefore:
-      "그 밖에 휴대폰 밖으로 나가는 것: Yumo Pro, Pro+, 크레딧 구매는 Apple과 RevenueCat을 거치며, RevenueCat은 나중에 복원할 수 있도록 구매를 확인해요. 선택 사항인 새 소식 알림은 OneSignal을 거치며 기기의 푸시 토큰을 받아요. 잠금 화면 예문(Yumo Pro)은 언어, 시간대, 단어 설정을 Yumo 서버로 보내요. 자세한 내용은 ",
+      "그 밖에 휴대폰 밖으로 나가는 것: Yumo Pro, Pro+, 크레딧 구매는 Apple(웹에서는 카드 결제를 처리하는 Stripe)과 RevenueCat을 거치며, RevenueCat은 나중에 복원할 수 있도록 구매를 확인해요. 선택 사항인 새 소식 알림은 OneSignal을 거치며 기기의 푸시 토큰을 받아요. 잠금 화면 예문(Yumo Pro)은 언어, 시간대, 단어 설정을 Yumo 서버로 보내요. 자세한 내용은 ",
     exceptionLink: '개인정보 처리방침',
     exceptionAfter: '(영어)에 자세히 나와 있어요.',
   },

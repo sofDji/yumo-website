@@ -312,7 +312,7 @@ export const fr: Dictionary = {
       },
     ],
     exceptionBefore:
-      "Ce qui quitte aussi votre téléphone : un achat de Yumo Pro, Pro+ ou de crédits passe par Apple et RevenueCat, qui le valide pour que vous puissiez le restaurer ; les notifications facultatives Nouveautés passent par OneSignal, qui reçoit le jeton de notification de votre appareil ; et la Phrase sur l'écran verrouillé (Yumo Pro) envoie votre langue, votre fuseau horaire et vos réglages de mots au serveur de Yumo. Tout est détaillé dans la ",
+      "Ce qui quitte aussi votre téléphone : un achat de Yumo Pro, Pro+ ou de crédits passe par Apple (ou, sur le web, par Stripe, qui encaisse le paiement par carte) et par RevenueCat, qui le valide pour que vous puissiez le restaurer ; les notifications facultatives Nouveautés passent par OneSignal, qui reçoit le jeton de notification de votre appareil ; et la Phrase sur l'écran verrouillé (Yumo Pro) envoie votre langue, votre fuseau horaire et vos réglages de mots au serveur de Yumo. Tout est détaillé dans la ",
     exceptionLink: 'politique de confidentialité',
     exceptionAfter: ' (en anglais).',
   },
