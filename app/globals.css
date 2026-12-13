@@ -216,6 +216,8 @@ html[data-device='android'] .on-android { display: contents; }
   outline-offset: 3px;
   border-radius: 4px;
 }
+/* The sentence box shows its own focus (lighter border): no lime ring inside it. */
+textarea:focus-visible { outline: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

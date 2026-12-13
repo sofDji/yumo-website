@@ -32,7 +32,7 @@ export function SentenceBox({ locale }: { locale: Locale }) {
         e.preventDefault();
         go();
       }}
-      className="w-full rounded-2xl border border-white/15 bg-surface p-5 text-left shadow-lift transition-colors duration-200 focus-within:border-accent/50"
+      className="w-full rounded-2xl border border-white/15 bg-surface p-5 text-left shadow-lift transition-colors duration-200 focus-within:border-white/30"
     >
       <p className="inline-flex gap-2.5 rounded-full border border-line px-3 py-1.5 text-xs text-muted">
         <span className="font-semibold text-ink">{LOCALE_NAME[locale]}</span>
