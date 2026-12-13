@@ -30,7 +30,7 @@ export const WEB_APP_URL: string = process.env.NEXT_PUBLIC_WEB_APP_URL ?? 'https
 // purchases are off, and a Yumo Pro bought on iPhone does not show there. Turning
 // this on adds the buttons on the offers and the lines about buying on the web.
 // Check the web prices against the App Store's that day, and public/pricing.md.
-export const WEB_SALES: boolean = false;
+export const WEB_SALES: boolean = true;
 
 // The average App Store rating, shown without a count while the count is small.
 // Update it by hand from App Store Connect.

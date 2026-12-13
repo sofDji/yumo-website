@@ -167,7 +167,7 @@ function application(locale: Locale, t: Dictionary) {
 /**
  * Yumo in a browser, as its own entity: the mobile app's operatingSystem says
  * iOS, which answer engines read as "not on a computer, not on Android". Only
- * the free tier is offered, since nothing is sold there yet (WEB_SALES).
+ * the free tier is listed here; the paid plans are the app's offers above.
  */
 function webApplication(locale: Locale, t: Dictionary) {
   return {
