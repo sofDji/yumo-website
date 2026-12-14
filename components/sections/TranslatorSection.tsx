@@ -39,6 +39,18 @@ export function TranslatorSection({
         </>
       }
       lede={t.lede}
+      action={
+        WEB_APP_LIVE ? (
+          <>
+            <span className={ON_STORE}>{appStore}</span>
+            <span className={ON_WEB}>
+              <Button href={webAppLink(locale)}>{WEB_COPY[locale].open}</Button>
+            </span>
+          </>
+        ) : (
+          appStore
+        )
+      }
     >
       {/* The languages it translates from, each in its own language, and back. */}
       <ul className="-mt-8 mb-14 flex flex-wrap gap-2 text-[13px]">
@@ -83,16 +95,6 @@ export function TranslatorSection({
       </div>
 
       <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-3">
-        {WEB_APP_LIVE ? (
-          <>
-            <span className={ON_STORE}>{appStore}</span>
-            <span className={ON_WEB}>
-              <Button href={webAppLink(locale)}>{WEB_COPY[locale].open}</Button>
-            </span>
-          </>
-        ) : (
-          appStore
-        )}
         <span className="rounded-full border border-accent/35 px-3.5 py-1.5 text-sm text-accent">
           {fill(t.free, { n: String(FREE_TRANSLATIONS) })}
         </span>
