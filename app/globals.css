@@ -127,6 +127,19 @@ html[data-device='desktop'] .on-desktop,
 html[data-device='ios'] .on-ios,
 html[data-device='android'] .on-android { display: contents; }
 
+/* The App Store invitation (components/app-popup): slides up from the bottom
+   right, over the page, with the same pink and green photo as the mockup. */
+.app-popup-bg {
+  background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.6)), url('/popup/bg.jpg') center / cover no-repeat;
+}
+@keyframes app-popup-in {
+  from { opacity: 0; transform: translateY(24px); }
+}
+.app-popup-in { animation: app-popup-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+@media (prefers-reduced-motion: reduce) {
+  .app-popup-in { animation: none; }
+}
+
 /* The hero's entrance. It never starts fully hidden: the text has to be there at the
    first paint, with or without JavaScript. */
 @keyframes hero-enter {
