@@ -51,7 +51,7 @@ export function LearnSection({
       }
       lede={fill(c.lede, { total })}
     >
-      <div className="grid gap-4 md:grid-cols-12">
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-12">
         <Reveal className="md:col-span-7">
           <div className={`${card} flex flex-col gap-4`}>
             <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -95,7 +95,7 @@ export function LearnSection({
         <Reveal delay={0.06} className="md:col-span-5">
           <div className={`${card} flex flex-col gap-4`}>
             <h3 className="text-lg font-semibold">{c.kana}</h3>
-            <div className="grid grid-cols-5 gap-2" aria-hidden>
+            <div className="grid grid-cols-5 gap-1.5 sm:gap-2" aria-hidden>
               {KANA.map(([kana, romaji], i) => (
                 <span
                   key={kana}

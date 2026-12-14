@@ -55,7 +55,7 @@ export function HowItWorks({ locale, t }: { locale: Locale; t: Dictionary['trans
       }
       lede={c.lede}
     >
-      <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <ol className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {c.steps.map((step, i) => (
           <li key={step.title}>
             <Reveal delay={i * 0.06} className="h-full">

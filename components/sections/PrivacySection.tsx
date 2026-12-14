@@ -8,7 +8,7 @@ export function PrivacySection({ locale, t }: { locale: Locale; t: Dictionary['p
   return (
     <section id="privacy" className="mx-auto w-full max-w-6xl px-6 py-12 md:py-16">
       <Reveal>
-        <div className="grid gap-10 rounded-[26px] border border-line bg-[#0c0c0c] p-8 md:grid-cols-[minmax(0,320px)_minmax(0,1fr)] md:gap-12 md:p-11">
+        <div className="grid grid-cols-1 gap-10 rounded-[26px] border border-line bg-[#0c0c0c] p-8 md:grid-cols-[minmax(0,320px)_minmax(0,1fr)] md:gap-12 md:p-11">
           <div>
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-accent">{t.eyebrow}</p>
             <h2 className="text-[30px] font-semibold leading-[1.15] tracking-tight md:text-[34px]">
@@ -20,7 +20,7 @@ export function PrivacySection({ locale, t }: { locale: Locale; t: Dictionary['p
               {HOME_COPY[locale].readPolicy} →
             </Link>
           </div>
-          <div className="grid gap-x-8 gap-y-6 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
             {t.claims.map((c) => (
               <div key={c.title}>
                 <h3 className="text-[16px] font-semibold">{c.title}</h3>
