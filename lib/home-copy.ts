@@ -43,6 +43,13 @@ export interface HomeCopy {
   storyMaker: {
     steps: string[];
   };
+  appPopup: {
+    title: string;
+    body: string;
+    cta: string;
+    qr: string;
+    close: string;
+  };
   readPolicy: string;
 }
 
@@ -99,6 +106,13 @@ export const HOME_COPY: Record<Locale, HomeCopy> = {
     storyMaker: {
       steps: ['Pick a word you learned, or type one.', 'Add a photo from your phone.', 'Choose the ratio and the colour, then share.'],
     },
+    appPopup: {
+      title: 'Get Yumo on your iPhone',
+      body: 'A new word on your Lock Screen every few hours, and the translator in your pocket.',
+      cta: 'Open on the App Store',
+      qr: 'Scan with your iPhone to install',
+      close: 'Close',
+    },
     readPolicy: 'Read the full privacy policy',
   },
   fr: {
@@ -152,6 +166,13 @@ export const HOME_COPY: Record<Locale, HomeCopy> = {
     },
     storyMaker: {
       steps: ['Choisissez un mot appris, ou tapez-en un.', 'Ajoutez une photo de votre téléphone.', 'Choisissez le format et la couleur, puis partagez.'],
+    },
+    appPopup: {
+      title: 'Yumo sur votre iPhone',
+      body: 'Un nouveau mot sur votre écran verrouillé, et le traducteur dans votre poche.',
+      cta: 'Ouvrir sur l’App Store',
+      qr: 'Scannez avec votre iPhone pour installer',
+      close: 'Fermer',
     },
     readPolicy: 'Lire la politique de confidentialité',
   },
@@ -207,6 +228,13 @@ export const HOME_COPY: Record<Locale, HomeCopy> = {
     storyMaker: {
       steps: ['Wählen Sie ein gelerntes Wort oder tippen Sie eins ein.', 'Fügen Sie ein Foto von Ihrem Handy hinzu.', 'Wählen Sie Format und Farbe, dann teilen Sie.'],
     },
+    appPopup: {
+      title: 'Yumo auf Ihrem iPhone',
+      body: 'Ein neues Wort auf Ihrem Sperrbildschirm und der Übersetzer in Ihrer Tasche.',
+      cta: 'Im App Store öffnen',
+      qr: 'Mit dem iPhone scannen, um zu installieren',
+      close: 'Schließen',
+    },
     readPolicy: 'Ganze Datenschutzerklärung lesen',
   },
   es: {
@@ -261,6 +289,13 @@ export const HOME_COPY: Record<Locale, HomeCopy> = {
     storyMaker: {
       steps: ['Elija una palabra aprendida o escriba una.', 'Añada una foto de su teléfono.', 'Elija el formato y el color, y compártala.'],
     },
+    appPopup: {
+      title: 'Yumo en su iPhone',
+      body: 'Una palabra nueva en su pantalla de bloqueo y el traductor en su bolsillo.',
+      cta: 'Abrir en la App Store',
+      qr: 'Escanee con su iPhone para instalar',
+      close: 'Cerrar',
+    },
     readPolicy: 'Leer la política de privacidad',
   },
   ko: {
@@ -312,6 +347,13 @@ export const HOME_COPY: Record<Locale, HomeCopy> = {
     storyMaker: {
       steps: ['배운 단어를 고르거나 직접 입력하세요.', '휴대폰에서 사진을 추가하세요.', '비율과 색을 고르고 공유하세요.'],
     },
+    appPopup: {
+      title: 'iPhone에서 Yumo 받기',
+      body: '잠금 화면에 새 단어가 오고, 번역기가 주머니 속에 있어요.',
+      cta: 'App Store에서 열기',
+      qr: 'iPhone으로 스캔해 설치하세요',
+      close: '닫기',
+    },
     readPolicy: '개인정보 처리방침 전체 보기',
   },
   vi: {
@@ -362,6 +404,13 @@ export const HOME_COPY: Record<Locale, HomeCopy> = {
     },
     storyMaker: {
       steps: ['Chọn một từ đã học, hoặc nhập một từ.', 'Thêm một ảnh từ điện thoại của bạn.', 'Chọn tỷ lệ và màu, rồi chia sẻ.'],
+    },
+    appPopup: {
+      title: 'Yumo trên iPhone',
+      body: 'Một từ mới trên màn hình khóa, và trình dịch luôn trong túi bạn.',
+      cta: 'Mở trên App Store',
+      qr: 'Quét bằng iPhone để cài đặt',
+      close: 'Đóng',
     },
     readPolicy: 'Đọc toàn bộ chính sách quyền riêng tư',
   },

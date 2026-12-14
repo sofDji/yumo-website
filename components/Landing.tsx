@@ -1,3 +1,4 @@
+import { AppPopup } from '@/components/app-popup/AppPopup';
 import { Footer } from '@/components/chrome/Footer';
 import { NavBar } from '@/components/chrome/NavBar';
 import { Hero } from '@/components/hero/Hero';
@@ -25,6 +26,7 @@ export function Landing({ locale }: { locale: Locale }) {
   return (
     <>
       <NavBar locale={locale} t={t.nav} />
+      <AppPopup locale={locale} />
       {/* overflow-x: clip, because the illustrations' glow deliberately spills past
           their stages, beyond the right edge of the screen on a phone. body's overflow-x: hidden does not contain
           that on mobile: the browser widens the layout viewport to fit the spill
