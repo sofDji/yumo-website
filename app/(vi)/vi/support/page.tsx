@@ -109,7 +109,9 @@ export default function SupportViPage() {
         Nếu vẫn không khôi phục được, hãy gửi email kèm ngày mua, chúng tôi sẽ giúp.
         Việc hoàn tiền do Apple hoặc Google xử lý, không phải chúng tôi. Với App Store,
         hãy dùng <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>;
-        với Google Play, hãy dùng lịch sử đơn hàng trong tài khoản Google.
+        với Google Play, hãy dùng lịch sử đơn hàng trong tài khoản Google. Mua
+        trên web (app.yumo.lol)? Hãy gửi email cho chúng tôi bằng địa chỉ trên
+        biên lai để được hoàn tiền.
       </p>
 
       <h2>Một từ có vẻ sai</h2>

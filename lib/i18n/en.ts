@@ -388,7 +388,7 @@ export const en = {
       },
       {
         q: 'How do I get a refund?',
-        a: 'Refunds are handled by Apple and Google, not by us. Use reportaproblem.apple.com, or your Google Play order history.',
+        a: 'For a purchase made in the app, refunds are handled by Apple and Google, not by us: use reportaproblem.apple.com, or your Google Play order history. For a purchase made on the web (app.yumo.lol), email us with the email address on your receipt.',
       },
     ],
   },

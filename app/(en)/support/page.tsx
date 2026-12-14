@@ -107,7 +107,9 @@ export default function SupportPage() {
         we&apos;ll help. Refunds are handled by Apple or Google, not by us — for
         the App Store use{' '}
         <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>; on
-        Google Play, use the order history in your Google account.
+        Google Play, use the order history in your Google account. Bought on
+        the web (app.yumo.lol)? Email us with the address on your receipt for
+        a refund.
       </p>
 
       <h2>A word looks wrong</h2>

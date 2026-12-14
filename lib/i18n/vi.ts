@@ -376,7 +376,7 @@ export const vi: Dictionary = {
       },
       {
         q: 'Làm sao để được hoàn tiền?',
-        a: 'Việc hoàn tiền do Apple và Google xử lý, không phải chúng tôi. Hãy dùng reportaproblem.apple.com, hoặc lịch sử đơn hàng Google Play của bạn.',
+        a: 'Với giao dịch trong ứng dụng, việc hoàn tiền do Apple và Google xử lý, không phải chúng tôi: hãy dùng reportaproblem.apple.com, hoặc lịch sử đơn hàng Google Play của bạn. Với giao dịch trên web (app.yumo.lol), hãy gửi email cho chúng tôi bằng địa chỉ email trên biên lai.',
       },
     ],
   },

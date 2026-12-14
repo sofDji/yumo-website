@@ -109,7 +109,8 @@ export default function SupportFrPage() {
         Apple ou Google, pas par nous : pour l&apos;App Store, utilisez{' '}
         <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> ;
         sur Google Play, passez par l&apos;historique de commandes de votre
-        compte Google.
+        compte Google. Acheté sur le web (app.yumo.lol) ? Écrivez-nous avec
+        l&apos;adresse e-mail de votre reçu pour un remboursement.
       </p>
 
       <h2>Un mot semble incorrect</h2>

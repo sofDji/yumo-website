@@ -378,7 +378,7 @@ export const es: Dictionary = {
       },
       {
         q: '¿Cómo consigo un reembolso?',
-        a: 'Los reembolsos los gestionan Apple y Google, no nosotros. Usa reportaproblem.apple.com o tu historial de pedidos de Google Play.',
+        a: 'Si compraste en la app, los reembolsos los gestionan Apple y Google, no nosotros: usa reportaproblem.apple.com o tu historial de pedidos de Google Play. Si compraste en la web (app.yumo.lol), escríbenos con el correo de tu recibo.',
       },
     ],
   },

@@ -107,7 +107,9 @@ export default function SupportEsPage() {
         ayudamos. Los reembolsos los gestionan Apple o Google, no nosotros: para
         el App Store usa{' '}
         <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>;
-        en Google Play, el historial de pedidos de tu cuenta de Google.
+        en Google Play, el historial de pedidos de tu cuenta de Google. ¿Compraste
+        en la web (app.yumo.lol)? Escríbenos con el correo de tu recibo para
+        pedir el reembolso.
       </p>
 
       <h2>Una palabra parece incorrecta</h2>

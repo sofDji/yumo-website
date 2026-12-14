@@ -110,7 +110,9 @@ export default function SupportDePage() {
         Kaufdatum, und wir helfen dir. Erstattungen laufen über Apple oder
         Google, nicht über uns — für den App Store nutze{' '}
         <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>;
-        bei Google Play den Bestellverlauf in deinem Google-Konto.
+        bei Google Play den Bestellverlauf in deinem Google-Konto. Im Web
+        gekauft (app.yumo.lol)? Schreib uns für eine Erstattung mit der
+        E-Mail-Adresse von deiner Quittung.
       </p>
 
       <h2>Ein Wort scheint falsch zu sein</h2>

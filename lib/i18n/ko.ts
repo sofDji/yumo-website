@@ -377,7 +377,7 @@ export const ko: Dictionary = {
       },
       {
         q: '환불은 어떻게 받나요?',
-        a: '환불은 저희가 아니라 Apple과 Google이 처리해요. reportaproblem.apple.com 또는 Google Play 주문 내역을 이용하세요.',
+        a: '앱에서 구매했다면 환불은 저희가 아니라 Apple과 Google이 처리해요. reportaproblem.apple.com 또는 Google Play 주문 내역을 이용하세요. 웹(app.yumo.lol)에서 구매했다면 영수증에 있는 이메일 주소로 저희에게 연락해 주세요.',
       },
     ],
   },

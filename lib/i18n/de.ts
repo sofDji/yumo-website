@@ -376,7 +376,7 @@ export const de: Dictionary = {
       },
       {
         q: 'Wie bekomme ich eine Erstattung?',
-        a: 'Erstattungen laufen über Apple und Google, nicht über uns. Nutze reportaproblem.apple.com oder deinen Bestellverlauf bei Google Play.',
+        a: 'Bei einem Kauf in der App laufen Erstattungen über Apple und Google, nicht über uns: Nutze reportaproblem.apple.com oder deinen Bestellverlauf bei Google Play. Bei einem Kauf im Web (app.yumo.lol) schreib uns mit der E-Mail-Adresse von deiner Quittung.',
       },
     ],
   },

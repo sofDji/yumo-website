@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalLayout locale="en" title="Yumo — Terms of Use" updated="Effective December 3, 2026">
+    <LegalLayout locale="en" title="Yumo — Terms of Use" updated="Effective December 14, 2026">
       <JsonLd
         data={pageGraph({
           locale: 'en',
@@ -47,7 +47,8 @@ export default function TermsPage() {
       <h2>Yumo Pro</h2>
       <p>
         Yumo Pro is a single one-time purchase — not a subscription — processed by
-        Apple&apos;s App Store or Google Play under their respective terms. It
+        Apple&apos;s App Store or Google Play under their respective terms, or
+        on the web as described under <a href="#web">Buying on the web</a>. It
         unlocks additional JLPT levels and Extra everyday words, faster word
         frequencies, widget styling, full word breakdowns and example sentences,
         unlimited practice and, on iPhone, the sentence on the Lock Screen, on
@@ -55,8 +56,8 @@ export default function TermsPage() {
         an internet connection and relies on Apple&apos;s and OneSignal&apos;s
         services, so it may not always arrive on time. After reinstalling the app,
         use &quot;Restore purchase&quot; on the upgrade screen to bring Pro back at
-        no charge. Refunds are handled by Apple or Google under their store
-        policies. Yumo Pro does not include Pro+.
+        no charge. Refunds of purchases made in the app are handled by Apple or
+        Google under their store policies. Yumo Pro does not include Pro+.
       </p>
 
       <h2>The Translator</h2>
@@ -79,7 +80,9 @@ export default function TermsPage() {
       <h2>Pro+</h2>
       <p>
         Pro+ is an auto-renewing subscription, monthly or yearly, sold through
-        Apple&apos;s App Store at the price shown before you buy. Payment is
+        Apple&apos;s App Store, or on the web (see{' '}
+        <a href="#web">Buying on the web</a>), at the price shown before you
+        buy. In the app, payment is
         charged to your Apple account when you confirm the purchase. It renews
         automatically for the same period and price unless you turn off
         auto-renew at least 24 hours before the end of the current period, and
@@ -103,8 +106,34 @@ export default function TermsPage() {
         is one translation. Credits do not expire, stay with your Yumo account,
         and are used after your free translations of the week. They are not
         transferable and have no cash value. They are deleted with your account.
-        Refunds are handled by Apple under its policies; a refunded pack&apos;s
-        credits are removed.
+        Refunds of packs bought in the app are handled by Apple under its
+        policies; a refunded pack&apos;s credits are removed.
+      </p>
+
+      <h2 id="web">Buying on the web</h2>
+      <p>
+        On Yumo on the web (app.yumo.lol), Yumo Pro, Pro+ and credit packs can be
+        bought by card, signed in to your Yumo account. Payment is processed by
+        Stripe and the purchase is managed by RevenueCat; the price, including
+        any tax for your country, is shown before you pay. What you buy is tied
+        to your Yumo account and is available wherever you sign in to it,
+        including in the app.
+      </p>
+      <p>
+        A Pro+ subscription bought on the web renews automatically for the same
+        period and price until you cancel it. Cancel it at any time from
+        Settings in Yumo on the web; Pro+ stays active until the end of the
+        period you paid for. Deleting your Yumo account does not cancel it by
+        itself, so cancel first.
+      </p>
+      <p>
+        For a refund of a web purchase, email{' '}
+        <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a> with the email
+        address on your receipt. If you live in the European Union, the United
+        Kingdom or another country that gives you a legal right to withdraw from
+        or cancel an online purchase, nothing in these terms limits that right.
+        A refunded Yumo Pro or Pro+ purchase is removed from your account, and so
+        are a refunded pack&apos;s credits.
       </p>
 
       <h2>Acceptable use</h2>

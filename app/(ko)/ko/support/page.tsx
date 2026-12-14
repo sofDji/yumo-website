@@ -101,7 +101,8 @@ export default function SupportKoPage() {
         그래도 복원되지 않으면 구매 날짜와 함께 이메일을 보내 주세요. 도와
         드릴게요. 환불은 저희가 아니라 Apple 또는 Google이 처리해요. App Store는{' '}
         <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>
-        을, Google Play는 Google 계정의 주문 내역을 이용하세요.
+        을, Google Play는 Google 계정의 주문 내역을 이용하세요. 웹(app.yumo.lol)에서
+        구매했다면 영수증에 있는 이메일 주소로 환불을 요청해 주세요.
       </p>
 
       <h2>단어가 잘못된 것 같아요</h2>

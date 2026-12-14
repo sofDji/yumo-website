@@ -376,7 +376,7 @@ export const fr: Dictionary = {
       },
       {
         q: 'Comment obtenir un remboursement ?',
-        a: 'Les remboursements sont gérés par Apple et Google, pas par nous. Utilisez reportaproblem.apple.com, ou votre historique de commandes Google Play.',
+        a: 'Pour un achat fait dans l’app, les remboursements sont gérés par Apple et Google, pas par nous : utilisez reportaproblem.apple.com, ou votre historique de commandes Google Play. Pour un achat fait sur le web (app.yumo.lol), écrivez-nous avec l’adresse e-mail de votre reçu.',
       },
     ],
   },
