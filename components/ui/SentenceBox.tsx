@@ -1,7 +1,7 @@
 'use client';
 
 import { useId, useState, type KeyboardEvent } from 'react';
-import { LOCALE_NAME, type Locale } from '@/lib/i18n';
+import { JAPANESE_NAME, LOCALE_NAME, type Locale } from '@/lib/i18n';
 import { MAX_SENTENCE, webAppLink } from '@/lib/web-app';
 import { WEB_COPY } from '@/lib/web-copy';
 
@@ -37,9 +37,7 @@ export function SentenceBox({ locale }: { locale: Locale }) {
       <p className="inline-flex gap-2.5 rounded-full border border-line px-3 py-1.5 text-xs text-muted">
         <span className="font-semibold text-ink">{LOCALE_NAME[locale]}</span>
         <span aria-hidden>⇄</span>
-        <span lang="ja" className="font-jp">
-          日本語
-        </span>
+        <span>{JAPANESE_NAME[locale]}</span>
       </p>
       <label htmlFor={id} className="sr-only">
         {t.boxLabel}

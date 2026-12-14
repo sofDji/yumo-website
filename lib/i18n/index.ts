@@ -25,6 +25,7 @@ export {
   numberFormat,
   LOCALES,
   LOCALE_LABEL,
+  JAPANESE_NAME,
   LOCALE_NAME,
   LOCALE_TAG,
   DEFAULT_LOCALE,

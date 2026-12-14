@@ -27,6 +27,16 @@ export const LOCALE_NAME: Record<Locale, string> = {
   vi: 'Tiếng Việt',
 };
 
+/** The word for Japanese, in each locale's own language (shown next to the sentence box). */
+export const JAPANESE_NAME: Record<Locale, string> = {
+  en: 'Japanese',
+  fr: 'Japonais',
+  de: 'Japanisch',
+  es: 'Japonés',
+  ko: '일본어',
+  vi: 'Tiếng Nhật',
+};
+
 /** BCP 47 tag with region, for Intl number formatting and schema.org inLanguage. */
 export const LOCALE_TAG: Record<Locale, string> = {
   en: 'en-US',

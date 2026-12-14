@@ -6,6 +6,7 @@ import { DevicesSection } from '@/components/sections/DevicesSection';
 import { HowItWorks } from '@/components/sections/HowItWorks';
 import { LearnSection } from '@/components/sections/LearnSection';
 import { Pricing } from '@/components/sections/Pricing';
+import { StoryMakerSection } from '@/components/sections/StoryMakerSection';
 import { PrivacySection } from '@/components/sections/PrivacySection';
 import { ReviewsSection } from '@/components/sections/ReviewsSection';
 import { TranslatorSection } from '@/components/sections/TranslatorSection';
@@ -45,7 +46,8 @@ export function Landing({ locale }: { locale: Locale }) {
           themes={themes(t)}
         />
         <LearnSection locale={locale} t={t} nf={nf} />
-        {WEB_APP_LIVE && <DevicesSection locale={locale} story={STORY_MAKER_LIVE ? t.story : undefined} />}
+        {WEB_APP_LIVE && <DevicesSection locale={locale} />}
+        {WEB_APP_LIVE && STORY_MAKER_LIVE && <StoryMakerSection locale={locale} story={t.story} />}
         <Pricing locale={locale} t={t.pricing} cta={t.cta} nf={nf} words={t.levels.words} />
         <PrivacySection locale={locale} t={t.privacy} />
         {/* {price} stays a placeholder here: the FAQ fills it with the visitor's

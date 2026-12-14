@@ -1,8 +1,7 @@
-import Image from 'next/image';
 import type { ReactNode } from 'react';
 import { Section } from '@/components/layout/Section';
 import { Button } from '@/components/ui/Button';
-import type { Dictionary, Locale } from '@/lib/i18n';
+import type { Locale } from '@/lib/i18n';
 import { APP_STORE_URL, WEB_SALES } from '@/lib/site';
 import { webAppLink } from '@/lib/web-app';
 import { WEB_COPY } from '@/lib/web-copy';
@@ -13,7 +12,7 @@ import { WEB_COPY } from '@/lib/web-copy';
  * progress still live in the browser, so the lede promises translations, and
  * purchases once the web sells (WEB_SALES).
  */
-export function DevicesSection({ locale, story }: { locale: Locale; story?: Dictionary['story'] }) {
+export function DevicesSection({ locale }: { locale: Locale }) {
   const t = WEB_COPY[locale];
   const rows: [string, ReactNode, ReactNode][] = [
     [t.rTranslator, true, true],
@@ -90,30 +89,6 @@ export function DevicesSection({ locale, story }: { locale: Locale; story?: Dict
         <Button href={webAppLink(locale)}>{t.open}</Button>
       </div>
 
-      {/* The Story maker, once a section of its own: an iPhone extra, so it
-          sits here as one card. */}
-      {story && (
-        <div id="share" className="mt-14 flex flex-col items-start gap-6 rounded-3xl border border-line bg-surface p-7 shadow-soft sm:flex-row sm:items-center md:p-8">
-          <div className="relative aspect-[9/16] w-24 shrink-0 overflow-hidden rounded-xl border border-line">
-            <Image src="/story/story-2.jpg" alt="" fill sizes="96px" className="object-cover" />
-          </div>
-          <div className="min-w-0">
-            <p className="text-sm text-accent">{story.eyebrow}</p>
-            <h3 className="mt-1.5 text-[22px] font-semibold leading-tight tracking-tight">
-              {story.titleLead}{' '}
-              <span className="font-serif font-normal italic text-accent">{story.titleAccent}</span>
-            </h3>
-            <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-muted">{story.lede}</p>
-            <ul className="mt-3 flex flex-wrap gap-2 text-[12px]">
-              {['9:16', '3:4', '4:5', '1:1'].map((r) => (
-                <li key={r} className="rounded-full border border-line px-3 py-1">
-                  {r}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      )}
     </Section>
   );
 }

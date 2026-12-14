@@ -2,7 +2,7 @@ import Image from 'next/image';
 import { Reveal } from '@/components/layout/Reveal';
 import { Section } from '@/components/layout/Section';
 import { Button } from '@/components/ui/Button';
-import { fill, localePath, LOCALE_NAME, LOCALES, type Dictionary, type Locale } from '@/lib/i18n';
+import { fill, JAPANESE_NAME, localePath, LOCALE_NAME, LOCALES, type Dictionary, type Locale } from '@/lib/i18n';
 import { TRANSLATOR_COPY } from '@/lib/reference/translator-copy';
 import { SentenceBox } from '@/components/ui/SentenceBox';
 import { APP_STORE_URL, FREE_TRANSLATIONS, WEB_APP_URL } from '@/lib/site';
@@ -59,9 +59,7 @@ export function TranslatorSection({
             {LOCALE_NAME[l]}
           </li>
         ))}
-        <li lang="ja" className="rounded-full border border-accent/40 px-3.5 py-1.5 text-accent">
-          ⇄ 日本語
-        </li>
+        <li className="rounded-full border border-accent/40 px-3.5 py-1.5 text-accent">⇄ {JAPANESE_NAME[locale]}</li>
       </ul>
 
       {WEB_APP_LIVE ? (

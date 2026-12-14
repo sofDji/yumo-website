@@ -40,6 +40,9 @@ export interface HomeCopy {
     kana: string;
     dictionary: string;
   };
+  storyMaker: {
+    steps: string[];
+  };
   readPolicy: string;
 }
 
@@ -93,6 +96,9 @@ export const HOME_COPY: Record<Locale, HomeCopy> = {
       kana: 'Hiragana and katakana',
       dictionary: 'The dictionary',
     },
+    storyMaker: {
+      steps: ['Pick a word you learned, or type one.', 'Add a photo from your phone.', 'Choose the ratio and the colour, then share.'],
+    },
     readPolicy: 'Read the full privacy policy',
   },
   fr: {
@@ -143,6 +149,9 @@ export const HOME_COPY: Record<Locale, HomeCopy> = {
       free: 'gratuit',
       kana: 'Hiragana et katakana',
       dictionary: 'Le dictionnaire',
+    },
+    storyMaker: {
+      steps: ['Choisissez un mot appris, ou tapez-en un.', 'Ajoutez une photo de votre téléphone.', 'Choisissez le format et la couleur, puis partagez.'],
     },
     readPolicy: 'Lire la politique de confidentialité',
   },
@@ -195,6 +204,9 @@ export const HOME_COPY: Record<Locale, HomeCopy> = {
       kana: 'Hiragana und Katakana',
       dictionary: 'Das Wörterbuch',
     },
+    storyMaker: {
+      steps: ['Wählen Sie ein gelerntes Wort oder tippen Sie eins ein.', 'Fügen Sie ein Foto von Ihrem Handy hinzu.', 'Wählen Sie Format und Farbe, dann teilen Sie.'],
+    },
     readPolicy: 'Ganze Datenschutzerklärung lesen',
   },
   es: {
@@ -246,6 +258,9 @@ export const HOME_COPY: Record<Locale, HomeCopy> = {
       kana: 'Hiragana y katakana',
       dictionary: 'El diccionario',
     },
+    storyMaker: {
+      steps: ['Elija una palabra aprendida o escriba una.', 'Añada una foto de su teléfono.', 'Elija el formato y el color, y compártala.'],
+    },
     readPolicy: 'Leer la política de privacidad',
   },
   ko: {
@@ -294,6 +309,9 @@ export const HOME_COPY: Record<Locale, HomeCopy> = {
       kana: '히라가나와 가타카나',
       dictionary: '사전',
     },
+    storyMaker: {
+      steps: ['배운 단어를 고르거나 직접 입력하세요.', '휴대폰에서 사진을 추가하세요.', '비율과 색을 고르고 공유하세요.'],
+    },
     readPolicy: '개인정보 처리방침 전체 보기',
   },
   vi: {
@@ -341,6 +359,9 @@ export const HOME_COPY: Record<Locale, HomeCopy> = {
       free: 'miễn phí',
       kana: 'Hiragana và katakana',
       dictionary: 'Từ điển',
+    },
+    storyMaker: {
+      steps: ['Chọn một từ đã học, hoặc nhập một từ.', 'Thêm một ảnh từ điện thoại của bạn.', 'Chọn tỷ lệ và màu, rồi chia sẻ.'],
     },
     readPolicy: 'Đọc toàn bộ chính sách quyền riêng tư',
   },

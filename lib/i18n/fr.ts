@@ -368,7 +368,7 @@ export const fr: Dictionary = {
   },
   story: {
     eyebrow: "Nouveau · Story maker",
-    titleLead: "Un mot appris ?",
+    titleLead: "Un mot appris ?",
     titleAccent: "Postez-le.",
     lede: "Transformez n’importe quel mot en story Instagram. Choisissez une photo, cadrez-la, puis choisissez le format et la couleur.",
     caption: "apprends le japonais avec Yumo",
