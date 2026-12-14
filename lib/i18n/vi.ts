@@ -8,10 +8,10 @@ export const vi: Dictionary = {
   nav: {
     home: 'Trang chủ Yumo',
     links: [
+      { href: '#translator', label: 'Dịch' },
       { href: '#how', label: 'Cách hoạt động' },
-      { href: '#features', label: 'Tính năng' },
-      { href: '#kana', label: 'Kana' },
-      { href: '#levels', label: 'Cấp độ' },
+      { href: '#widgets', label: 'Widget' },
+      { href: '#learn', label: 'Học' },
       { href: '#pricing', label: 'Giá' },
     ],
     comingSoon: 'Sắp ra mắt',
@@ -45,29 +45,6 @@ export const vi: Dictionary = {
     isNewTranslator: "Mới: Trình dịch",
     ledeTranslator: "Cứ vài giờ một từ tiếng Nhật mới trên màn hình khóa, và giờ còn có trình dịch dạy bạn cả câu, chứ không chỉ đưa ra đáp án.",
     rated: "Được đánh giá {rating} trên 5",
-  },
-  how: {
-    eyebrow: 'Cách hoạt động',
-    titleLead: 'Ba bước, rồi',
-    titleAccent: 'không cần làm gì nữa',
-    lede: 'Yumo được tạo ra để cài một lần rồi quên đi. Việc học diễn ra ngay trên những màn hình bạn vẫn nhìn mỗi ngày.',
-    steps: [
-      {
-        n: '01',
-        title: 'Thêm tiện ích',
-        body: 'Nhấn giữ màn hình khóa hoặc màn hình chính rồi thêm Yumo. Chỉ cần vậy thôi.',
-      },
-      {
-        n: '02',
-        title: 'Chọn nhịp của bạn',
-        body: 'Một từ mới sau mỗi 6, 12 hoặc 24 giờ với bản miễn phí. Sau mỗi 1, 2, 3 hoặc 4 giờ với bản Pro.',
-      },
-      {
-        n: '03',
-        title: 'Không cần nghĩ đến nữa',
-        body: 'Từ mới đến trong lúc bạn xem giờ. Chạm vào một từ để nghe, lưu lại hoặc tập viết theo nét.',
-      },
-    ],
   },
   lockScreen: {
     eyebrow: 'Màn hình khóa',

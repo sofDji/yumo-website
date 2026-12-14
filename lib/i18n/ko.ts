@@ -8,10 +8,10 @@ export const ko: Dictionary = {
   nav: {
     home: 'Yumo 홈',
     links: [
+      { href: '#translator', label: '번역기' },
       { href: '#how', label: '사용 방법' },
-      { href: '#features', label: '기능' },
-      { href: '#kana', label: '가나' },
-      { href: '#levels', label: '레벨' },
+      { href: '#widgets', label: '위젯' },
+      { href: '#learn', label: '배우기' },
       { href: '#pricing', label: '가격' },
     ],
     comingSoon: '출시 예정',
@@ -45,29 +45,6 @@ export const ko: Dictionary = {
     isNewTranslator: "새 기능: 번역기",
     ledeTranslator: "몇 시간마다 잠금 화면에 새로운 일본어 단어가 뜨고, 이제는 답만 알려 주는 게 아니라 문장을 가르쳐 주는 번역기도 있어요.",
     rated: "5점 만점에 {rating}점",
-  },
-  how: {
-    eyebrow: '사용 방법',
-    titleLead: '세 단계만 하면',
-    titleAccent: '끝이에요',
-    lede: 'Yumo는 한 번 설정하고 잊어버리도록 만들어졌어요. 학습은 이미 매일 보는 화면에서 이루어져요.',
-    steps: [
-      {
-        n: '01',
-        title: '위젯 추가하기',
-        body: '잠금 화면이나 홈 화면을 길게 누르고 Yumo를 추가하세요. 설정은 이게 전부예요.',
-      },
-      {
-        n: '02',
-        title: '주기 고르기',
-        body: '무료 버전은 6, 12, 24시간마다 새 단어가 나와요. Pro에서는 1, 2, 3, 4시간마다 나와요.',
-      },
-      {
-        n: '03',
-        title: '신경 끄기',
-        body: '시간을 확인할 때마다 단어가 찾아와요. 단어를 탭하면 발음을 듣거나, 저장하거나, 획순을 따라 쓸 수 있어요.',
-      },
-    ],
   },
   lockScreen: {
     eyebrow: '잠금 화면',

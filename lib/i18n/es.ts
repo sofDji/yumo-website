@@ -9,10 +9,10 @@ export const es: Dictionary = {
   nav: {
     home: 'Inicio de Yumo',
     links: [
+      { href: '#translator', label: 'Traductor' },
       { href: '#how', label: 'Cómo funciona' },
-      { href: '#features', label: 'Funciones' },
-      { href: '#kana', label: 'Kana' },
-      { href: '#levels', label: 'Niveles' },
+      { href: '#widgets', label: 'Widgets' },
+      { href: '#learn', label: 'Aprender' },
       { href: '#pricing', label: 'Precio' },
     ],
     comingSoon: 'Próximamente',
@@ -46,29 +46,6 @@ export const es: Dictionary = {
     isNewTranslator: "Nuevo: el Traductor",
     ledeTranslator: "Una palabra japonesa nueva en tu pantalla de bloqueo cada pocas horas, y ahora un traductor que te enseña la frase, no solo la respuesta.",
     rated: "Valorada con {rating} de 5",
-  },
-  how: {
-    eyebrow: 'Cómo funciona',
-    titleLead: 'Tres pasos, y luego',
-    titleAccent: 'nada',
-    lede: 'Yumo está pensado para configurarlo una vez y olvidarte. El aprendizaje ocurre en pantallas que ya miras.',
-    steps: [
-      {
-        n: '01',
-        title: 'Añade el widget',
-        body: 'Mantén pulsada la pantalla de bloqueo o de inicio y coloca Yumo. Esa es toda la configuración.',
-      },
-      {
-        n: '02',
-        title: 'Elige tu ritmo',
-        body: 'Una palabra nueva cada 6, 12 o 24 horas en la versión gratuita. Cada 1, 2, 3 o 4 horas con Pro.',
-      },
-      {
-        n: '03',
-        title: 'Deja de pensar en ello',
-        body: 'Las palabras llegan mientras miras la hora. Toca una para oírla, guardarla o practicar su escritura.',
-      },
-    ],
   },
   lockScreen: {
     eyebrow: 'Pantalla de bloqueo',

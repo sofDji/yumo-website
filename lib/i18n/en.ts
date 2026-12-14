@@ -5,10 +5,10 @@ export const en = {
   nav: {
     home: 'Yumo home',
     links: [
+      { href: '#translator', label: 'Translator' },
       { href: '#how', label: 'How it works' },
-      { href: '#features', label: 'Features' },
-      { href: '#kana', label: 'Kana' },
-      { href: '#levels', label: 'Levels' },
+      { href: '#widgets', label: 'Widgets' },
+      { href: '#learn', label: 'Learn' },
       { href: '#pricing', label: 'Pricing' },
     ],
     comingSoon: 'Coming soon',
@@ -49,29 +49,6 @@ export const en = {
     isNewTranslator: "New: the Translator",
     ledeTranslator: "A new Japanese word on your Lock Screen every few hours, and now a translator that teaches you the sentence, not just the answer.",
     rated: "Rated {rating} out of 5",
-  },
-  how: {
-    eyebrow: 'How it works',
-    titleLead: 'Three steps, then',
-    titleAccent: 'nothing',
-    lede: 'Yumo is designed to be set up once and then forgotten. The learning happens on screens you already look at.',
-    steps: [
-      {
-        n: '01',
-        title: 'Add the widget',
-        body: 'Long-press your Lock Screen or Home Screen and drop Yumo in. That is the entire setup.',
-      },
-      {
-        n: '02',
-        title: 'Pick your rhythm',
-        body: 'A new word every 6, 12 or 24 hours on the free tier. Every 1, 2, 3 or 4 hours with Pro.',
-      },
-      {
-        n: '03',
-        title: 'Stop thinking about it',
-        body: 'Words arrive while you check the time. Tap one to hear it, save it, or trace its strokes.',
-      },
-    ],
   },
   lockScreen: {
     eyebrow: 'Lock Screen',

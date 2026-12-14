@@ -194,23 +194,6 @@ html[data-device='android'] .on-android { display: contents; }
   .fan-card-outer { display: none; }
 }
 
-.story-card {
-  position: absolute;
-  left: 50%;
-  top: 0;
-  width: 200px;
-  height: 356px;
-  border-radius: 20px;
-  color: #fff;
-  background-size: cover;
-  background-position: center;
-  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.6), inset 0 0 0 1px rgba(255, 255, 255, 0.14);
-  transform: translateX(calc(-50% + var(--x))) translateY(var(--y)) rotate(var(--r));
-}
-@media (max-width: 640px) {
-  .story-fan { transform: scale(0.74); transform-origin: top center; height: 320px; }
-}
-
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;

@@ -6,10 +6,10 @@ export const fr: Dictionary = {
   nav: {
     home: 'Accueil Yumo',
     links: [
+      { href: '#translator', label: 'Traducteur' },
       { href: '#how', label: 'Comment ça marche' },
-      { href: '#features', label: 'Fonctionnalités' },
-      { href: '#kana', label: 'Kana' },
-      { href: '#levels', label: 'Niveaux' },
+      { href: '#widgets', label: 'Widgets' },
+      { href: '#learn', label: 'Apprendre' },
       { href: '#pricing', label: 'Tarif' },
     ],
     comingSoon: 'Bientôt disponible',
@@ -43,29 +43,6 @@ export const fr: Dictionary = {
     isNewTranslator: "Nouveau : le Traducteur",
     ledeTranslator: "Un nouveau mot japonais sur votre écran verrouillé toutes les quelques heures, et maintenant un traducteur qui vous apprend la phrase, pas seulement la réponse.",
     rated: "Noté {rating} sur 5",
-  },
-  how: {
-    eyebrow: 'Comment ça marche',
-    titleLead: 'Trois étapes, puis',
-    titleAccent: 'plus rien',
-    lede: "Yumo se configure une fois, puis s'oublie. L'apprentissage se fait sur les écrans que vous regardez déjà.",
-    steps: [
-      {
-        n: '01',
-        title: 'Ajoutez le widget',
-        body: "Appuyez longuement sur votre écran de verrouillage ou d'accueil et posez-y Yumo. C'est toute la configuration.",
-      },
-      {
-        n: '02',
-        title: 'Choisissez votre rythme',
-        body: 'Un nouveau mot toutes les 6, 12 ou 24 heures en version gratuite. Toutes les 1, 2, 3 ou 4 heures avec Pro.',
-      },
-      {
-        n: '03',
-        title: "N'y pensez plus",
-        body: "Les mots arrivent pendant que vous regardez l'heure. Touchez-en un pour l'écouter, l'enregistrer ou en tracer les traits.",
-      },
-    ],
   },
   lockScreen: {
     eyebrow: 'Écran de verrouillage',

@@ -7,10 +7,10 @@ export const de: Dictionary = {
   nav: {
     home: 'Yumo Startseite',
     links: [
+      { href: '#translator', label: 'Übersetzer' },
       { href: '#how', label: 'So funktioniert’s' },
-      { href: '#features', label: 'Funktionen' },
-      { href: '#kana', label: 'Kana' },
-      { href: '#levels', label: 'Stufen' },
+      { href: '#widgets', label: 'Widgets' },
+      { href: '#learn', label: 'Lernen' },
       { href: '#pricing', label: 'Preis' },
     ],
     comingSoon: 'Bald verfügbar',
@@ -44,29 +44,6 @@ export const de: Dictionary = {
     isNewTranslator: "Neu: der Übersetzer",
     ledeTranslator: "Alle paar Stunden ein neues japanisches Wort auf deinem Sperrbildschirm, und jetzt ein Übersetzer, der dir den Satz beibringt, nicht nur die Antwort.",
     rated: "Mit {rating} von 5 bewertet",
-  },
-  how: {
-    eyebrow: 'So funktioniert’s',
-    titleLead: 'Drei Schritte, dann',
-    titleAccent: 'nichts mehr',
-    lede: 'Yumo richtest du einmal ein und vergisst es dann. Gelernt wird auf Bildschirmen, auf die du ohnehin schaust.',
-    steps: [
-      {
-        n: '01',
-        title: 'Widget hinzufügen',
-        body: 'Drück lange auf deinen Sperr- oder Home-Bildschirm und setz Yumo dazu. Das ist die ganze Einrichtung.',
-      },
-      {
-        n: '02',
-        title: 'Wähl deinen Rhythmus',
-        body: 'Ein neues Wort alle 6, 12 oder 24 Stunden in der Gratisversion. Alle 1, 2, 3 oder 4 Stunden mit Pro.',
-      },
-      {
-        n: '03',
-        title: 'Denk nicht mehr dran',
-        body: 'Die Wörter kommen, während du auf die Uhr schaust. Tipp eins an, um es zu hören, zu speichern oder seine Striche nachzuzeichnen.',
-      },
-    ],
   },
   lockScreen: {
     eyebrow: 'Sperrbildschirm',

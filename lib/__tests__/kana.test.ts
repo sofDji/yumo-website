@@ -32,13 +32,13 @@ describe('kana chart', () => {
 });
 
 describe('nav', () => {
-  it('links the Kana section between Features and Levels', () => {
+  it('links the home page sections in page order', () => {
     for (const locale of LOCALES) {
       expect(getDictionary(locale).nav.links.map((l) => l.href)).toEqual([
+        '#translator',
         '#how',
-        '#features',
-        '#kana',
-        '#levels',
+        '#widgets',
+        '#learn',
         '#pricing',
       ]);
     }
