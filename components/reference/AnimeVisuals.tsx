@@ -2,6 +2,7 @@ import Image from 'next/image';
 import type { Locale } from '@/lib/i18n';
 import type { AnimePageKey } from '@/lib/reference/anime-copy';
 import { SaasCta } from './SaasCta';
+import { AnimeSearch } from './AnimeSearch';
 
 // Anime and manga visuals. Thumbnails are official promotional artwork,
 // shown small and editorially to identify each work discussed, credited
@@ -173,12 +174,39 @@ const TONES: [string,Record<Locale,string>][] = [
   ['本日は楽しいひとときをありがとうございました。',{en:'formal',fr:'formel',de:'formell',es:'formal',ko:'격식체',vi:'trang trọng'}],
 ];
 
+
+// Alternate, Japanese and romaji titles so the search finds a work however
+// the visitor spells it. The slug itself already covers the romaji form.
+const SEARCH_ALIASES: Record<string, string> = {
+  'naruto': 'ナルト', 'one-piece': 'ワンピース wan pisu', 'demon-slayer': '鬼滅の刃 kimetsu no yaiba',
+  'attack-on-titan': '進撃の巨人 shingeki no kyojin aot', 'jujutsu-kaisen': '呪術廻戦 jjk',
+  'my-hero-academia': '僕のヒーローアカデミア boku no hero academia mha', 'death-note': 'デスノート',
+  'dragon-ball': 'ドラゴンボール dbz', 'spy-family': 'スパイファミリー', 'frieren': '葬送のフリーレン sousou no frieren',
+  'haikyu': 'ハイキュー', 'doraemon': 'ドラえもん', 'pokemon': 'ポケモン pocket monsters',
+  'fullmetal-alchemist': '鋼の錬金術師 hagane no renkinjutsushi fma', 'chainsaw-man': 'チェンソーマン csm',
+  'hells-paradise': '地獄楽 jigokuraku', 'solo-leveling': '俺だけレベルアップな件 na honjaman level up',
+  'sakamoto-days': 'サカモトデイズ', 'kagurabachi': 'カグラバチ', 'kindergarten-wars': '幼稚園wars youchien wars',
+  'blue-lock': 'ブルーロック', 'hunter-x-hunter': 'ハンターハンター hxh', 'apothecary-diaries': '薬屋のひとりごと kusuriya no hitorigoto',
+  'black-clover': 'ブラッククローバー', 'bleach': 'ブリーチ', 'gintama': '銀魂', 'jojo': 'ジョジョの奇妙な冒険',
+  'case-closed': '名探偵コナン meitantei conan detective conan', 'spirited-away': '千と千尋の神隠し sen to chihiro ghibli',
+  'your-name': '君の名は kimi no na wa', 'silent-voice': '聲の形 koe no katachi', 'sailor-moon': '美少女戦士セーラームーン',
+  'cardcaptor-sakura': 'カードキャプターさくら ccs', 'evangelion': '新世紀エヴァンゲリオン shin seiki evangelion eva',
+  're-zero': 'リゼロ', 'sword-art-online': 'ソードアートオンライン sao', 'berserk': 'ベルセルク',
+  'vinland-saga': 'ヴィンランドサガ', 'vagabond': 'バガボンド', 'ghost-in-the-shell': '攻殻機動隊 koukaku kidoutai gits',
+  'monster': 'モンスター', 'pluto': 'プルートウ', 'yotsuba': 'よつばと', 'komi': '古見さんはコミュ症です',
+  'takagi-san': 'からかい上手の高木さん karakai jouzu no takagi san', 'chis-sweet-home': 'チーズスイートホーム',
+  'shirokuma-cafe': 'しろくまカフェ', 'yuru-camp': 'ゆるキャン laid back camp', 'one-punch-man': 'ワンパンマン opm',
+  'mob-psycho-100': 'モブサイコ100', 'dandadan': 'ダンダダン', 'kaiju-no-8': '怪獣8号 kaiju 8',
+  'tokyo-revengers': '東京リベンジャーズ', 'horimiya': 'ホリミヤ', 'my-dress-up-darling': 'その着せ替え人形は恋をする sono bisque doll',
+  'bocchi-the-rock': 'ぼっちざろっく', 'slam-dunk': 'スラムダンク', 'kingdom': 'キングダム', 'golden-kamuy': 'ゴールデンカムイ',
+};
+
 function WorkCard({ locale, slug }: { locale: Locale; slug: string }) {
   const w = WORKS[slug];
   const [type, trap] = NOTES[slug][locale];
   const ui = UI[locale];
   return (
-    <figure className="overflow-hidden rounded-2xl border border-line bg-surface">
+    <figure data-work-slug={slug} data-work-search={`${w.name} ${slug.replace(/-/g, ' ')} ${SEARCH_ALIASES[slug] ?? ''}`} className="overflow-hidden rounded-2xl border border-line bg-surface">
       <div className="relative aspect-[3/4] bg-black/30">
         <Image src={`/anime/${slug}.svg`} alt={`${ui.alt} ${w.name}`} fill loading="lazy" sizes="(max-width: 640px) 50vw, 280px" className="object-cover" />
         <span className="absolute left-3 top-3 rounded-full bg-black/70 px-2 py-1 text-xs font-bold text-white">{w.level}</span>
@@ -219,7 +247,7 @@ function MoreSections({ locale, page }: { locale: Locale; page: AnimePageKey }) 
         ))}
       </nav>
       {groups.map((g) => (
-        <section key={g.id} id={g.id} className="scroll-mt-24">
+        <section key={g.id} id={g.id} data-work-section className="scroll-mt-24">
           <h3 className="mt-12 text-lg font-semibold text-ink">{g.title}</h3>
           <WorksGrid locale={locale} slugs={g.slugs} />
         </section>
@@ -230,8 +258,8 @@ function MoreSections({ locale, page }: { locale: Locale; page: AnimePageKey }) 
 
 export function AnimeVisual({ locale, page }: { locale: Locale; page: AnimePageKey }) {
   const ui = UI[locale];
-  if (page === 'anime-to-learn-japanese') return (<><WorksGrid locale={locale} slugs={ANIME_WORKS} /><h2 className="mt-14 text-lg font-semibold text-ink">{ui.famousTitle}</h2><WorksGrid locale={locale} slugs={FAMOUS_ANIME} /><h2 className="mt-14 text-lg font-semibold text-ink">{ui.trendingTitle}</h2><WorksGrid locale={locale} slugs={TRENDING_ANIME} /><h2 className="mt-14 text-lg font-semibold text-ink">{ui.n1Title}</h2><p className="mt-3 text-[15px] leading-relaxed text-muted">{ui.n1Intro}</p><WorksGrid locale={locale} slugs={N1_ANIME} /><MoreSections locale={locale} page={page} /></>);
-  if (page === 'read-manga-in-japanese') return (<><WorksGrid locale={locale} slugs={MANGA_WORKS} /><h2 className="mt-14 text-lg font-semibold text-ink">{ui.famousTitle}</h2><WorksGrid locale={locale} slugs={FAMOUS_MANGA} /><h2 className="mt-14 text-lg font-semibold text-ink">{ui.trendingTitle}</h2><WorksGrid locale={locale} slugs={TRENDING_MANGA} /><h2 className="mt-14 text-lg font-semibold text-ink">{ui.n1Title}</h2><p className="mt-3 text-[15px] leading-relaxed text-muted">{ui.n1Intro}</p><WorksGrid locale={locale} slugs={N1_MANGA} /><MoreSections locale={locale} page={page} /></>);
+  if (page === 'anime-to-learn-japanese') return (<AnimeSearch locale={locale}><section data-work-section><WorksGrid locale={locale} slugs={ANIME_WORKS} /></section><section data-work-section><h2 className="mt-14 text-lg font-semibold text-ink">{ui.famousTitle}</h2><WorksGrid locale={locale} slugs={FAMOUS_ANIME} /></section><section data-work-section><h2 className="mt-14 text-lg font-semibold text-ink">{ui.trendingTitle}</h2><WorksGrid locale={locale} slugs={TRENDING_ANIME} /></section><section data-work-section><h2 className="mt-14 text-lg font-semibold text-ink">{ui.n1Title}</h2><p className="mt-3 text-[15px] leading-relaxed text-muted">{ui.n1Intro}</p><WorksGrid locale={locale} slugs={N1_ANIME} /></section><MoreSections locale={locale} page={page} /></AnimeSearch>);
+  if (page === 'read-manga-in-japanese') return (<AnimeSearch locale={locale}><section data-work-section><WorksGrid locale={locale} slugs={MANGA_WORKS} /></section><section data-work-section><h2 className="mt-14 text-lg font-semibold text-ink">{ui.famousTitle}</h2><WorksGrid locale={locale} slugs={FAMOUS_MANGA} /></section><section data-work-section><h2 className="mt-14 text-lg font-semibold text-ink">{ui.trendingTitle}</h2><WorksGrid locale={locale} slugs={TRENDING_MANGA} /></section><section data-work-section><h2 className="mt-14 text-lg font-semibold text-ink">{ui.n1Title}</h2><p className="mt-3 text-[15px] leading-relaxed text-muted">{ui.n1Intro}</p><WorksGrid locale={locale} slugs={N1_MANGA} /></section><MoreSections locale={locale} page={page} /></AnimeSearch>);
   let idx = 0;
   return (
     <>
