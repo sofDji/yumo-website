@@ -13,9 +13,9 @@ interface Props {
 
 export function Section({ id, eyebrow, title, lede, action, children, className = '' }: Props) {
   return (
-    <section id={id} className={`mx-auto w-full max-w-6xl px-6 py-24 md:py-32 ${className}`}>
+    <section id={id} className={`mx-auto w-full max-w-6xl px-6 py-14 md:py-24 ${className}`}>
       {(eyebrow || title) && (
-        <header className={action ? 'mb-14 flex flex-col gap-7 md:flex-row md:items-end md:justify-between md:gap-10' : 'mb-14 max-w-2xl'}>
+        <header className={action ? 'mb-8 flex flex-col gap-5 md:mb-12 md:flex-row md:items-end md:justify-between md:gap-10' : 'mb-8 max-w-2xl md:mb-12'}>
           <div className={action ? 'max-w-2xl' : undefined}>
           {eyebrow && (
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-accent">

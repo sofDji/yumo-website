@@ -51,7 +51,7 @@ export function WidgetsSection({
   );
 
   const panel = (art: ReactNode, points: Point[]) => (
-    <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
+    <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
       <div>{art}</div>
       <div className="space-y-6">
         {points.map((pt) => (

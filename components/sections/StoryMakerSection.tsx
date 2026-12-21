@@ -15,8 +15,8 @@ export function StoryMakerSection({ locale, story }: { locale: Locale; story: Di
   const word = WORDS.find((w) => w.kanji === '明日');
 
   return (
-    <section id="share" className="mx-auto w-full max-w-6xl px-6 py-24 md:py-32">
-      <div className="grid items-center gap-16 md:grid-cols-2">
+    <section id="share" className="mx-auto w-full max-w-6xl px-6 py-14 md:py-24">
+      <div className="grid items-center gap-10 md:grid-cols-2 md:gap-16">
         <Reveal>
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-accent">{story.eyebrow}</p>
           <h2 className="text-[32px] font-semibold leading-[1.12] tracking-tight md:text-[44px]">

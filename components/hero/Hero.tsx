@@ -73,7 +73,7 @@ export function Hero({
   // first paint. Animated from JavaScript, it stayed invisible until the scripts had run:
   // 5 seconds on a slow phone, and it is what Google times (LCP).
   return (
-    <header className="hero-glow relative -mt-[72px] overflow-hidden pt-[112px] md:pt-[128px]">
+    <header className="hero-glow relative -mt-[72px] overflow-hidden pt-[96px] md:pt-[112px]">
       <div className="relative mx-auto flex w-full max-w-4xl flex-col items-center px-6 text-center">
         <p className="hero-enter flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-[13px] text-muted">
           <span aria-hidden className="tracking-[0.1em] text-accent">

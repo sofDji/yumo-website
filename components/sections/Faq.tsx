@@ -15,7 +15,7 @@ import { EASE } from '@/lib/motion';
 type FaqCopy = Pick<Dictionary['faq'], 'eyebrow' | 'title' | 'items'>;
 
 export function Faq({ locale, t }: { locale: Locale; t: FaqCopy }) {
-  const [open, setOpen] = useState(0);
+  const [open, setOpen] = useState(-1);
   const price = formatPrice(useLocalPrice(), locale);
   const reduced = useReducedMotion();
 
@@ -39,7 +39,7 @@ export function Faq({ locale, t }: { locale: Locale; t: FaqCopy }) {
                   onClick={() => setOpen(isOpen ? -1 : i)}
                   aria-expanded={isOpen}
                   aria-controls={`faq-panel-${i}`}
-                  className="flex w-full items-center justify-between gap-4 px-7 py-5 text-left text-[15px] font-medium transition-colors duration-200 hover:text-accent"
+                  className="flex w-full items-center justify-between gap-4 px-5 py-4 sm:px-7 text-left text-[15px] font-medium transition-colors duration-200 hover:text-accent"
                 >
                   {item.q}
                   {/* Drawn, not typed. A literal "+" is text inside the <h3>,
@@ -63,7 +63,7 @@ export function Faq({ locale, t }: { locale: Locale; t: FaqCopy }) {
                 id={`faq-panel-${i}`}
                 role="region"
                 className="faq-panel overflow-hidden"
-                initial={{ height: i === 0 ? 'auto' : 0, opacity: i === 0 ? 1 : 0 }}
+                initial={{ height: 0, opacity: 0 }}
                 animate={{ height: isOpen ? 'auto' : 0, opacity: isOpen ? 1 : 0 }}
                 transition={
                   reduced
@@ -77,7 +77,7 @@ export function Faq({ locale, t }: { locale: Locale; t: FaqCopy }) {
                 }
               >
                 <p
-                  className="px-7 pb-5 text-[14px] leading-relaxed text-muted"
+                  className="px-5 pb-4 sm:px-7 text-[14px] leading-relaxed text-muted"
                   dangerouslySetInnerHTML={{ __html: fill(item.a, { price }) }}
                 />
               </motion.div>

@@ -1,6 +1,7 @@
 import { AppPopup } from '@/components/app-popup/AppPopup';
 import { Footer } from '@/components/chrome/Footer';
 import { NavBar } from '@/components/chrome/NavBar';
+import { StickyCta } from '@/components/chrome/StickyCta';
 import { Hero } from '@/components/hero/Hero';
 import { Faq } from '@/components/sections/Faq';
 import { DevicesSection } from '@/components/sections/DevicesSection';
@@ -57,6 +58,7 @@ export function Landing({ locale }: { locale: Locale }) {
         <Faq locale={locale} t={{ eyebrow: t.faq.eyebrow, title: t.faq.title, items: faqItems(locale, t.faq, '{price}') }} />
       </main>
       <Footer locale={locale} t={t.footer} />
+      <StickyCta locale={locale} />
     </>
   );
 }

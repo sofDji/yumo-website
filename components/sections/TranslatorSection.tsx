@@ -53,7 +53,7 @@ export function TranslatorSection({
       }
     >
       {/* The languages it translates from, each in its own language, and back. */}
-      <ul className="-mt-8 mb-14 flex flex-wrap gap-2 text-[13px]">
+      <ul className="-mt-4 mb-8 flex flex-wrap gap-2 text-[13px]">
         {LOCALES.map((l) => (
           <li key={l} lang={l} className="rounded-full border border-line px-3.5 py-1.5 text-muted">
             {LOCALE_NAME[l]}
@@ -70,7 +70,7 @@ export function TranslatorSection({
           <div className={ON_WEB}>
             {/* On a computer the hero already has the box. */}
             <span className="on-android">
-              <div className="mb-14">
+              <div className="mb-8">
                 <SentenceBox locale={locale} />
               </div>
             </span>
@@ -81,7 +81,7 @@ export function TranslatorSection({
         <PhoneShots t={t} />
       )}
 
-      <div className="mt-14 grid gap-4 md:grid-cols-3">
+      <div className="mt-8 grid gap-4 md:grid-cols-3">
         {t.cards.map((card, i) => (
           <Reveal key={card.title} delay={i * 0.08}>
             <div className="h-full rounded-2xl border border-line bg-surface p-7 shadow-soft">
@@ -92,7 +92,7 @@ export function TranslatorSection({
         ))}
       </div>
 
-      <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-3">
+      <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
         <span className="rounded-full border border-accent/35 px-3.5 py-1.5 text-sm text-accent">
           {fill(t.free, { n: String(FREE_TRANSLATIONS) })}
         </span>

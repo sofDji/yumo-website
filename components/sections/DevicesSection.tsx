@@ -54,13 +54,13 @@ export function DevicesSection({ locale }: { locale: Locale }) {
       <table className="w-full table-fixed border-collapse text-[15px] md:text-base">
         <thead>
           <tr className="text-[17px] md:text-lg">
-            <th scope="col" className="w-[44%] pb-5 text-left">
+            <th scope="col" className="w-[44%] pb-3 text-left">
               <span className="sr-only">{t.feature}</span>
             </th>
-            <th scope="col" className="pb-5 font-semibold">
+            <th scope="col" className="pb-3 font-semibold">
               iPhone
             </th>
-            <th scope="col" className="pb-5 font-semibold">
+            <th scope="col" className="pb-3 font-semibold">
               {t.web}
             </th>
           </tr>
@@ -68,17 +68,17 @@ export function DevicesSection({ locale }: { locale: Locale }) {
         <tbody>
           {rows.map(([name, iphone, web]) => (
             <tr key={name} className="border-t border-line">
-              <th scope="row" className="py-4 pr-3 text-left font-normal">
+              <th scope="row" className="py-3 pr-3 text-left font-normal">
                 {name}
               </th>
-              <td className="px-1 py-4 text-center text-[13px] text-muted md:text-sm">{cell(iphone)}</td>
-              <td className="px-1 py-4 text-center text-[13px] text-muted md:text-sm">{cell(web)}</td>
+              <td className="px-1 py-3 text-center text-[13px] text-muted md:text-sm">{cell(iphone)}</td>
+              <td className="px-1 py-3 text-center text-[13px] text-muted md:text-sm">{cell(web)}</td>
             </tr>
           ))}
         </tbody>
       </table>
 
-      <div data-store-cta className="flex flex-wrap justify-center gap-3 border-t border-line pt-8 md:justify-end">
+      <div data-store-cta className="flex flex-wrap justify-center gap-3 border-t border-line pt-5 md:justify-end">
         {APP_STORE_URL !== '' && (
           <span className="on-desktop on-ios">
             <Button href={APP_STORE_URL} variant="ghost">
