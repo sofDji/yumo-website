@@ -44,3 +44,6 @@ Each page above also exists in French (/fr/...), German (/de/...), Spanish (/es/
 
 - [Privacy policy](https://yumo.lol/privacy)
 - [Terms](https://yumo.lol/terms)
+- [Japanese for travel](https://yumo.lol/japanese-for-travel): survival phrases for transport, restaurants, hotels and shopping in Japan
+- [Japanese grammar and particles](https://yumo.lol/japanese-grammar): wa, ga, wo, ni, de and SOV word order with examples
+- [JLPT preparation](https://yumo.lol/jlpt-preparation): study plan by level for the July and December JLPT sessions
