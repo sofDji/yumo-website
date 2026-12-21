@@ -2,14 +2,34 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/features/japanese-translator",
+      "destination": "/japanese-translator",
+      "permanent": true
+    },
+    {
+      "source": "/features/japanese-widget",
+      "destination": "/japanese-widget",
+      "permanent": true
+    },
+    {
       "source": "/",
-      "has": [{ "type": "host", "value": "www.yumo.lol" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.yumo.lol"
+        }
+      ],
       "destination": "https://yumo.lol/",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.yumo.lol" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.yumo.lol"
+        }
+      ],
       "destination": "https://yumo.lol/:path*",
       "permanent": true
     }
