@@ -7,6 +7,7 @@ import { jlptGraph } from '@/lib/schema';
 import { FREE_TRANSLATIONS, PRO_PRICE_LABEL, WEB_APP_URL } from '@/lib/site';
 import { LEVELS, LEVEL_LABELS, totalWordsLabel, WORD_COUNTS } from '@/lib/tokens';
 import { PageVisual } from './PageVisuals';
+import { PhrasesSaas } from './PhrasesSaas';
 import { AppAside, PriceText, RefShell } from './RefShell';
 
 export { learnMetadata } from '@/lib/reference/metadata';
@@ -102,6 +103,8 @@ export function LearnPage({ locale, page }: { locale: Locale; page: LearnPageKey
           </p>
         </section>
       ))}
+
+      {page === 'japanese-phrases' && <PhrasesSaas locale={locale} />}
 
       {(page === 'japanese-vocabulary' || page === 'jlpt-vocabulary') && (
         <section className="mt-14">
