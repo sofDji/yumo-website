@@ -3,6 +3,7 @@ import type { Locale } from '@/lib/i18n';
 import { numberFormat } from '@/lib/i18n';
 import type { LearnPageKey } from '@/lib/reference/learn-copy';
 import { LEVELS, LEVEL_LABELS, WORD_COUNTS } from '@/lib/tokens';
+import { AnimeVisual } from './AnimeVisuals';
 
 // Visual identity per discovery page, in the site DA: dark ground, surface
 // cards, accent #E9ECA5, JLPT level colors. Photos are the repo's own Japan
@@ -127,6 +128,9 @@ function LevelGuide({ locale }: { locale: Locale }) {
 }
 
 export function PageVisual({ locale, page }: { locale: Locale; page: LearnPageKey }) {
+  if (page === 'anime-japanese-phrases' || page === 'read-manga-in-japanese' || page === 'anime-to-learn-japanese') {
+    return <AnimeVisual locale={locale} page={page} />;
+  }
   return (
     <>
       <PhotoBanner locale={locale} page={page} />

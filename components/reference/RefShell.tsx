@@ -46,7 +46,7 @@ export function RefShell({
   children: ReactNode;
   after?: ReactNode;
   /** Which reference this is, so the links below leave it out. */
-  current: 'hiragana' | 'katakana' | 'jlpt/n5-kanji' | 'japanese-widget' | 'japanese-translator' | 'learn-japanese' | 'japanese-vocabulary' | 'japanese-flashcards' | 'japanese-for-beginners' | 'japanese-phrases' | 'japanese-numbers' | 'jlpt-vocabulary' | 'japanese-for-travel' | 'japanese-grammar' | 'jlpt-preparation';
+  current: 'hiragana' | 'katakana' | 'jlpt/n5-kanji' | 'japanese-widget' | 'japanese-translator' | 'learn-japanese' | 'japanese-vocabulary' | 'japanese-flashcards' | 'japanese-for-beginners' | 'japanese-phrases' | 'japanese-numbers' | 'jlpt-vocabulary' | 'japanese-for-travel' | 'japanese-grammar' | 'jlpt-preparation' | 'anime-japanese-phrases' | 'read-manga-in-japanese' | 'anime-to-learn-japanese';
 }) {
   const t = getDictionary(locale);
 
@@ -136,6 +136,9 @@ function RefLinks({ locale, current }: { locale: Locale; current: string }) {
     { path: 'japanese-for-travel', label: LEARN_COPY[locale]['japanese-for-travel'].linkLabel },
     { path: 'japanese-grammar', label: LEARN_COPY[locale]['japanese-grammar'].linkLabel },
     { path: 'jlpt-preparation', label: LEARN_COPY[locale]['jlpt-preparation'].linkLabel },
+    { path: 'anime-japanese-phrases', label: LEARN_COPY[locale]['anime-japanese-phrases'].linkLabel },
+    { path: 'read-manga-in-japanese', label: LEARN_COPY[locale]['read-manga-in-japanese'].linkLabel },
+    { path: 'anime-to-learn-japanese', label: LEARN_COPY[locale]['anime-to-learn-japanese'].linkLabel },
   ].filter((l) => l.path !== current);
 
   return (
