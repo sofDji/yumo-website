@@ -87,7 +87,7 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         },
         {
           "h": "The famous ones: Naruto, Death Note, Dragon Ball and friends",
-          "p": "Pokémon sits near N4 to N3 with simple repeated lines. Naruto, Dragon Ball, My Hero Academia and Demon Slayer are closer to N3 to N2: battle speech, slang and invented terms. Death Note, Attack on Titan and Jujutsu Kaisen are N2 and beyond, dense or dark vocabulary. Watch and read them for love, study daily Japanese with calmer series, and check any line in Yumo before reusing it."
+          "p": "Pokémon sits near N4 to N3 with simple repeated lines. Naruto, Dragon Ball, My Hero Academia and Demon Slayer are closer to N3 to N2: battle speech, slang and invented terms. Death Note, Attack on Titan and Jujutsu Kaisen are N2 and beyond, dense or dark vocabulary. Watch and read them for love, study daily Japanese with calmer series, and check any line in Yumo before reusing it. Trending and requested picks: Kagurabachi (anime announced for 2027, read the manga first), Sakamoto Days, Chainsaw Man, Hell's Paradise, Fullmetal Alchemist and Kindergarten Wars sit around N3 to N2, Solo Leveling is a Korean manhwa so Japanese comes from the anime dub, and Blue Lock, Hunter x Hunter, The Apothecary Diaries, Daemons of the Shadow Realm and Black Clover are the 2026 trending names to know."
         }
       ],
       "faqTitle": "Manga reading questions",
@@ -138,7 +138,7 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         },
         {
           "h": "The famous ones: Naruto, Death Note, Dragon Ball and friends",
-          "p": "Pokémon sits near N4 to N3 with simple repeated lines. Naruto, Dragon Ball, My Hero Academia and Demon Slayer are closer to N3 to N2: battle speech, slang and invented terms. Death Note, Attack on Titan and Jujutsu Kaisen are N2 and beyond, dense or dark vocabulary. Watch and read them for love, study daily Japanese with calmer series, and check any line in Yumo before reusing it."
+          "p": "Pokémon sits near N4 to N3 with simple repeated lines. Naruto, Dragon Ball, My Hero Academia and Demon Slayer are closer to N3 to N2: battle speech, slang and invented terms. Death Note, Attack on Titan and Jujutsu Kaisen are N2 and beyond, dense or dark vocabulary. Watch and read them for love, study daily Japanese with calmer series, and check any line in Yumo before reusing it. Trending and requested picks: Kagurabachi (anime announced for 2027, read the manga first), Sakamoto Days, Chainsaw Man, Hell's Paradise, Fullmetal Alchemist and Kindergarten Wars sit around N3 to N2, Solo Leveling is a Korean manhwa so Japanese comes from the anime dub, and Blue Lock, Hunter x Hunter, The Apothecary Diaries, Daemons of the Shadow Realm and Black Clover are the 2026 trending names to know."
         }
       ],
       "faqTitle": "Anime learning questions",
@@ -238,7 +238,7 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         },
         {
           "h": "Les très connus : Naruto, Death Note, Dragon Ball et les autres",
-          "p": "Pokémon est vers N4 à N3, phrases simples et répétées. Naruto, Dragon Ball, My Hero Academia et Demon Slayer sont plutôt N3 à N2 : parole de combat, argot, termes inventés. Death Note, Attack on Titan et Jujutsu Kaisen sont N2 et plus, vocabulaire dense ou sombre. Regarde-les et lis-les par passion, apprends le quotidien avec des séries plus calmes, et vérifie chaque réplique dans Yumo avant de la réutiliser."
+          "p": "Pokémon est vers N4 à N3, phrases simples et répétées. Naruto, Dragon Ball, My Hero Academia et Demon Slayer sont plutôt N3 à N2 : parole de combat, argot, termes inventés. Death Note, Attack on Titan et Jujutsu Kaisen sont N2 et plus, vocabulaire dense ou sombre. Regarde-les et lis-les par passion, apprends le quotidien avec des séries plus calmes, et vérifie chaque réplique dans Yumo avant de la réutiliser. Tendance et demandés : Kagurabachi (anime annoncé pour 2027, lis d’abord le manga), Sakamoto Days, Chainsaw Man, Hell's Paradise, Fullmetal Alchemist et Kindergarten Wars sont vers N3 à N2, Solo Leveling est un manhwa coréen donc le japonais vient du doublage anime, et Blue Lock, Hunter x Hunter, The Apothecary Diaries, Daemons of the Shadow Realm et Black Clover sont les noms tendance 2026 à connaître."
         }
       ],
       "faqTitle": "Questions lecture manga",
@@ -289,7 +289,7 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         },
         {
           "h": "Les très connus : Naruto, Death Note, Dragon Ball et les autres",
-          "p": "Pokémon est vers N4 à N3, phrases simples et répétées. Naruto, Dragon Ball, My Hero Academia et Demon Slayer sont plutôt N3 à N2 : parole de combat, argot, termes inventés. Death Note, Attack on Titan et Jujutsu Kaisen sont N2 et plus, vocabulaire dense ou sombre. Regarde-les et lis-les par passion, apprends le quotidien avec des séries plus calmes, et vérifie chaque réplique dans Yumo avant de la réutiliser."
+          "p": "Pokémon est vers N4 à N3, phrases simples et répétées. Naruto, Dragon Ball, My Hero Academia et Demon Slayer sont plutôt N3 à N2 : parole de combat, argot, termes inventés. Death Note, Attack on Titan et Jujutsu Kaisen sont N2 et plus, vocabulaire dense ou sombre. Regarde-les et lis-les par passion, apprends le quotidien avec des séries plus calmes, et vérifie chaque réplique dans Yumo avant de la réutiliser. Tendance et demandés : Kagurabachi (anime annoncé pour 2027, lis d’abord le manga), Sakamoto Days, Chainsaw Man, Hell's Paradise, Fullmetal Alchemist et Kindergarten Wars sont vers N3 à N2, Solo Leveling est un manhwa coréen donc le japonais vient du doublage anime, et Blue Lock, Hunter x Hunter, The Apothecary Diaries, Daemons of the Shadow Realm et Black Clover sont les noms tendance 2026 à connaître."
         }
       ],
       "faqTitle": "Questions anime et japonais",
@@ -389,7 +389,7 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         },
         {
           "h": "Die Berühmten: Naruto, Death Note, Dragon Ball und Co.",
-          "p": "Pokémon liegt bei N4 bis N3, einfache wiederholte Sätze. Naruto, Dragon Ball, My Hero Academia und Demon Slayer sind eher N3 bis N2: Kampfsprache, Slang, erfundene Begriffe. Death Note, Attack on Titan und Jujutsu Kaisen sind N2 und mehr, dichtes oder dunkles Vokabular. Schau und lies sie aus Liebe, lerne Alltag mit ruhigeren Serien und prüfe jede Zeile in Yumo."
+          "p": "Pokémon liegt bei N4 bis N3, einfache wiederholte Sätze. Naruto, Dragon Ball, My Hero Academia und Demon Slayer sind eher N3 bis N2: Kampfsprache, Slang, erfundene Begriffe. Death Note, Attack on Titan und Jujutsu Kaisen sind N2 und mehr, dichtes oder dunkles Vokabular. Schau und lies sie aus Liebe, lerne Alltag mit ruhigeren Serien und prüfe jede Zeile in Yumo. Angesagt und gewünscht: Kagurabachi (Anime für 2027 angekündigt, erst den Manga lesen), Sakamoto Days, Chainsaw Man, Hell's Paradise, Fullmetal Alchemist und Kindergarten Wars liegen bei N3 bis N2, Solo Leveling ist ein koreanischer Manhwa, Japanisch kommt also aus der Anime Synchro, und Blue Lock, Hunter x Hunter, The Apothecary Diaries, Daemons of the Shadow Realm und Black Clover sind die Trendnamen 2026."
         }
       ],
       "faqTitle": "Fragen zum Manga Lesen",
@@ -440,7 +440,7 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         },
         {
           "h": "Die Berühmten: Naruto, Death Note, Dragon Ball und Co.",
-          "p": "Pokémon liegt bei N4 bis N3, einfache wiederholte Sätze. Naruto, Dragon Ball, My Hero Academia und Demon Slayer sind eher N3 bis N2: Kampfsprache, Slang, erfundene Begriffe. Death Note, Attack on Titan und Jujutsu Kaisen sind N2 und mehr, dichtes oder dunkles Vokabular. Schau und lies sie aus Liebe, lerne Alltag mit ruhigeren Serien und prüfe jede Zeile in Yumo."
+          "p": "Pokémon liegt bei N4 bis N3, einfache wiederholte Sätze. Naruto, Dragon Ball, My Hero Academia und Demon Slayer sind eher N3 bis N2: Kampfsprache, Slang, erfundene Begriffe. Death Note, Attack on Titan und Jujutsu Kaisen sind N2 und mehr, dichtes oder dunkles Vokabular. Schau und lies sie aus Liebe, lerne Alltag mit ruhigeren Serien und prüfe jede Zeile in Yumo. Angesagt und gewünscht: Kagurabachi (Anime für 2027 angekündigt, erst den Manga lesen), Sakamoto Days, Chainsaw Man, Hell's Paradise, Fullmetal Alchemist und Kindergarten Wars liegen bei N3 bis N2, Solo Leveling ist ein koreanischer Manhwa, Japanisch kommt also aus der Anime Synchro, und Blue Lock, Hunter x Hunter, The Apothecary Diaries, Daemons of the Shadow Realm und Black Clover sind die Trendnamen 2026."
         }
       ],
       "faqTitle": "Fragen Anime und Japanisch",
@@ -540,7 +540,7 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         },
         {
           "h": "Los famosos: Naruto, Death Note, Dragon Ball y compañía",
-          "p": "Pokémon está cerca de N4 a N3, frases simples y repetidas. Naruto, Dragon Ball, My Hero Academia y Demon Slayer están más cerca de N3 a N2: habla de combate, jerga y términos inventados. Death Note, Attack on Titan y Jujutsu Kaisen son N2 y más, vocabulario denso u oscuro. Míralos y léelos por amor, estudia lo diario con series tranquilas y revisa cada línea en Yumo."
+          "p": "Pokémon está cerca de N4 a N3, frases simples y repetidas. Naruto, Dragon Ball, My Hero Academia y Demon Slayer están más cerca de N3 a N2: habla de combate, jerga y términos inventados. Death Note, Attack on Titan y Jujutsu Kaisen son N2 y más, vocabulario denso u oscuro. Míralos y léelos por amor, estudia lo diario con series tranquilas y revisa cada línea en Yumo. Tendencia y pedidos: Kagurabachi (anime anunciado para 2027, lee primero el manga), Sakamoto Days, Chainsaw Man, Hell's Paradise, Fullmetal Alchemist y Kindergarten Wars están cerca de N3 a N2, Solo Leveling es un manhwa coreano así que el japonés viene del doblaje del anime, y Blue Lock, Hunter x Hunter, The Apothecary Diaries, Daemons of the Shadow Realm y Black Clover son los nombres tendencia 2026."
         }
       ],
       "faqTitle": "Preguntas de lectura manga",
@@ -591,7 +591,7 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         },
         {
           "h": "Los famosos: Naruto, Death Note, Dragon Ball y compañía",
-          "p": "Pokémon está cerca de N4 a N3, frases simples y repetidas. Naruto, Dragon Ball, My Hero Academia y Demon Slayer están más cerca de N3 a N2: habla de combate, jerga y términos inventados. Death Note, Attack on Titan y Jujutsu Kaisen son N2 y más, vocabulario denso u oscuro. Míralos y léelos por amor, estudia lo diario con series tranquilas y revisa cada línea en Yumo."
+          "p": "Pokémon está cerca de N4 a N3, frases simples y repetidas. Naruto, Dragon Ball, My Hero Academia y Demon Slayer están más cerca de N3 a N2: habla de combate, jerga y términos inventados. Death Note, Attack on Titan y Jujutsu Kaisen son N2 y más, vocabulario denso u oscuro. Míralos y léelos por amor, estudia lo diario con series tranquilas y revisa cada línea en Yumo. Tendencia y pedidos: Kagurabachi (anime anunciado para 2027, lee primero el manga), Sakamoto Days, Chainsaw Man, Hell's Paradise, Fullmetal Alchemist y Kindergarten Wars están cerca de N3 a N2, Solo Leveling es un manhwa coreano así que el japonés viene del doblaje del anime, y Blue Lock, Hunter x Hunter, The Apothecary Diaries, Daemons of the Shadow Realm y Black Clover son los nombres tendencia 2026."
         }
       ],
       "faqTitle": "Preguntas anime y japonés",
@@ -691,7 +691,7 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         },
         {
           "h": "유명 작품: 나루토, 데스노트, 드래곤볼 등",
-          "p": "포켓몬은 N4에서 N3 정도, 쉽고 반복되는 대사가 많아요. 나루토, 드래곤볼, 나의 히어로 아카데미아, 귀멸의 칼날은 N3에서 N2에 가까워요. 전투 말투와 속어, 지어낸 용어가 많아요. 데스노트, 진격의 거인, 주술회전은 N2 이상, 어휘가 빽빽하거나 어두워요. 좋아해서 보고 읽되, 일상 일본어는 잔잔한 작품으로 공부하고 대사는 Yumo에서 확인하세요."
+          "p": "포켓몬은 N4에서 N3 정도, 쉽고 반복되는 대사가 많아요. 나루토, 드래곤볼, 나의 히어로 아카데미아, 귀멸의 칼날은 N3에서 N2에 가까워요. 전투 말투와 속어, 지어낸 용어가 많아요. 데스노트, 진격의 거인, 주술회전은 N2 이상, 어휘가 빽빽하거나 어두워요. 좋아해서 보고 읽되, 일상 일본어는 잔잔한 작품으로 공부하고 대사는 Yumo에서 확인하세요. 지금 뜨는 작품과 요청 작품: 카구라바치(애니는 2027년 예정, 만화 먼저), 사카모토 데이즈, 체인소 맨, 지옥락, 강철의 연금술사, 유치원 전쟁은 N3에서 N2 정도예요. 나 혼자만 레벨업은 한국 만화라 일본어는 애니 더빙으로 들어요. 블루 록, 헌터x헌터, 약사의 혼잣말, 황천의 츠가이, 블랙 클로버는 2026년 트렌드 이름이에요."
         }
       ],
       "faqTitle": "만화 읽기 질문",
@@ -742,7 +742,7 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         },
         {
           "h": "유명 작품: 나루토, 데스노트, 드래곤볼 등",
-          "p": "포켓몬은 N4에서 N3 정도, 쉽고 반복되는 대사가 많아요. 나루토, 드래곤볼, 나의 히어로 아카데미아, 귀멸의 칼날은 N3에서 N2에 가까워요. 전투 말투와 속어, 지어낸 용어가 많아요. 데스노트, 진격의 거인, 주술회전은 N2 이상, 어휘가 빽빽하거나 어두워요. 좋아해서 보고 읽되, 일상 일본어는 잔잔한 작품으로 공부하고 대사는 Yumo에서 확인하세요."
+          "p": "포켓몬은 N4에서 N3 정도, 쉽고 반복되는 대사가 많아요. 나루토, 드래곤볼, 나의 히어로 아카데미아, 귀멸의 칼날은 N3에서 N2에 가까워요. 전투 말투와 속어, 지어낸 용어가 많아요. 데스노트, 진격의 거인, 주술회전은 N2 이상, 어휘가 빽빽하거나 어두워요. 좋아해서 보고 읽되, 일상 일본어는 잔잔한 작품으로 공부하고 대사는 Yumo에서 확인하세요. 지금 뜨는 작품과 요청 작품: 카구라바치(애니는 2027년 예정, 만화 먼저), 사카모토 데이즈, 체인소 맨, 지옥락, 강철의 연금술사, 유치원 전쟁은 N3에서 N2 정도예요. 나 혼자만 레벨업은 한국 만화라 일본어는 애니 더빙으로 들어요. 블루 록, 헌터x헌터, 약사의 혼잣말, 황천의 츠가이, 블랙 클로버는 2026년 트렌드 이름이에요."
         }
       ],
       "faqTitle": "애니 공부 질문",
@@ -842,7 +842,7 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         },
         {
           "h": "Những bộ nổi tiếng: Naruto, Death Note, Dragon Ball",
-          "p": "Pokémon khoảng N4 đến N3, câu đơn giản và lặp lại. Naruto, Dragon Ball, My Hero Academia và Demon Slayer gần N3 đến N2: thoại chiến đấu, tiếng lóng, thuật ngữ bịa. Death Note, Attack on Titan và Jujutsu Kaisen từ N2 trở lên, từ vựng dày hoặc u tối. Xem và đọc vì đam mê, học tiếng Nhật hằng ngày bằng bộ êm hơn, và kiểm tra câu thoại trong Yumo trước khi dùng."
+          "p": "Pokémon khoảng N4 đến N3, câu đơn giản và lặp lại. Naruto, Dragon Ball, My Hero Academia và Demon Slayer gần N3 đến N2: thoại chiến đấu, tiếng lóng, thuật ngữ bịa. Death Note, Attack on Titan và Jujutsu Kaisen từ N2 trở lên, từ vựng dày hoặc u tối. Xem và đọc vì đam mê, học tiếng Nhật hằng ngày bằng bộ êm hơn, và kiểm tra câu thoại trong Yumo trước khi dùng. Đang thịnh hành và được yêu cầu: Kagurabachi (anime dự kiến 2027, đọc manga trước), Sakamoto Days, Chainsaw Man, Hell's Paradise, Fullmetal Alchemist và Kindergarten Wars khoảng N3 đến N2, Solo Leveling là manhwa Hàn nên tiếng Nhật đến từ bản lồng tiếng anime, còn Blue Lock, Hunter x Hunter, The Apothecary Diaries, Daemons of the Shadow Realm và Black Clover là những cái tên xu hướng 2026."
         }
       ],
       "faqTitle": "Hỏi đáp đọc manga",
@@ -893,7 +893,7 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         },
         {
           "h": "Những bộ nổi tiếng: Naruto, Death Note, Dragon Ball",
-          "p": "Pokémon khoảng N4 đến N3, câu đơn giản và lặp lại. Naruto, Dragon Ball, My Hero Academia và Demon Slayer gần N3 đến N2: thoại chiến đấu, tiếng lóng, thuật ngữ bịa. Death Note, Attack on Titan và Jujutsu Kaisen từ N2 trở lên, từ vựng dày hoặc u tối. Xem và đọc vì đam mê, học tiếng Nhật hằng ngày bằng bộ êm hơn, và kiểm tra câu thoại trong Yumo trước khi dùng."
+          "p": "Pokémon khoảng N4 đến N3, câu đơn giản và lặp lại. Naruto, Dragon Ball, My Hero Academia và Demon Slayer gần N3 đến N2: thoại chiến đấu, tiếng lóng, thuật ngữ bịa. Death Note, Attack on Titan và Jujutsu Kaisen từ N2 trở lên, từ vựng dày hoặc u tối. Xem và đọc vì đam mê, học tiếng Nhật hằng ngày bằng bộ êm hơn, và kiểm tra câu thoại trong Yumo trước khi dùng. Đang thịnh hành và được yêu cầu: Kagurabachi (anime dự kiến 2027, đọc manga trước), Sakamoto Days, Chainsaw Man, Hell's Paradise, Fullmetal Alchemist và Kindergarten Wars khoảng N3 đến N2, Solo Leveling là manhwa Hàn nên tiếng Nhật đến từ bản lồng tiếng anime, còn Blue Lock, Hunter x Hunter, The Apothecary Diaries, Daemons of the Shadow Realm và Black Clover là những cái tên xu hướng 2026."
         }
       ],
       "faqTitle": "Hỏi đáp anime và tiếng Nhật",
