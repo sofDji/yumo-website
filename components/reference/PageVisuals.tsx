@@ -17,12 +17,12 @@ const ALT: Record<Locale, Record<string, string>> = {
   vi: { tokyo: 'Một con phố nhỏ ở Tokyo lúc hoàng hôn với đèn lồng và quán ramen', kyoto: 'Khu vườn chùa ở Kyoto với lá phong đỏ và đèn đá', station: 'Phố ẩm thực cạnh ga tàu Nhật Bản lúc hoàng hôn', sakura: 'Hoa anh đào ở Nhật Bản vào mùa xuân', fuji: 'Núi Phú Sĩ sau hoa anh đào ở Nhật Bản' },
 };
 
-const PHOTO: Partial<Record<LearnPageKey, { src: string; alt: string; caption: Record<Locale, string> }>> = {
-  'japanese-for-travel': { src: '/guides/japan-tokyo-street-dusk.svg', alt: 'tokyo', caption: { en: 'Tokyo at dusk. A few phrases open every door here.', fr: 'Tokyo au crépuscule. Quelques phrases ouvrent toutes les portes.', de: 'Tokio in der Dämmerung. Ein paar Sätze öffnen hier jede Tür.', es: 'Tokio al atardecer. Unas frases abren todas las puertas.', ko: '해 질 녘 도쿄. 몇 마디면 어디서든 통합니다.', vi: 'Tokyo lúc hoàng hôn. Vài câu nói mở mọi cánh cửa.' } },
-  'japanese-for-beginners': { src: '/guides/japan-kyoto-temple-garden.svg', alt: 'kyoto', caption: { en: 'Kyoto, one word at a time.', fr: 'Kyoto, un mot à la fois.', de: 'Kyoto, ein Wort nach dem anderen.', es: 'Kioto, palabra a palabra.', ko: '교토, 단어 하나씩 차근차근.', vi: 'Kyoto, từng từ một.' } },
-  'learn-japanese': { src: '/guides/japan-station-food-street.svg', alt: 'station', caption: { en: 'Japanese you can use the same day.', fr: 'Du japonais utilisable le jour même.', de: 'Japanisch, das du am selben Tag nutzen kannst.', es: 'Japonés que puedes usar el mismo día.', ko: '오늘 배워 오늘 쓰는 일본어.', vi: 'Tiếng Nhật học hôm nay, dùng hôm nay.' } },
-  'japanese-phrases': { src: '/story/story-1.jpg', alt: 'sakura', caption: { en: 'Sakura season, greetings season.', fr: 'Saison des sakura, saison des salutations.', de: 'Sakura-Zeit, Begrüßungszeit.', es: 'Temporada de sakura, temporada de saludos.', ko: '벚꽃 시즌, 인사말 시즌.', vi: 'Mùa hoa anh đào, mùa chào hỏi.' } },
-  'jlpt-preparation': { src: '/story/story-2.jpg', alt: 'fuji', caption: { en: 'Mount Fuji, climbed one level at a time: N5 to N1.', fr: 'Le mont Fuji se gravit un niveau à la fois : N5 à N1.', de: 'Der Fuji, Level für Level: N5 bis N1.', es: 'El monte Fuji, nivel a nivel: de N5 a N1.', ko: '후지산처럼 한 단계씩, N5부터 N1까지.', vi: 'Như núi Phú Sĩ, từng cấp độ một: N5 đến N1.' } },
+const PHOTO: Partial<Record<LearnPageKey, { src: string; alt: string; pos: string; caption: Record<Locale, string> }>> = {
+  'japanese-for-travel': { pos: '70% 50%', src: '/guides/japan-tokyo-street-dusk.svg', alt: 'tokyo', caption: { en: 'Tokyo at dusk. A few phrases open every door here.', fr: 'Tokyo au crépuscule. Quelques phrases ouvrent toutes les portes.', de: 'Tokio in der Dämmerung. Ein paar Sätze öffnen hier jede Tür.', es: 'Tokio al atardecer. Unas frases abren todas las puertas.', ko: '해 질 녘 도쿄. 몇 마디면 어디서든 통합니다.', vi: 'Tokyo lúc hoàng hôn. Vài câu nói mở mọi cánh cửa.' } },
+  'japanese-for-beginners': { pos: '50% 50%', src: '/guides/japan-kyoto-temple-garden.svg', alt: 'kyoto', caption: { en: 'Kyoto, one word at a time.', fr: 'Kyoto, un mot à la fois.', de: 'Kyoto, ein Wort nach dem anderen.', es: 'Kioto, palabra a palabra.', ko: '교토, 단어 하나씩 차근차근.', vi: 'Kyoto, từng từ một.' } },
+  'learn-japanese': { pos: '50% 50%', src: '/guides/japan-station-food-street.svg', alt: 'station', caption: { en: 'Japanese you can use the same day.', fr: 'Du japonais utilisable le jour même.', de: 'Japanisch, das du am selben Tag nutzen kannst.', es: 'Japonés que puedes usar el mismo día.', ko: '오늘 배워 오늘 쓰는 일본어.', vi: 'Tiếng Nhật học hôm nay, dùng hôm nay.' } },
+  'japanese-phrases': { pos: '50% 42%', src: '/story/story-1.jpg', alt: 'sakura', caption: { en: 'Sakura season, greetings season.', fr: 'Saison des sakura, saison des salutations.', de: 'Sakura-Zeit, Begrüßungszeit.', es: 'Temporada de sakura, temporada de saludos.', ko: '벚꽃 시즌, 인사말 시즌.', vi: 'Mùa hoa anh đào, mùa chào hỏi.' } },
+  'jlpt-preparation': { pos: '50% 88%', src: '/story/story-2.jpg', alt: 'fuji', caption: { en: 'Mount Fuji, climbed one level at a time: N5 to N1.', fr: 'Le mont Fuji se gravit un niveau à la fois : N5 à N1.', de: 'Der Fuji, Level für Level: N5 bis N1.', es: 'El monte Fuji, nivel a nivel: de N5 a N1.', ko: '후지산처럼 한 단계씩, N5부터 N1까지.', vi: 'Như núi Phú Sĩ, từng cấp độ một: N5 đến N1.' } },
 };
 
 const PHRASES = [
@@ -40,7 +40,7 @@ function PhotoBanner({ locale, page }: { locale: Locale; page: LearnPageKey }) {
   return (
     <figure className="mt-10">
       <div className="relative aspect-[16/9] overflow-hidden rounded-2xl border border-line bg-surface">
-        <Image src={photo.src} alt={ALT[locale][photo.alt]} fill priority sizes="(max-width: 768px) 100vw, 896px" className="object-cover" />
+        <Image src={photo.src} alt={ALT[locale][photo.alt]} fill priority sizes="(max-width: 768px) 100vw, 896px" className="object-cover" style={{ objectPosition: photo.pos }} />
         <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-5 pt-14">
           <figcaption className="text-[15px] font-medium text-white">{photo.caption[locale]}</figcaption>
         </div>
@@ -82,11 +82,55 @@ function LevelLadder({ locale }: { locale: Locale }) {
   );
 }
 
+
+// Meanings in the page language, same order as PHRASES, WORDS and PARTICLES.
+const MEANINGS: Record<Locale, { phrases: string[]; words: string[]; particles: string[]; travel: string; free: string; wordsLabel: string; levels: string[] }> = {
+  en: { phrases: ['hello', 'thank you', 'excuse me', 'please', 'how much is it?', 'it is fine'], words: ['cat', 'water', 'school', 'train', 'friend', 'tomorrow', 'delicious', 'travel'], particles: ['topic', 'subject', 'direct object', 'place or time', 'means or place of action', 'direction', 'and, with', 'also, too'], travel: 'travel', free: 'Free', wordsLabel: 'words', levels: ['Greetings, numbers and daily basics', 'Everyday conversation and simple texts', 'Daily life, work and news headlines', 'Fluent reading, work and study in Japan', 'Near-native, abstract and formal Japanese'] },
+  fr: { phrases: ['bonjour', 'merci', 'excusez-moi', 's’il vous plaît', 'combien ça coûte ?', 'c’est bon, pas de souci'], words: ['chat', 'eau', 'école', 'train', 'ami', 'demain', 'délicieux', 'voyage'], particles: ['thème', 'sujet', 'complément d’objet', 'lieu ou moment', 'moyen ou lieu d’action', 'direction', 'et, avec', 'aussi'], travel: 'voyage', free: 'Gratuit', wordsLabel: 'mots', levels: ['Salutations, nombres et bases du quotidien', 'Conversation de tous les jours, textes simples', 'Vie quotidienne, travail et titres de presse', 'Lecture fluide, travail et études au Japon', 'Presque natif, japonais abstrait et formel'] },
+  de: { phrases: ['hallo', 'danke', 'Entschuldigung', 'bitte', 'wie viel kostet das?', 'alles gut'], words: ['Katze', 'Wasser', 'Schule', 'Zug', 'Freund', 'morgen', 'lecker', 'Reise'], particles: ['Thema', 'Subjekt', 'direktes Objekt', 'Ort oder Zeit', 'Mittel oder Handlungsort', 'Richtung', 'und, mit', 'auch'], travel: 'Reise', free: 'Kostenlos', wordsLabel: 'Wörter', levels: ['Begrüßungen, Zahlen und Alltagsgrundlagen', 'Alltagsgespräche und einfache Texte', 'Alltag, Arbeit und Schlagzeilen', 'Flüssig lesen, Arbeit und Studium in Japan', 'Fast muttersprachlich, abstrakt und formell'] },
+  es: { phrases: ['hola', 'gracias', 'perdón', 'por favor', '¿cuánto cuesta?', 'está bien'], words: ['gato', 'agua', 'escuela', 'tren', 'amigo', 'mañana', 'delicioso', 'viaje'], particles: ['tema', 'sujeto', 'objeto directo', 'lugar o momento', 'medio o lugar de la acción', 'dirección', 'y, con', 'también'], travel: 'viaje', free: 'Gratis', wordsLabel: 'palabras', levels: ['Saludos, números y bases diarias', 'Conversación diaria y textos simples', 'Vida diaria, trabajo y titulares', 'Lectura fluida, trabajo y estudios en Japón', 'Casi nativo, japonés abstracto y formal'] },
+  ko: { phrases: ['안녕하세요', '감사합니다', '실례합니다', '부탁합니다', '얼마예요?', '괜찮아요'], words: ['고양이', '물', '학교', '전철', '친구', '내일', '맛있다', '여행'], particles: ['주제', '주어', '목적어', '장소나 시간', '수단이나 동작 장소', '방향', '와/과, 함께', '도, 역시'], travel: '여행', free: '무료', wordsLabel: '단어', levels: ['인사, 숫자, 일상 기초', '일상 회화와 쉬운 글', '일상생활, 일, 뉴스 제목', '유창한 읽기, 일본 취업과 유학', '원어민 수준, 추상적이고 격식 있는 일본어'] },
+  vi: { phrases: ['xin chào', 'cảm ơn', 'xin lỗi, cho hỏi', 'làm ơn', 'bao nhiêu tiền?', 'không sao'], words: ['mèo', 'nước', 'trường học', 'tàu điện', 'bạn bè', 'ngày mai', 'ngon', 'du lịch'], particles: ['chủ đề', 'chủ ngữ', 'tân ngữ', 'nơi chốn hoặc thời gian', 'phương tiện hoặc nơi hành động', 'hướng đi', 'và, cùng với', 'cũng'], travel: 'du lịch', free: 'Miễn phí', wordsLabel: 'từ', levels: ['Chào hỏi, số đếm và cơ bản hằng ngày', 'Hội thoại hằng ngày và văn bản đơn giản', 'Đời sống, công việc và tiêu đề tin tức', 'Đọc trôi chảy, làm việc và học ở Nhật', 'Gần như người bản xứ, trừu tượng và trang trọng'] },
+};
+
+function MeaningTiles({ locale, items, meanings, big }: { locale: Locale; items: string[][]; meanings: string[]; big?: boolean }) {
+  return (
+    <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3">
+      {items.map(([jp, reading], i) => (
+        <div key={jp} className="rounded-2xl border border-line bg-surface px-4 py-5 text-center">
+          <p lang="ja" className={`font-jp font-semibold text-ink ${big ? 'text-4xl' : 'text-2xl'}`}>{jp}</p>
+          <p className="mt-1 text-sm text-accent">{reading}</p>
+          <p className="mt-1 text-sm text-muted">{meanings[i]}</p>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function LevelGuide({ locale }: { locale: Locale }) {
+  const nf = numberFormat(locale);
+  const m = MEANINGS[locale];
+  return (
+    <ol className="mt-10 divide-y divide-line rounded-2xl border border-line bg-surface">
+      {LEVELS.map((level, i) => (
+        <li key={level} className="flex items-center gap-3 px-4 py-3">
+          <span className="w-10 shrink-0 rounded-full px-2 py-1 text-center text-xs font-bold text-black" style={{ backgroundColor: LEVEL_COLORS[level] }}>{LEVEL_LABELS[level]}</span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-sm text-ink">{m.levels[i]}</span>
+            <span className="block text-xs text-muted">{nf.format(WORD_COUNTS[level])} {m.wordsLabel}{level === 'n5' ? ` · ${m.free}` : ''}</span>
+          </span>
+          {level === 'n5' && <span className="shrink-0 rounded-full border border-accent/60 px-2 py-1 text-xs font-semibold text-accent">{m.free}</span>}
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 export function PageVisual({ locale, page }: { locale: Locale; page: LearnPageKey }) {
   return (
     <>
       <PhotoBanner locale={locale} page={page} />
-      {page === 'japanese-phrases' && <Tiles items={PHRASES} />}
+      {page === 'japanese-phrases' && <MeaningTiles locale={locale} items={PHRASES} meanings={MEANINGS[locale].phrases} />}
       {page === 'japanese-numbers' && (
         <div className="mt-10 grid grid-cols-5 gap-2 sm:gap-3">
           {NUMBERS.map(([jp, digit, reading]) => (
@@ -98,10 +142,10 @@ export function PageVisual({ locale, page }: { locale: Locale; page: LearnPageKe
           ))}
         </div>
       )}
-      {page === 'japanese-grammar' && <Tiles items={PARTICLES} big />}
+      {page === 'japanese-grammar' && <MeaningTiles locale={locale} items={PARTICLES} meanings={MEANINGS[locale].particles} big />}
       {(page === 'japanese-vocabulary' || page === 'jlpt-vocabulary') && (
         <>
-          <Tiles items={WORDS} />
+          <MeaningTiles locale={locale} items={WORDS} meanings={MEANINGS[locale].words} />
           <LevelLadder locale={locale} />
         </>
       )}
@@ -110,26 +154,17 @@ export function PageVisual({ locale, page }: { locale: Locale; page: LearnPageKe
         <div className="mt-10 grid gap-3 sm:grid-cols-2">
           <div className="rounded-2xl border border-line bg-surface p-6 text-center opacity-80">
             <p lang="ja" className="font-jp text-4xl font-semibold text-muted">旅行</p>
-            <p className="mt-2 text-sm text-muted">ryokō</p>
+            <p className="mt-2 text-sm text-muted">ryokō · {MEANINGS[locale].travel}</p>
             <p className="mt-4 text-xs uppercase tracking-[0.14em] text-muted">Flashcard</p>
           </div>
           <div className="rounded-2xl border border-accent/50 bg-surface p-6 text-center">
             <p lang="ja" className="font-jp text-4xl font-semibold text-ink">旅行</p>
-            <p className="mt-2 text-sm text-accent">ryokō · travel</p>
+            <p className="mt-2 text-sm text-accent">ryokō · {MEANINGS[locale].travel}</p>
             <p className="mt-4 text-xs uppercase tracking-[0.14em] text-accent">Yumo widget</p>
           </div>
         </div>
       )}
-      {(page === 'learn-japanese' || page === 'japanese-for-beginners') && (
-        <ol className="mt-10 grid gap-3 sm:grid-cols-5">
-          {LEVELS.map((level, i) => (
-            <li key={level} className="rounded-2xl border border-line bg-surface px-3 py-4 text-center">
-              <span className="inline-block rounded-full px-2 py-1 text-xs font-bold text-black" style={{ backgroundColor: LEVEL_COLORS[level] }}>{LEVEL_LABELS[level]}</span>
-              <p className="mt-2 text-xs text-muted">{i + 1} / 5</p>
-            </li>
-          ))}
-        </ol>
-      )}
+      {(page === 'learn-japanese' || page === 'japanese-for-beginners') && <LevelGuide locale={locale} />}
     </>
   );
 }
