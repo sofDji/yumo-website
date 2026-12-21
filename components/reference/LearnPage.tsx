@@ -90,7 +90,7 @@ export function LearnPage({ locale, page }: { locale: Locale; page: LearnPageKey
         </section>
       ))}
 
-      {page === 'japanese-vocabulary' && (
+      {(page === 'japanese-vocabulary' || page === 'jlpt-vocabulary') && (
         <section className="mt-14">
           <h2 className="text-2xl font-semibold tracking-tight text-ink">{table.title}</h2>
           <div className="mt-6 overflow-x-auto">
