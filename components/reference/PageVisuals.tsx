@@ -18,9 +18,9 @@ const ALT: Record<Locale, Record<string, string>> = {
 };
 
 const PHOTO: Partial<Record<LearnPageKey, { src: string; alt: string; caption: Record<Locale, string> }>> = {
-  'japanese-for-travel': { src: '/guides/japan-tokyo-street-dusk.webp', alt: 'tokyo', caption: { en: 'Tokyo at dusk. A few phrases open every door here.', fr: 'Tokyo au crépuscule. Quelques phrases ouvrent toutes les portes.', de: 'Tokio in der Dämmerung. Ein paar Sätze öffnen hier jede Tür.', es: 'Tokio al atardecer. Unas frases abren todas las puertas.', ko: '해 질 녘 도쿄. 몇 마디면 어디서든 통합니다.', vi: 'Tokyo lúc hoàng hôn. Vài câu nói mở mọi cánh cửa.' } },
-  'japanese-for-beginners': { src: '/guides/japan-kyoto-temple-garden.webp', alt: 'kyoto', caption: { en: 'Kyoto, one word at a time.', fr: 'Kyoto, un mot à la fois.', de: 'Kyoto, ein Wort nach dem anderen.', es: 'Kioto, palabra a palabra.', ko: '교토, 단어 하나씩 차근차근.', vi: 'Kyoto, từng từ một.' } },
-  'learn-japanese': { src: '/guides/japan-station-food-street.webp', alt: 'station', caption: { en: 'Japanese you can use the same day.', fr: 'Du japonais utilisable le jour même.', de: 'Japanisch, das du am selben Tag nutzen kannst.', es: 'Japonés que puedes usar el mismo día.', ko: '오늘 배워 오늘 쓰는 일본어.', vi: 'Tiếng Nhật học hôm nay, dùng hôm nay.' } },
+  'japanese-for-travel': { src: '/guides/japan-tokyo-street-dusk.svg', alt: 'tokyo', caption: { en: 'Tokyo at dusk. A few phrases open every door here.', fr: 'Tokyo au crépuscule. Quelques phrases ouvrent toutes les portes.', de: 'Tokio in der Dämmerung. Ein paar Sätze öffnen hier jede Tür.', es: 'Tokio al atardecer. Unas frases abren todas las puertas.', ko: '해 질 녘 도쿄. 몇 마디면 어디서든 통합니다.', vi: 'Tokyo lúc hoàng hôn. Vài câu nói mở mọi cánh cửa.' } },
+  'japanese-for-beginners': { src: '/guides/japan-kyoto-temple-garden.svg', alt: 'kyoto', caption: { en: 'Kyoto, one word at a time.', fr: 'Kyoto, un mot à la fois.', de: 'Kyoto, ein Wort nach dem anderen.', es: 'Kioto, palabra a palabra.', ko: '교토, 단어 하나씩 차근차근.', vi: 'Kyoto, từng từ một.' } },
+  'learn-japanese': { src: '/guides/japan-station-food-street.svg', alt: 'station', caption: { en: 'Japanese you can use the same day.', fr: 'Du japonais utilisable le jour même.', de: 'Japanisch, das du am selben Tag nutzen kannst.', es: 'Japonés que puedes usar el mismo día.', ko: '오늘 배워 오늘 쓰는 일본어.', vi: 'Tiếng Nhật học hôm nay, dùng hôm nay.' } },
   'japanese-phrases': { src: '/story/story-1.jpg', alt: 'sakura', caption: { en: 'Sakura season, greetings season.', fr: 'Saison des sakura, saison des salutations.', de: 'Sakura-Zeit, Begrüßungszeit.', es: 'Temporada de sakura, temporada de saludos.', ko: '벚꽃 시즌, 인사말 시즌.', vi: 'Mùa hoa anh đào, mùa chào hỏi.' } },
   'jlpt-preparation': { src: '/story/story-2.jpg', alt: 'fuji', caption: { en: 'Mount Fuji, climbed one level at a time: N5 to N1.', fr: 'Le mont Fuji se gravit un niveau à la fois : N5 à N1.', de: 'Der Fuji, Level für Level: N5 bis N1.', es: 'El monte Fuji, nivel a nivel: de N5 a N1.', ko: '후지산처럼 한 단계씩, N5부터 N1까지.', vi: 'Như núi Phú Sĩ, từng cấp độ một: N5 đến N1.' } },
 };
@@ -39,8 +39,8 @@ function PhotoBanner({ locale, page }: { locale: Locale; page: LearnPageKey }) {
   if (!photo) return null;
   return (
     <figure className="mt-10">
-      <div className="relative aspect-[16/9] overflow-hidden rounded-2xl border border-line">
-        <Image src={photo.src} alt={ALT[locale][photo.alt]} fill sizes="(max-width: 768px) 100vw, 896px" className="object-cover" />
+      <div className="relative aspect-[16/9] overflow-hidden rounded-2xl border border-line bg-surface">
+        <Image src={photo.src} alt={ALT[locale][photo.alt]} fill priority sizes="(max-width: 768px) 100vw, 896px" className="object-cover" />
         <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-5 pt-14">
           <figcaption className="text-[15px] font-medium text-white">{photo.caption[locale]}</figcaption>
         </div>
