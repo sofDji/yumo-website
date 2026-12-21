@@ -68,6 +68,18 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary['footer'] 
           >
             {LEARN_COPY[locale]['japanese-phrases'].linkLabel}
           </Link>
+          <Link
+            href={localePath(locale, 'japanese-for-travel')}
+            className="text-muted transition-colors hover:text-ink"
+          >
+            {LEARN_COPY[locale]['japanese-for-travel'].linkLabel}
+          </Link>
+          <Link
+            href={localePath(locale, 'jlpt-preparation')}
+            className="text-muted transition-colors hover:text-ink"
+          >
+            {LEARN_COPY[locale]['jlpt-preparation'].linkLabel}
+          </Link>
           <Link href={localePath(locale, 'hiragana')} className="text-muted transition-colors hover:text-ink">
             {KANA_COPY[locale].h1.hiragana}
           </Link>

@@ -67,6 +67,9 @@ export const LOCALISED_ROUTES = [
   'japanese-phrases',
   'japanese-numbers',
   'jlpt-vocabulary',
+  'japanese-for-travel',
+  'japanese-grammar',
+  'jlpt-preparation',
 ] as const;
 
 export function localePath(locale: Locale, path = ''): string {
