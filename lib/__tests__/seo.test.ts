@@ -84,7 +84,7 @@ describe('routes', () => {
         '/ko/support',
         '/vi/support',
         '/jlpt',
-        ...['japanese-widget', 'japanese-translator', 'hiragana', 'katakana', 'jlpt/n5-kanji', 'learn-japanese', 'japanese-vocabulary', 'japanese-flashcards', 'japanese-for-beginners', 'japanese-phrases', 'japanese-numbers', 'jlpt-vocabulary'].flatMap((page) => [
+        ...['japanese-widget', 'japanese-translator', 'hiragana', 'katakana', 'jlpt/n5-kanji', 'learn-japanese', 'japanese-vocabulary', 'japanese-flashcards', 'japanese-for-beginners', 'japanese-phrases', 'japanese-numbers', 'jlpt-vocabulary', 'japanese-for-travel', 'japanese-grammar', 'jlpt-preparation'].flatMap((page) => [
           `/${page}`,
           ...['fr', 'de', 'es', 'ko', 'vi'].map((l) => `/${l}/${page}`),
         ]),
