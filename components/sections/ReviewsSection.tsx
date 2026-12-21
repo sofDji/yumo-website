@@ -17,7 +17,7 @@ export function ReviewsSection({
   onStore: string;
 }) {
   return (
-    <section id="reviews" className="mx-auto w-full max-w-6xl px-6 py-24 md:py-32">
+    <section id="reviews" className="mx-auto w-full max-w-6xl px-6 py-14 md:py-24">
       <Reveal>
         <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <div className="flex items-center gap-4" aria-label={fill(rated, { rating: APP_STORE_RATING })}>

@@ -158,7 +158,7 @@ export function Pricing({
       lede={t.lede}
     >
       {WEB_APP_LIVE && WEB_SALES && (
-        <p className="-mt-6 mb-8 text-[15px] text-muted">
+        <p className="-mt-4 mb-6 text-[15px] text-muted">
           <b className="font-semibold text-ink">{web.boughtLead}</b> {web.bought}
         </p>
       )}
@@ -215,7 +215,7 @@ export function Pricing({
         )}
       </div>
 
-      <div className="mt-12 flex justify-center">
+      <div className="mt-8 flex justify-center">
         <StoreCta locale={locale} t={cta} offers />
       </div>
     </Section>

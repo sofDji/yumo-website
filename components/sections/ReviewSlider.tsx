@@ -48,7 +48,7 @@ export function ReviewSlider({ children, prev, next }: { children: ReactNode; pr
   };
 
   return (
-    <div className="mt-12">
+    <div className="mt-8">
       <div
         ref={track}
         onScroll={update}

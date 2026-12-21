@@ -78,7 +78,7 @@ function Card({ word, locale, cta }: { word: FanWord; locale: Locale; cta?: { hr
 export function WordFan({ locale, getApp }: { locale: Locale; getApp: string | null }) {
   const href = APP_STORE_URL || PLAY_STORE_URL;
   return (
-    <div className="word-fan relative mx-auto mt-12 md:mt-14" aria-label="">
+    <div className="word-fan relative mx-auto mt-8 md:mt-14" aria-label="">
       {FAN_WORDS.map((word, i) => {
         const place = PLACES[i];
         const outer = Math.abs(i - 2) === 2;
