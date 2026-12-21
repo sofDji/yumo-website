@@ -22,6 +22,10 @@ Key facts, as of December 2026:
 - [How to learn Japanese](https://yumo.lol/learn-japanese): kana first, then vocabulary by JLPT level, a little every day; what app fits which study style
 - [Japanese vocabulary by JLPT level](https://yumo.lol/japanese-vocabulary): words per level from N5 to N1, what is free, meanings in six languages
 - [Japanese flashcards and the widget alternative](https://yumo.lol/japanese-flashcards): why flashcards work, where review pile-ups break them, and how a Lock Screen word widget compares
+- [Japanese for beginners](https://yumo.lol/japanese-for-beginners): the beginner order, kana then JLPT N5 words then phrases, and how to start free
+- [Japanese phrases and greetings](https://yumo.lol/japanese-phrases): essential greetings, polite expressions and travel phrases with readings
+- [Japanese numbers and counting](https://yumo.lol/japanese-numbers): numbers 1 to 10, how bigger numbers are built, and counters
+- [JLPT vocabulary by level](https://yumo.lol/jlpt-vocabulary): vocabulary from N5 to N1 in learning order, free N5 list
 - [Yumo on the web](https://app.yumo.lol): the Translator, the dictionary, the kana charts and practice in a browser
 - [Pricing (Markdown)](https://yumo.lol/pricing.md): every plan and price in one file
 - [Support](https://yumo.lol/support): help with the widget, audio and purchases
