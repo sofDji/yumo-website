@@ -27,13 +27,15 @@
 import type { Locale } from '../i18n/locales';
 import { GUIDE_COPY, type GuidePageKey } from './guide-copy';
 import { TRENDS_COPY, type TrendsPageKey } from './trends-copy';
+import { ANIME_COPY, type AnimePageKey } from './anime-copy';
 
 export type LearnPageKey =
   | 'learn-japanese'
   | 'japanese-vocabulary'
   | 'japanese-flashcards'
   | GuidePageKey
-  | TrendsPageKey;
+  | TrendsPageKey
+  | AnimePageKey;
 
 interface Qa {
   q: string;
@@ -930,10 +932,10 @@ const DISCOVERY_COPY: Record<Locale, Record<'learn-japanese' | 'japanese-vocabul
 
 /** Every discovery page, first lot and guide lot together. */
 export const LEARN_COPY: Record<Locale, Record<LearnPageKey, LearnCopy>> = {
-  en: { ...DISCOVERY_COPY.en, ...GUIDE_COPY.en, ...TRENDS_COPY.en },
-  fr: { ...DISCOVERY_COPY.fr, ...GUIDE_COPY.fr, ...TRENDS_COPY.fr },
-  de: { ...DISCOVERY_COPY.de, ...GUIDE_COPY.de, ...TRENDS_COPY.de },
-  es: { ...DISCOVERY_COPY.es, ...GUIDE_COPY.es, ...TRENDS_COPY.es },
-  ko: { ...DISCOVERY_COPY.ko, ...GUIDE_COPY.ko, ...TRENDS_COPY.ko },
-  vi: { ...DISCOVERY_COPY.vi, ...GUIDE_COPY.vi, ...TRENDS_COPY.vi },
+  en: { ...DISCOVERY_COPY.en, ...GUIDE_COPY.en, ...TRENDS_COPY.en, ...ANIME_COPY.en },
+  fr: { ...DISCOVERY_COPY.fr, ...GUIDE_COPY.fr, ...TRENDS_COPY.fr, ...ANIME_COPY.fr },
+  de: { ...DISCOVERY_COPY.de, ...GUIDE_COPY.de, ...TRENDS_COPY.de, ...ANIME_COPY.de },
+  es: { ...DISCOVERY_COPY.es, ...GUIDE_COPY.es, ...TRENDS_COPY.es, ...ANIME_COPY.es },
+  ko: { ...DISCOVERY_COPY.ko, ...GUIDE_COPY.ko, ...TRENDS_COPY.ko, ...ANIME_COPY.ko },
+  vi: { ...DISCOVERY_COPY.vi, ...GUIDE_COPY.vi, ...TRENDS_COPY.vi, ...ANIME_COPY.vi },
 };
