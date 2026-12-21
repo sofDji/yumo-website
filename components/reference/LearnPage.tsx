@@ -6,6 +6,7 @@ import { LEARN_COPY, type LearnPageKey } from '@/lib/reference/learn-copy';
 import { jlptGraph } from '@/lib/schema';
 import { FREE_TRANSLATIONS, PRO_PRICE_LABEL, WEB_APP_URL } from '@/lib/site';
 import { LEVELS, LEVEL_LABELS, totalWordsLabel, WORD_COUNTS } from '@/lib/tokens';
+import { PageVisual } from './PageVisuals';
 import { AppAside, PriceText, RefShell } from './RefShell';
 
 export { learnMetadata } from '@/lib/reference/metadata';
@@ -81,9 +82,21 @@ export function LearnPage({ locale, page }: { locale: Locale; page: LearnPageKey
         />
       }
     >
-      {copy.sections.map((section) => (
-        <section key={section.h} className="mt-14">
-          <h2 className="text-2xl font-semibold tracking-tight text-ink">{section.h}</h2>
+      <PageVisual locale={locale} page={page} />
+
+      {copy.sections.map((section, i) => (
+        <section
+          key={section.h}
+          className={
+            i % 2 === 1
+              ? 'mt-10 rounded-2xl border border-line bg-surface p-6 sm:p-8'
+              : 'mt-14'
+          }
+        >
+          <p aria-hidden="true" className="font-serif text-lg italic text-accent">
+            {String(i + 1).padStart(2, '0')}
+          </p>
+          <h2 className="mt-1 text-2xl font-semibold tracking-tight text-ink">{section.h}</h2>
           <p className="mt-3 max-w-prose text-[15px] leading-relaxed text-muted">
             <PriceText text={fill(section.p, values)} locale={locale} />
           </p>
