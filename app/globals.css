@@ -21,12 +21,15 @@ html {
 body {
   background: var(--ground);
   color: var(--ink);
-  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-sans), 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', ui-sans-serif, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
 
-h1, h2, h3 { text-wrap: balance; }
+h1, h2, h3 { text-wrap: balance; font-style: normal; letter-spacing: -0.025em; }
+/* No decorative italic anywhere, including semantic emphasis in legal copy. */
+em, i { font-style: normal; }
+em { font-weight: 600; }
 
 /* Korean wraps between words, not between syllables: the default lets a line
    break inside 일본어 and strand 어 on the next line. */
@@ -35,12 +38,9 @@ h1, h2, h3 { text-wrap: balance; }
   overflow-wrap: break-word;
 }
 
-/* Instrument Serif has no Hangul, so a Korean accent word falls through to a
-   system face and the browser slants it artificially. Korean typography has
-   no italic; the serif contrast is carried by Myeongjo, upright. No webfont,
-   for the same reason tailwind.config gives for Japanese. */
-:lang(ko) .font-serif {
-  font-family: var(--font-serif), 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif KR', 'Batang', serif;
+/* Korean uses the platform sans: no heavy CJK webfont and no synthetic italic. */
+:lang(ko) body, :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 {
+  font-family: var(--font-sans), 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', ui-sans-serif, system-ui, sans-serif;
   font-style: normal;
 }
 

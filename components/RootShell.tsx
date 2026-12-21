@@ -1,41 +1,17 @@
-import { Be_Vietnam_Pro, Geist, Instrument_Serif, Lora } from 'next/font/google';
+import { Inter } from 'next/font/google';
 import type { ReactNode } from 'react';
 import { AppBanner } from '@/components/chrome/AppBanner';
 import { getDictionary, type Locale } from '@/lib/i18n';
 import { redirectScript } from '@/lib/i18n/detect';
 import { WEB_APP_LIVE, deviceScript } from '@/lib/web-app';
 
-const sans = Geist({
-  subsets: ['latin'],
+// One clean sans for headings and body in every locale. Inter covers Latin
+// and Vietnamese; Korean falls back to the platform sans in globals.css,
+// avoiding a heavy CJK webfont. No decorative serif or italic accent face.
+const sans = Inter({
+  subsets: ['latin', 'vietnamese'],
   variable: '--font-sans',
   display: 'swap',
-});
-
-const serif = Instrument_Serif({
-  subsets: ['latin'],
-  weight: '400',
-  style: 'italic',
-  variable: '--font-serif',
-  display: 'swap',
-});
-
-// Neither face above has Vietnamese glyphs, and letting the browser fall back
-// letter by letter breaks words apart mid-syllable. So Vietnamese pages get
-// their own pair, under the same CSS variables, and never preload on the others.
-const viSans = Be_Vietnam_Pro({
-  subsets: ['latin', 'vietnamese'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-sans',
-  display: 'swap',
-  preload: false,
-});
-
-const viSerif = Lora({
-  subsets: ['latin', 'vietnamese'],
-  style: 'italic',
-  variable: '--font-serif',
-  display: 'swap',
-  preload: false,
 });
 
 // One <html> per locale is why the app uses a root layout per locale rather
@@ -47,7 +23,7 @@ export function RootShell({ locale, children }: { locale: Locale; children: Reac
       lang={locale}
       // deviceScript adds data-device before React starts.
       suppressHydrationWarning={WEB_APP_LIVE}
-      className={locale === 'vi' ? `${viSans.variable} ${viSerif.variable}` : `${sans.variable} ${serif.variable}`}
+      className={sans.variable}
     >
       {/* English is the unprefixed default every visitor lands on, so only its
           pages carry the script that moves a first visit to the visitor's own

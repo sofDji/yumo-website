@@ -116,7 +116,7 @@ export function Hero({
           </span>
           {t.titleLead}
           <br />
-          <span className="font-serif text-[1.1em] font-normal italic tracking-[-0.01em] text-accent">
+          <span className="font-sans text-[1em] font-semibold not-italic tracking-[-0.01em] text-accent">
             {t.titleAccent}
           </span>
         </h1>

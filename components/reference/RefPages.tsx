@@ -51,7 +51,7 @@ export function KanaPage({ locale, script }: { locale: Locale; script: Script })
         <ol className="mt-6 space-y-4">
           {copy.tips[script].map((tip, i) => (
             <li key={tip} className="flex gap-4 text-[15px] leading-relaxed text-muted">
-              <span className="font-serif text-lg italic text-accent">{i + 1}</span>
+              <span className="font-sans text-lg font-semibold not-italic text-accent">{i + 1}</span>
               <span>{tip}</span>
             </li>
           ))}

@@ -51,7 +51,7 @@ export function HowItWorks({ locale, t }: { locale: Locale; t: Dictionary['trans
       eyebrow={c.eyebrow}
       title={
         <>
-          {c.titleLead} <span className="font-serif font-normal italic text-accent">{c.titleAccent}</span>
+          {c.titleLead} <span className="font-sans font-semibold not-italic text-accent">{c.titleAccent}</span>
         </>
       }
       lede={c.lede}
@@ -71,7 +71,7 @@ export function HowItWorks({ locale, t }: { locale: Locale; t: Dictionary['trans
                   </div>
                 </div>
                 <div className="px-6 pb-7 pt-6">
-                  <p className="font-serif text-[22px] italic text-accent" aria-hidden>
+                  <p className="font-sans text-[22px] font-semibold not-italic text-accent" aria-hidden>
                     0{i + 1}
                   </p>
                   <h3 className="mt-1 text-lg font-semibold">{step.title}</h3>

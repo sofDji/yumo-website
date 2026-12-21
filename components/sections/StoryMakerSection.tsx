@@ -21,14 +21,14 @@ export function StoryMakerSection({ locale, story }: { locale: Locale; story: Di
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-accent">{story.eyebrow}</p>
           <h2 className="text-[32px] font-semibold leading-[1.12] tracking-tight md:text-[44px]">
             {story.titleLead}{' '}
-            <span className="font-serif font-normal italic text-accent">{story.titleAccent}</span>
+            <span className="font-sans font-semibold not-italic text-accent">{story.titleAccent}</span>
           </h2>
           <p className="mt-5 max-w-lg text-[17px] leading-relaxed text-muted">{story.lede}</p>
 
           <ol className="mt-8 grid gap-4">
             {copy.steps.map((step, i) => (
               <li key={step} className="flex items-baseline gap-4 text-[15px] text-ink">
-                <span className="w-6 font-serif text-lg italic text-accent">0{i + 1}</span>
+                <span className="w-6 font-sans text-lg font-semibold not-italic text-accent">0{i + 1}</span>
                 <span>{step}</span>
               </li>
             ))}
