@@ -10,6 +10,7 @@ import { KANA_COPY } from '@/lib/reference/kana-copy';
 import { KANJI_COPY } from '@/lib/reference/kanji-copy';
 import { TRANSLATOR_COPY } from '@/lib/reference/translator-copy';
 import { WIDGET_COPY } from '@/lib/reference/widget-copy';
+import { LEARN_COPY } from '@/lib/reference/learn-copy';
 
 // The frame every reference page shares: the kana charts, the N5 kanji and the
 // widget guide. Each page passes its own body; the shell adds the heading, the
@@ -45,7 +46,7 @@ export function RefShell({
   children: ReactNode;
   after?: ReactNode;
   /** Which reference this is, so the links below leave it out. */
-  current: 'hiragana' | 'katakana' | 'jlpt/n5-kanji' | 'japanese-widget' | 'japanese-translator';
+  current: 'hiragana' | 'katakana' | 'jlpt/n5-kanji' | 'japanese-widget' | 'japanese-translator' | 'learn-japanese' | 'japanese-vocabulary' | 'japanese-flashcards';
 }) {
   const t = getDictionary(locale);
 
@@ -125,6 +126,9 @@ function RefLinks({ locale, current }: { locale: Locale; current: string }) {
     { path: 'jlpt/n5-kanji', label: KANJI_COPY[locale].h1 },
     { path: 'jlpt/n5', label: WIDGET_COPY[locale].more.vocab },
     { path: 'japanese-widget', label: WIDGET_COPY[locale].eyebrow },
+    { path: 'learn-japanese', label: LEARN_COPY[locale]['learn-japanese'].linkLabel },
+    { path: 'japanese-vocabulary', label: LEARN_COPY[locale]['japanese-vocabulary'].linkLabel },
+    { path: 'japanese-flashcards', label: LEARN_COPY[locale]['japanese-flashcards'].linkLabel },
   ].filter((l) => l.path !== current);
 
   return (

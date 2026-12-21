@@ -5,6 +5,7 @@ import { SUPPORT_EMAIL } from '@/lib/site';
 import { KANA_COPY } from '@/lib/reference/kana-copy';
 import { TRANSLATOR_COPY } from '@/lib/reference/translator-copy';
 import { WIDGET_COPY } from '@/lib/reference/widget-copy';
+import { LEARN_COPY } from '@/lib/reference/learn-copy';
 import { SocialLinks } from './SocialLinks';
 
 export function Footer({ locale, t }: { locale: Locale; t: Dictionary['footer'] }) {
@@ -48,6 +49,12 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary['footer'] 
             className="text-muted transition-colors hover:text-ink"
           >
             {WIDGET_COPY[locale].eyebrow}
+          </Link>
+          <Link
+            href={localePath(locale, 'learn-japanese')}
+            className="text-muted transition-colors hover:text-ink"
+          >
+            {LEARN_COPY[locale]['learn-japanese'].linkLabel}
           </Link>
           <Link href={localePath(locale, 'hiragana')} className="text-muted transition-colors hover:text-ink">
             {KANA_COPY[locale].h1.hiragana}

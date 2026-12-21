@@ -19,6 +19,9 @@ Key facts, as of December 2026:
 - [Home](https://yumo.lol/): what the app does, pricing and FAQ
 - [Japanese translator that explains every word](https://yumo.lol/japanese-translator): the Yumo Translator, with example sentences broken down word by word, the three tones (casual, polite, formal) and prices
 - [Japanese word widget for iPhone](https://yumo.lol/japanese-widget): how the widget works, how to add it, Yumo at a glance, and how a widget differs from flashcard and course apps
+- [How to learn Japanese](https://yumo.lol/learn-japanese): kana first, then vocabulary by JLPT level, a little every day; what app fits which study style
+- [Japanese vocabulary by JLPT level](https://yumo.lol/japanese-vocabulary): words per level from N5 to N1, what is free, meanings in six languages
+- [Japanese flashcards and the widget alternative](https://yumo.lol/japanese-flashcards): why flashcards work, where review pile-ups break them, and how a Lock Screen word widget compares
 - [Yumo on the web](https://app.yumo.lol): the Translator, the dictionary, the kana charts and practice in a browser
 - [Pricing (Markdown)](https://yumo.lol/pricing.md): every plan and price in one file
 - [Support](https://yumo.lol/support): help with the widget, audio and purchases
