@@ -6,6 +6,7 @@ import { fill, type Dictionary, type Locale } from '@/lib/i18n';
 import { HOME_COPY } from '@/lib/home-copy';
 import type { SiteWord } from '@/lib/select-words';
 import { LEVEL_COLORS, LEVEL_LABELS } from '@/lib/tokens';
+import { SaasCta } from '@/components/reference/SaasCta';
 
 // The quiz and the Lock Screen speak of the same word, so the four steps read
 // as one word's way through the app. Spelled out: the site's word sample does
@@ -82,6 +83,7 @@ export function HowItWorks({ locale, t }: { locale: Locale; t: Dictionary['trans
         ))}
       </ol>
       <p className="mt-6 inline-block rounded-full border border-line px-4 py-2 text-[13px] text-muted">{c.note}</p>
+      <SaasCta locale={locale} />
     </Section>
   );
 }

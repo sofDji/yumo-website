@@ -8,6 +8,7 @@ import { FREE_TRANSLATIONS, PRO_PRICE_LABEL, WEB_APP_URL } from '@/lib/site';
 import { LEVELS, LEVEL_LABELS, totalWordsLabel, WORD_COUNTS } from '@/lib/tokens';
 import { PageVisual } from './PageVisuals';
 import { PhrasesSaas } from './PhrasesSaas';
+import { SaasCta } from './SaasCta';
 import { AppAside, PriceText, RefShell } from './RefShell';
 
 export { learnMetadata } from '@/lib/reference/metadata';
@@ -103,6 +104,10 @@ export function LearnPage({ locale, page }: { locale: Locale; page: LearnPageKey
           </p>
         </section>
       ))}
+
+      {(page === 'japanese-grammar' || page === 'japanese-for-travel' || page === 'read-manga-in-japanese' || page === 'anime-to-learn-japanese') && (
+        <SaasCta locale={locale} />
+      )}
 
       {page === 'japanese-phrases' && <PhrasesSaas locale={locale} />}
 

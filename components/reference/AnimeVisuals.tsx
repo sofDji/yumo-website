@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import type { Locale } from '@/lib/i18n';
 import type { AnimePageKey } from '@/lib/reference/anime-copy';
+import { SaasCta } from './SaasCta';
 
 // Anime and manga visuals. Thumbnails are official promotional artwork,
 // shown small and editorially to identify each work discussed, credited
@@ -177,6 +178,7 @@ export function AnimeVisual({ locale, page }: { locale: Locale; page: AnimePageK
             </div>
           ))}
         </div>
+        <SaasCta locale={locale} />
         <h3 className="mt-8 text-lg font-semibold text-ink">{ui.tones}</h3>
         <ul className="mt-3 space-y-2">
           {TONES.map(([jp, label], ti) => (

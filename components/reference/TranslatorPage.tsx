@@ -14,6 +14,7 @@ import { RefShell } from './RefShell';
 import { ExampleCard } from './ExampleCard';
 import { FixDemo } from './FixDemo';
 import { ToneDemo } from './ToneDemo';
+import { SaasCta } from './SaasCta';
 
 export { translatorMetadata } from '@/lib/reference/metadata';
 
@@ -150,6 +151,7 @@ export function TranslatorPage({ locale }: { locale: Locale }) {
             <ExampleCard key={example.id} example={example} ui={copy.ui} c={copy.examples[example.id]} />
           ))}
         </div>
+        <SaasCta locale={locale} />
       </Section>
 
       <Section title={copy.toneTitle} lede={copy.toneLede}>
