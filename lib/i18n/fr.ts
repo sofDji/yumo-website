@@ -386,7 +386,7 @@ export const fr: Dictionary = {
       '© 2026 Yumo par SofDji. Diagrammes d’ordre des traits © KanjiVG (Ulrich Apel), CC BY-SA 4.0. Les traductions française, allemande et espagnole intègrent des données de JMdict/EDICT (EDRDG), utilisées sous licence CC BY-SA 4.0.',
   },
   meta: {
-    title: "Application Yumo : apprendre le japonais sur écran verrouillé",
+    title: "Application Yumo : apprendre le japonais en widget",
     description:
       "L’application Yumo affiche un nouveau mot japonais sur l’écran verrouillé de votre iPhone, et son traducteur IA explique chaque phrase mot à mot. N5 gratuit, plus de 8 000 mots, du N5 au N1.",
     ogDescription:

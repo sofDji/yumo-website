@@ -8,6 +8,9 @@ import { KANA_COPY, type Script } from './kana-copy';
 import { KANJI_COPY } from './kanji-copy';
 import { TRANSLATOR_COPY } from './translator-copy';
 import { WIDGET_COPY } from './widget-copy';
+import { LEARN_COPY, type LearnPageKey } from './learn-copy';
+import { FREE_TRANSLATIONS } from '../site';
+import { totalWordsLabel, WORD_COUNTS } from '../tokens';
 
 // Titles, descriptions and hreflang for the reference pages. Kept apart from
 // the page components so tests can check them without rendering anything.
@@ -50,4 +53,15 @@ export function widgetMetadata(locale: Locale): Metadata {
 export function translatorMetadata(locale: Locale): Metadata {
   const copy = TRANSLATOR_COPY[locale];
   return refMetadata(locale, 'japanese-translator', copy.title, copy.description);
+}
+
+export function learnMetadata(locale: Locale, page: LearnPageKey): Metadata {
+  const copy = LEARN_COPY[locale][page];
+  const nf = numberFormat(locale);
+  const values = {
+    n5: nf.format(WORD_COUNTS.n5),
+    total: totalWordsLabel(nf),
+    free: nf.format(FREE_TRANSLATIONS),
+  };
+  return refMetadata(locale, page, copy.title, fill(copy.description, values));
 }
