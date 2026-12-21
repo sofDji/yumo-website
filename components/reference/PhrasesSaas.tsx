@@ -172,6 +172,8 @@ const COPY: Record<Locale, Copy> = {
   },
 };
 
+const TONE_ROMAJI = ['issho ni eiga minai?', 'issho ni eiga o mimasen ka?', 'go-issho ni eiga o goran ni narimasen ka?'];
+
 export function PhrasesSaas({ locale }: { locale: Locale }) {
   const c = COPY[locale];
   return (
@@ -216,15 +218,18 @@ export function PhrasesSaas({ locale }: { locale: Locale }) {
       <div className="mt-6 rounded-2xl border border-line bg-black/30 px-5 py-4">
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">{c.exampleLabel}</p>
         <p lang="ja" className="font-jp mt-2 text-xl font-semibold text-ink">{c.example}</p>
+        <p className="mt-1 text-sm text-accent">issho ni eiga o mimasu.</p>
         <p className="mt-1 text-sm text-muted">{c.exampleMeaning}</p>
       </div>
 
       <h3 className="mt-8 text-lg font-semibold text-ink">{c.tonesTitle}</h3>
       <div className="mt-4 grid gap-3 sm:grid-cols-3">
-        {c.tones.map(([label, sentence]) => (
+        {c.tones.map(([label, sentence], ti) => (
           <div key={label} className="rounded-2xl border border-line bg-black/30 px-4 py-4">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">{label}</p>
             <p lang="ja" className="font-jp mt-2 text-[15px] font-medium leading-relaxed text-ink">{sentence}</p>
+            <p className="mt-1 text-sm text-accent">{TONE_ROMAJI[ti]}</p>
+            <p className="mt-1 text-sm text-muted">{c.sentenceMeaning}</p>
           </div>
         ))}
       </div>

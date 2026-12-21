@@ -84,6 +84,10 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         {
           "h": "A method that does not exhaust you",
           "p": "First pass for the story, second pass only for words that repeat. Do not look up everything: mark the sentence, keep reading, then check two or three blockers. Buy the Japanese edition legally, in print or ebook, and make sure it is not the translated edition."
+        },
+        {
+          "h": "The famous ones: Naruto, Death Note, Dragon Ball and friends",
+          "p": "Pokémon sits near N4 to N3 with simple repeated lines. Naruto, Dragon Ball, My Hero Academia and Demon Slayer are closer to N3 to N2: battle speech, slang and invented terms. Death Note, Attack on Titan and Jujutsu Kaisen are N2 and beyond, dense or dark vocabulary. Watch and read them for love, study daily Japanese with calmer series, and check any line in Yumo before reusing it."
         }
       ],
       "faqTitle": "Manga reading questions",
@@ -131,6 +135,10 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         {
           "h": "How to watch so it teaches you",
           "p": "Japanese audio always. Subtitles in your language first if needed, Japanese subtitles as soon as kana are solid. Rewatch a 2 to 5 minute scene, shadow a few lines aloud, save the repeated words, and let the Yumo widget revise them. Watch legally; catalogues vary by country."
+        },
+        {
+          "h": "The famous ones: Naruto, Death Note, Dragon Ball and friends",
+          "p": "Pokémon sits near N4 to N3 with simple repeated lines. Naruto, Dragon Ball, My Hero Academia and Demon Slayer are closer to N3 to N2: battle speech, slang and invented terms. Death Note, Attack on Titan and Jujutsu Kaisen are N2 and beyond, dense or dark vocabulary. Watch and read them for love, study daily Japanese with calmer series, and check any line in Yumo before reusing it."
         }
       ],
       "faqTitle": "Anime learning questions",
@@ -227,6 +235,10 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         {
           "h": "Une méthode qui n'épuise pas",
           "p": "Premier passage pour l'histoire, deuxième seulement pour les mots qui reviennent. Ne cherche pas tout : marque la phrase, continue, puis vérifie deux ou trois blocages. Achète légalement l'édition japonaise, papier ou ebook, en vérifiant que ce n'est pas la traduction."
+        },
+        {
+          "h": "Les très connus : Naruto, Death Note, Dragon Ball et les autres",
+          "p": "Pokémon est vers N4 à N3, phrases simples et répétées. Naruto, Dragon Ball, My Hero Academia et Demon Slayer sont plutôt N3 à N2 : parole de combat, argot, termes inventés. Death Note, Attack on Titan et Jujutsu Kaisen sont N2 et plus, vocabulaire dense ou sombre. Regarde-les et lis-les par passion, apprends le quotidien avec des séries plus calmes, et vérifie chaque réplique dans Yumo avant de la réutiliser."
         }
       ],
       "faqTitle": "Questions lecture manga",
@@ -274,6 +286,10 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         {
           "h": "Regarder de façon à apprendre",
           "p": "Audio japonais toujours. Sous-titres dans ta langue si besoin, sous-titres japonais dès les kana solides. Revois une scène de 2 à 5 minutes, répète quelques répliques à voix haute, garde les mots qui reviennent, laisse le widget Yumo les réviser. Regarde légalement, catalogues variables par pays."
+        },
+        {
+          "h": "Les très connus : Naruto, Death Note, Dragon Ball et les autres",
+          "p": "Pokémon est vers N4 à N3, phrases simples et répétées. Naruto, Dragon Ball, My Hero Academia et Demon Slayer sont plutôt N3 à N2 : parole de combat, argot, termes inventés. Death Note, Attack on Titan et Jujutsu Kaisen sont N2 et plus, vocabulaire dense ou sombre. Regarde-les et lis-les par passion, apprends le quotidien avec des séries plus calmes, et vérifie chaque réplique dans Yumo avant de la réutiliser."
         }
       ],
       "faqTitle": "Questions anime et japonais",
@@ -370,6 +386,10 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         {
           "h": "Methode ohne Erschöpfung",
           "p": "Erster Durchgang für die Geschichte, zweiter nur für wiederkehrende Wörter. Nicht alles nachschlagen: Satz markieren, weiterlesen, zwei oder drei Blocker prüfen. Japanische Ausgabe legal kaufen, Print oder Ebook, keine Übersetzung erwischen."
+        },
+        {
+          "h": "Die Berühmten: Naruto, Death Note, Dragon Ball und Co.",
+          "p": "Pokémon liegt bei N4 bis N3, einfache wiederholte Sätze. Naruto, Dragon Ball, My Hero Academia und Demon Slayer sind eher N3 bis N2: Kampfsprache, Slang, erfundene Begriffe. Death Note, Attack on Titan und Jujutsu Kaisen sind N2 und mehr, dichtes oder dunkles Vokabular. Schau und lies sie aus Liebe, lerne Alltag mit ruhigeren Serien und prüfe jede Zeile in Yumo."
         }
       ],
       "faqTitle": "Fragen zum Manga Lesen",
@@ -417,6 +437,10 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         {
           "h": "So schauen, dass es lehrt",
           "p": "Japanisches Audio immer. Untertitel in deiner Sprache falls nötig, japanische Untertitel sobald Kana sitzen. Szene von 2 bis 5 Minuten wiederholen, Zeilen laut nachsprechen, wiederkehrende Wörter behalten, Yumo Widget wiederholt sie. Legal schauen, Kataloge variieren je Land."
+        },
+        {
+          "h": "Die Berühmten: Naruto, Death Note, Dragon Ball und Co.",
+          "p": "Pokémon liegt bei N4 bis N3, einfache wiederholte Sätze. Naruto, Dragon Ball, My Hero Academia und Demon Slayer sind eher N3 bis N2: Kampfsprache, Slang, erfundene Begriffe. Death Note, Attack on Titan und Jujutsu Kaisen sind N2 und mehr, dichtes oder dunkles Vokabular. Schau und lies sie aus Liebe, lerne Alltag mit ruhigeren Serien und prüfe jede Zeile in Yumo."
         }
       ],
       "faqTitle": "Fragen Anime und Japanisch",
@@ -513,6 +537,10 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         {
           "h": "Método sin agotarte",
           "p": "Primera pasada para la historia, segunda solo para palabras que se repiten. No busques todo: marca la frase, sigue, revisa dos o tres bloqueos. Compra legalmente la edición japonesa, papel o ebook, asegurando que no sea la traducción."
+        },
+        {
+          "h": "Los famosos: Naruto, Death Note, Dragon Ball y compañía",
+          "p": "Pokémon está cerca de N4 a N3, frases simples y repetidas. Naruto, Dragon Ball, My Hero Academia y Demon Slayer están más cerca de N3 a N2: habla de combate, jerga y términos inventados. Death Note, Attack on Titan y Jujutsu Kaisen son N2 y más, vocabulario denso u oscuro. Míralos y léelos por amor, estudia lo diario con series tranquilas y revisa cada línea en Yumo."
         }
       ],
       "faqTitle": "Preguntas de lectura manga",
@@ -560,6 +588,10 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         {
           "h": "Ver de forma que enseñe",
           "p": "Audio japonés siempre. Subtítulos en tu idioma si hace falta, subtítulos japoneses en cuanto kana sea sólido. Repite una escena de 2 a 5 minutos, di líneas en voz alta, guarda palabras repetidas y deja que el widget las repase. Mira legalmente, catálogos varían por país."
+        },
+        {
+          "h": "Los famosos: Naruto, Death Note, Dragon Ball y compañía",
+          "p": "Pokémon está cerca de N4 a N3, frases simples y repetidas. Naruto, Dragon Ball, My Hero Academia y Demon Slayer están más cerca de N3 a N2: habla de combate, jerga y términos inventados. Death Note, Attack on Titan y Jujutsu Kaisen son N2 y más, vocabulario denso u oscuro. Míralos y léelos por amor, estudia lo diario con series tranquilas y revisa cada línea en Yumo."
         }
       ],
       "faqTitle": "Preguntas anime y japonés",
@@ -656,6 +688,10 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         {
           "h": "지치지 않는 방법",
           "p": "첫 번째는 이야기로, 두 번째는 반복되는 단어만 보세요. 전부 찾지 말고 문장을 표시한 뒤 계속 읽고, 막힌 곳 두세 개만 확인하세요. 일본어판을 합법적으로 사고, 번역판이 아닌지 확인하세요."
+        },
+        {
+          "h": "유명 작품: 나루토, 데스노트, 드래곤볼 등",
+          "p": "포켓몬은 N4에서 N3 정도, 쉽고 반복되는 대사가 많아요. 나루토, 드래곤볼, 나의 히어로 아카데미아, 귀멸의 칼날은 N3에서 N2에 가까워요. 전투 말투와 속어, 지어낸 용어가 많아요. 데스노트, 진격의 거인, 주술회전은 N2 이상, 어휘가 빽빽하거나 어두워요. 좋아해서 보고 읽되, 일상 일본어는 잔잔한 작품으로 공부하고 대사는 Yumo에서 확인하세요."
         }
       ],
       "faqTitle": "만화 읽기 질문",
@@ -703,6 +739,10 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         {
           "h": "배움이 되는 시청 방법",
           "p": "일본어 음성은 항상 켜세요. 필요하면 한국어 자막, 가나가 익으면 일본어 자막으로 바꾸세요. 2분에서 5분 장면을 다시 보고 몇 대사를 소리 내어 따라 하고, 반복 단어를 남기면 Yumo 위젯이 복습시켜 줘요. 합법적으로 보고, 카탈로그는 나라마다 달라요."
+        },
+        {
+          "h": "유명 작품: 나루토, 데스노트, 드래곤볼 등",
+          "p": "포켓몬은 N4에서 N3 정도, 쉽고 반복되는 대사가 많아요. 나루토, 드래곤볼, 나의 히어로 아카데미아, 귀멸의 칼날은 N3에서 N2에 가까워요. 전투 말투와 속어, 지어낸 용어가 많아요. 데스노트, 진격의 거인, 주술회전은 N2 이상, 어휘가 빽빽하거나 어두워요. 좋아해서 보고 읽되, 일상 일본어는 잔잔한 작품으로 공부하고 대사는 Yumo에서 확인하세요."
         }
       ],
       "faqTitle": "애니 공부 질문",
@@ -799,6 +839,10 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         {
           "h": "Cách đọc không kiệt sức",
           "p": "Lượt đầu đọc lấy truyện, lượt hai chỉ xem từ lặp lại. Đừng tra tất cả: đánh dấu câu, đọc tiếp, rồi kiểm tra hai ba chỗ bí. Mua bản tiếng Nhật hợp pháp, giấy hoặc ebook, chắc chắn không phải bản dịch."
+        },
+        {
+          "h": "Những bộ nổi tiếng: Naruto, Death Note, Dragon Ball",
+          "p": "Pokémon khoảng N4 đến N3, câu đơn giản và lặp lại. Naruto, Dragon Ball, My Hero Academia và Demon Slayer gần N3 đến N2: thoại chiến đấu, tiếng lóng, thuật ngữ bịa. Death Note, Attack on Titan và Jujutsu Kaisen từ N2 trở lên, từ vựng dày hoặc u tối. Xem và đọc vì đam mê, học tiếng Nhật hằng ngày bằng bộ êm hơn, và kiểm tra câu thoại trong Yumo trước khi dùng."
         }
       ],
       "faqTitle": "Hỏi đáp đọc manga",
@@ -846,6 +890,10 @@ export const ANIME_COPY: Record<Locale, Record<AnimePageKey, LearnCopy>> = {
         {
           "h": "Xem sao cho thành học",
           "p": "Luôn bật tiếng Nhật. Phụ đề tiếng Việt nếu cần, phụ đề tiếng Nhật khi kana vững. Xem lại cảnh 2 đến 5 phút, nói theo vài thoại, giữ từ lặp lại và để widget Yumo ôn. Xem hợp pháp, danh mục thay đổi theo nước."
+        },
+        {
+          "h": "Những bộ nổi tiếng: Naruto, Death Note, Dragon Ball",
+          "p": "Pokémon khoảng N4 đến N3, câu đơn giản và lặp lại. Naruto, Dragon Ball, My Hero Academia và Demon Slayer gần N3 đến N2: thoại chiến đấu, tiếng lóng, thuật ngữ bịa. Death Note, Attack on Titan và Jujutsu Kaisen từ N2 trở lên, từ vựng dày hoặc u tối. Xem và đọc vì đam mê, học tiếng Nhật hằng ngày bằng bộ êm hơn, và kiểm tra câu thoại trong Yumo trước khi dùng."
         }
       ],
       "faqTitle": "Hỏi đáp anime và tiếng Nhật",
