@@ -6,7 +6,10 @@ import { LEARN_COPY, type LearnPageKey } from '@/lib/reference/learn-copy';
 import { jlptGraph } from '@/lib/schema';
 import { FREE_TRANSLATIONS, PRO_PRICE_LABEL, WEB_APP_URL } from '@/lib/site';
 import { LEVELS, LEVEL_LABELS, totalWordsLabel, WORD_COUNTS } from '@/lib/tokens';
-import { PageVisual } from './PageVisuals';
+import { AnimeShelf } from './AnimeVisuals';
+import { exhibitsFor } from './Exhibits';
+import { JpText } from './JpText';
+import { PageArt } from './PageArt';
 import { PhrasesSaas } from './PhrasesSaas';
 import { SaasCta } from './SaasCta';
 import { AppAside, PriceText, RefShell } from './RefShell';
@@ -44,6 +47,7 @@ export function LearnPage({ locale, page }: { locale: Locale; page: LearnPageKey
   const graphFaq = faq.map((item) => ({ q: item.q, a: fill(item.a, { price: PRO_PRICE_LABEL }) }));
   const table = TABLE_COPY[locale];
   const nf = numberFormat(locale);
+  const exhibits = exhibitsFor(page, locale);
 
   return (
     <RefShell
@@ -59,10 +63,11 @@ export function LearnPage({ locale, page }: { locale: Locale; page: LearnPageKey
       })}
       eyebrow={copy.eyebrow}
       h1={copy.h1}
+      art={<PageArt locale={locale} page={page} />}
       intro={
         <>
-          <p className="max-w-prose text-[17px]">{plain(fill(copy.intro, values))}</p>
-          <div className="flex flex-col items-start gap-3 pt-4">
+          <p className="max-w-prose text-[17px]"><JpText text={plain(fill(copy.intro, values))} /></p>
+          <div className="flex flex-col items-start gap-3 pt-4 [&_[data-store-cta]>div]:justify-start [&_[data-store-cta]]:items-start">
             <Stores t={t.cta} />
             {WEB_APP_URL !== '' && (
               <Link
@@ -84,26 +89,32 @@ export function LearnPage({ locale, page }: { locale: Locale; page: LearnPageKey
         />
       }
     >
-      <PageVisual locale={locale} page={page} />
+      {/* Which anime to watch is the question of that page, so its shelf comes first. */}
+      {page === 'anime-to-learn-japanese' && <AnimeShelf locale={locale} page={page} />}
 
-      {copy.sections.map((section, i) => (
-        <section
-          key={section.h}
-          className={
-            i % 2 === 1
-              ? 'mt-10 rounded-2xl border border-line bg-surface p-6 sm:p-8'
-              : 'mt-14'
-          }
-        >
-          <p aria-hidden="true" className="font-sans text-lg font-semibold not-italic text-accent">
-            {String(i + 1).padStart(2, '0')}
-          </p>
-          <h2 className="mt-1 text-2xl font-semibold tracking-tight text-ink">{section.h}</h2>
-          <p className="mt-3 max-w-prose text-[15px] leading-relaxed text-muted">
+      {/* Text on the left, the Japanese it talks about on the right. */}
+      {copy.sections.map((section, i) => {
+        const text = (
+          <p className="max-w-prose text-[16px] leading-relaxed text-muted">
             <PriceText text={fill(section.p, values)} locale={locale} />
           </p>
-        </section>
-      ))}
+        );
+        const exhibit = exhibits[i];
+        return (
+          <section
+            key={section.h}
+            className="mt-14 grid gap-6 border-t border-line pt-12 lg:mt-20 lg:grid-cols-[5fr_7fr] lg:gap-16 lg:pt-16"
+          >
+            <div>
+              <h2 className="text-[26px] font-semibold leading-tight tracking-tight text-ink md:text-[30px]">{section.h}</h2>
+              {exhibit && <div className="mt-4">{text}</div>}
+            </div>
+            {exhibit ? <div className="mt-2 min-w-0">{exhibit}</div> : text}
+          </section>
+        );
+      })}
+
+      {(page === 'read-manga-in-japanese' || page === 'anime-japanese-phrases') && <AnimeShelf locale={locale} page={page} />}
 
       {(page === 'japanese-grammar' || page === 'japanese-for-travel' || page === 'read-manga-in-japanese' || page === 'anime-to-learn-japanese') && (
         <SaasCta locale={locale} />
@@ -112,9 +123,9 @@ export function LearnPage({ locale, page }: { locale: Locale; page: LearnPageKey
       {page === 'japanese-phrases' && <PhrasesSaas locale={locale} />}
 
       {(page === 'japanese-vocabulary' || page === 'jlpt-vocabulary') && (
-        <section className="mt-14">
-          <h2 className="text-2xl font-semibold tracking-tight text-ink">{table.title}</h2>
-          <div className="mt-6 overflow-x-auto">
+        <section className="mt-14 grid gap-6 border-t border-line pt-12 lg:mt-20 lg:grid-cols-[5fr_7fr] lg:gap-16 lg:pt-16">
+          <h2 className="text-[26px] font-semibold leading-tight tracking-tight text-ink md:text-[30px]">{table.title}</h2>
+          <div className="overflow-x-auto">
             <table className="w-full min-w-[420px] border-collapse text-left text-[14px]">
               <thead>
                 <tr className="border-b border-line">

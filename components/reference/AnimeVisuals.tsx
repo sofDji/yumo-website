@@ -206,16 +206,16 @@ function WorkCard({ locale, slug }: { locale: Locale; slug: string }) {
   const [type, trap] = NOTES[slug][locale];
   const ui = UI[locale];
   return (
-    <figure data-work-slug={slug} data-work-search={`${w.name} ${slug.replace(/-/g, ' ')} ${SEARCH_ALIASES[slug] ?? ''}`} className="overflow-hidden rounded-2xl border border-line bg-surface">
-      <div className="relative aspect-[3/4] bg-black/30">
-        <Image src={`/anime/${slug}.svg`} alt={`${ui.alt} ${w.name}`} fill loading="lazy" sizes="(max-width: 640px) 50vw, 280px" className="object-cover" />
+    <figure data-work-slug={slug} data-work-search={`${w.name} ${slug.replace(/-/g, ' ')} ${SEARCH_ALIASES[slug] ?? ''}`} className="w-[42vw] shrink-0 snap-start sm:w-auto">
+      <div className="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface">
+        <Image src={`/anime/${slug}.svg`} alt={`${ui.alt} ${w.name}`} fill loading="lazy" sizes="(max-width: 640px) 42vw, 180px" className="object-cover" />
         <span className="absolute left-3 top-3 rounded-full bg-black/70 px-2 py-1 text-xs font-bold text-white">{w.level}</span>
       </div>
-      <figcaption className="p-4">
-        <p className="font-semibold text-ink">{w.name}</p>
+      <figcaption className="pt-3">
+        <p className="text-[15px] font-semibold leading-snug text-ink">{w.name}</p>
         <p className="mt-1 text-sm text-muted">{type}</p>
         <p className="mt-1 text-xs text-accent">{trap}</p>
-        <p className="mt-3 text-[11px] leading-relaxed text-muted">{ui.credit}{' '}
+        <p className="mt-2 text-[11px] leading-snug text-muted">{ui.credit}{' '}
           <a href={w.source} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">{ui.source}</a>
         </p>
       </figcaption>
@@ -223,14 +223,15 @@ function WorkCard({ locale, slug }: { locale: Locale; slug: string }) {
   );
 }
 
+// A row to swipe on a phone, where a grid of covers would be forty screens
+// tall; a grid from tablet up.
 function WorksGrid({ locale, slugs }: { locale: Locale; slugs: string[] }) {
   return (
-    <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3">
+    <div className="no-scrollbar -mx-6 mt-6 flex snap-x scroll-px-6 gap-3 overflow-x-auto px-6 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-x-4 sm:gap-y-8 sm:overflow-visible sm:px-0 md:grid-cols-4 lg:grid-cols-6">
       {slugs.map((s) => <WorkCard key={s} locale={locale} slug={s} />)}
     </div>
   );
 }
-
 
 function MoreSections({ locale, page }: { locale: Locale; page: AnimePageKey }) {
   const ui = MORE_UI[locale];
@@ -256,87 +257,93 @@ function MoreSections({ locale, page }: { locale: Locale; page: AnimePageKey }) 
   );
 }
 
-export function AnimeVisual({ locale, page }: { locale: Locale; page: AnimePageKey }) {
+function Shelf({ locale, title, intro, slugs }: { locale: Locale; title?: string; intro?: string; slugs: string[] }) {
+  return (
+    <section data-work-section>
+      {title && <h2 className="mt-14 text-[22px] font-semibold tracking-tight text-ink">{title}</h2>}
+      {intro && <p className="mt-3 max-w-prose text-[15px] leading-relaxed text-muted">{intro}</p>}
+      <WorksGrid locale={locale} slugs={slugs} />
+    </section>
+  );
+}
+
+/** The covers: searchable shelves for the anime and manga pages, the cited works for the phrases page. */
+export function AnimeShelf({ locale, page }: { locale: Locale; page: AnimePageKey }) {
   const ui = UI[locale];
-  if (page === 'anime-to-learn-japanese') return (<AnimeSearch locale={locale}><section data-work-section><WorksGrid locale={locale} slugs={ANIME_WORKS} /></section><section data-work-section><h2 className="mt-14 text-lg font-semibold text-ink">{ui.famousTitle}</h2><WorksGrid locale={locale} slugs={FAMOUS_ANIME} /></section><section data-work-section><h2 className="mt-14 text-lg font-semibold text-ink">{ui.trendingTitle}</h2><WorksGrid locale={locale} slugs={TRENDING_ANIME} /></section><section data-work-section><h2 className="mt-14 text-lg font-semibold text-ink">{ui.n1Title}</h2><p className="mt-3 text-[15px] leading-relaxed text-muted">{ui.n1Intro}</p><WorksGrid locale={locale} slugs={N1_ANIME} /></section><MoreSections locale={locale} page={page} /></AnimeSearch>);
-  if (page === 'read-manga-in-japanese') return (<AnimeSearch locale={locale}><section data-work-section><WorksGrid locale={locale} slugs={MANGA_WORKS} /></section><section data-work-section><h2 className="mt-14 text-lg font-semibold text-ink">{ui.famousTitle}</h2><WorksGrid locale={locale} slugs={FAMOUS_MANGA} /></section><section data-work-section><h2 className="mt-14 text-lg font-semibold text-ink">{ui.trendingTitle}</h2><WorksGrid locale={locale} slugs={TRENDING_MANGA} /></section><section data-work-section><h2 className="mt-14 text-lg font-semibold text-ink">{ui.n1Title}</h2><p className="mt-3 text-[15px] leading-relaxed text-muted">{ui.n1Intro}</p><WorksGrid locale={locale} slugs={N1_MANGA} /></section><MoreSections locale={locale} page={page} /></AnimeSearch>);
-  let idx = 0;
+  if (page === 'anime-japanese-phrases') {
+    return <div className="mt-14 border-t border-line lg:mt-20"><Shelf locale={locale} title={ui.works} slugs={PHRASE_WORKS} /></div>;
+  }
+  const anime = page === 'anime-to-learn-japanese';
+  return (
+    <AnimeSearch locale={locale}>
+      <Shelf locale={locale} slugs={anime ? ANIME_WORKS : MANGA_WORKS} />
+      <Shelf locale={locale} title={ui.famousTitle} slugs={anime ? FAMOUS_ANIME : FAMOUS_MANGA} />
+      <Shelf locale={locale} title={ui.trendingTitle} slugs={anime ? TRENDING_ANIME : TRENDING_MANGA} />
+      <Shelf locale={locale} title={ui.n1Title} intro={ui.n1Intro} slugs={anime ? N1_ANIME : N1_MANGA} />
+      <MoreSections locale={locale} page={page} />
+    </AnimeSearch>
+  );
+}
+
+/** One register of anime speech: whole lines first, then the words on their own. */
+export function AnimeRegister({ locale, register }: { locale: Locale; register: 'green' | 'yellow' | 'red' }) {
+  const lines = PHRASE_GROUPS.find((g) => g.key === register)!;
+  const at = REGISTER.findIndex((g) => g.key === register);
+  const first = REGISTER.slice(0, at).reduce((n, g) => n + g.items.length, 0);
   return (
     <>
-      <h2 className="mt-12 text-2xl font-semibold tracking-tight text-ink">{ui.phrasesTitle}</h2>
-      <div className="mt-8 space-y-8">
-        {PHRASE_GROUPS.map((group) => (
-          <section key={group.key}>
-            <h3 className="flex items-center gap-2 text-lg font-semibold text-ink">
-              <span aria-hidden="true" className="inline-block h-3 w-3 rounded-full" style={{ backgroundColor: group.color }} />
-              {ui[group.key]}
-            </h3>
-            <div className="mt-4 grid gap-3 sm:grid-cols-2">
-              {group.items.map(([jp, reading, meaning]) => (
-                <div key={jp} className="rounded-2xl border bg-surface px-5 py-5" style={{ borderColor: group.color + '66' }}>
-                  <p lang="ja" className="font-jp text-xl font-semibold text-ink">{jp}</p>
-                  <p className="mt-1 text-sm text-accent">{reading}</p>
-                  <p className="mt-1 text-sm text-muted">{meaning[locale]}</p>
-                </div>
-              ))}
-            </div>
-          </section>
+      <ul className="border-l-4 pl-5 sm:pl-7" style={{ borderColor: lines.color }}>
+        {lines.items.map(([jp, reading, meaning]) => (
+          <li key={jp} className="py-3 first:pt-0 last:pb-0">
+            <p lang="ja" className="font-jp text-[24px] font-semibold leading-snug text-ink sm:text-[28px]">{jp}</p>
+            <p className="mt-0.5 text-[15px] text-ink">{meaning[locale]}</p>
+            <p className="text-sm text-accent">{reading}</p>
+          </li>
         ))}
-      </div>
-      <h2 className="mt-16 text-2xl font-semibold tracking-tight text-ink">{ui.wordsTitle}</h2>
-      <div className="mt-8 space-y-8">
-        {REGISTER.map((group) => (
-          <section key={group.key}>
-            <h3 className="flex items-center gap-2 text-lg font-semibold text-ink">
-              <span aria-hidden="true" className="inline-block h-3 w-3 rounded-full" style={{ backgroundColor: group.color }} />
-              {ui[group.key]}
-            </h3>
-            <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
-              {group.items.map(([jp, reading]) => {
-                const meaning = MEANINGS[locale][idx++];
-                return (
-                  <div key={jp} className="rounded-2xl border bg-surface px-4 py-5 text-center" style={{ borderColor: group.color + '66' }}>
-                    <p lang="ja" className="font-jp text-2xl font-semibold text-ink">{jp}</p>
-                    <p className="mt-1 text-sm text-accent">{reading}</p>
-                    <p className="mt-1 text-sm text-muted">{meaning}</p>
-                  </div>
-                );
-              })}
-            </div>
-          </section>
+      </ul>
+      <h3 className="mt-10 text-sm font-semibold text-muted">{ui(locale).wordsTitle}</h3>
+      <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-3">
+        {REGISTER[at].items.map(([jp, reading], i) => (
+          <li key={jp}>
+            <p lang="ja" className="font-jp text-xl font-semibold text-ink">{jp}</p>
+            <p className="text-sm text-muted">{MEANINGS[locale][first + i]}</p>
+            <p className="text-sm text-accent">{reading}</p>
+          </li>
         ))}
-      </div>
-      <section className="mt-14 rounded-2xl border border-line bg-surface p-6 sm:p-8">
-        <h2 className="text-2xl font-semibold tracking-tight text-ink">{ui.brk}</h2>
-        <p lang="ja" className="font-jp mt-4 text-xl text-ink">今日は楽しかったね。</p>
-        <p className="mt-1 text-sm text-accent">kyō wa tanoshikatta ne.</p>
-        <p className="mt-1 text-sm text-muted">{{en:'Today was fun, right?',fr:'Aujourd’hui c’était amusant, hein ?',de:'Heute war schön, oder?',es:'Hoy fue divertido, ¿verdad?',ko:'오늘 즐거웠지?',vi:'Hôm nay vui nhỉ?'}[locale]}</p>
-        <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
-          {BREAKDOWN.map(([jp, reading, meaning]) => (
-            <div key={jp} className="rounded-xl border border-line px-3 py-4 text-center">
-              <p lang="ja" className="font-jp text-xl font-semibold text-ink">{jp}</p>
-              <p className="mt-1 text-xs text-accent">{reading}</p>
-              <p className="mt-1 text-xs text-muted">{meaning[locale]}</p>
-            </div>
-          ))}
-        </div>
-        <SaasCta locale={locale} />
-        <h3 className="mt-8 text-lg font-semibold text-ink">{ui.tones}</h3>
-        <ul className="mt-3 space-y-2">
-          {TONES.map(([jp, label], ti) => (
-            <li key={jp} className="flex flex-wrap items-baseline gap-x-3">
-              <span className="rounded-full border border-accent/60 px-2 py-0.5 text-xs font-semibold text-accent">{label[locale]}</span>
-              <span>
-                <span lang="ja" className="font-jp block text-[15px] text-ink">{jp}</span>
-                <span className="block text-sm text-accent">{TONE_ROMAJI[ti]}</span>
-                <span className="block text-sm text-muted">{TONE_MEANING[locale]}</span>
-              </span>
-            </li>
-          ))}
-        </ul>
-      </section>
-      <h2 className="mt-14 text-lg font-semibold text-ink">{ui.works}</h2>
-      <WorksGrid locale={locale} slugs={PHRASE_WORKS} />
+      </ul>
+    </>
+  );
+}
+const ui = (locale: Locale) => UI[locale];
+
+/** One line taken apart, then the same line in three tones. */
+export function AnimeTones({ locale }: { locale: Locale }) {
+  return (
+    <>
+      <h3 className="text-sm font-semibold text-muted">{ui(locale).brk}</h3>
+      <ul className="mt-4 grid grid-cols-2 gap-x-5 gap-y-5 sm:grid-cols-[1fr_1fr_1.7fr_1fr]">
+        {BREAKDOWN.map(([jp, reading, meaning]) => (
+          <li key={jp}>
+            <p lang="ja" className="font-jp whitespace-nowrap text-[28px] font-semibold leading-tight text-ink sm:text-[32px]">{jp}</p>
+            <p className="mt-1.5 text-sm text-accent">{reading}</p>
+            <p className="text-sm leading-snug text-muted">{meaning[locale]}</p>
+          </li>
+        ))}
+      </ul>
+      <h3 className="mt-10 text-sm font-semibold text-muted">{ui(locale).tones}</h3>
+      <ul className="mt-2 divide-y divide-line">
+        {TONES.map(([jp, label], ti) => (
+          <li key={jp} className="grid gap-1 py-4 sm:grid-cols-[110px_1fr] sm:gap-4">
+            <span className="text-[15px] font-semibold text-ink">{label[locale]}</span>
+            <span>
+              <span lang="ja" className="font-jp block text-lg font-semibold text-ink">{jp}</span>
+              <span className="block text-sm text-accent">{TONE_ROMAJI[ti]}</span>
+              <span className="block text-sm text-muted">{TONE_MEANING[locale]}</span>
+            </span>
+          </li>
+        ))}
+      </ul>
+      <SaasCta locale={locale} />
     </>
   );
 }

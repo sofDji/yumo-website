@@ -235,3 +235,18 @@ textarea:focus-visible { outline: none; }
 @media (prefers-reduced-motion: reduce) {
   .pop-in:not([hidden]) { animation: none; }
 }
+
+/* The noren on the phrases page: five panels hanging from their rod, each a
+   beat behind the last, like cloth in a doorway. */
+.noren-panel {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: noren-sway 6s ease-in-out infinite;
+}
+@keyframes noren-sway {
+  0%, 100% { transform: skewX(-0.8deg); }
+  50% { transform: skewX(1.4deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .noren-panel { animation: none; }
+}

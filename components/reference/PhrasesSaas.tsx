@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { localePath, type Locale } from '@/lib/i18n';
-import { WEB_APP_URL } from '@/lib/site';
+import { JpText } from './JpText';
 import { SaasCta } from './SaasCta';
 
 // The SaaS translator, shown on the phrases page: a real sentence cut into
@@ -10,11 +10,11 @@ import { SaasCta } from './SaasCta';
 
 type Word = { jp: string; reading: string; meaning: string; role: string };
 type Copy = {
-  eyebrow: string; title: string; lede: string; sentenceMeaning: string;
+  title: string; lede: string; sentenceMeaning: string;
   words: Word[]; whyTitle: string; why: string;
   exampleLabel: string; example: string; exampleMeaning: string;
-  tonesTitle: string; tones: [string, string][]; freeNote: string;
-  cta: string; more: string; alt: string; caption: string;
+  tonesTitle: string; tones: [string, string][];
+  more: string; alt: string; caption: string;
 };
 
 const JP = ['一緒に', '映画', 'を', '見ません', 'か'];
@@ -22,7 +22,6 @@ const READINGS = ['issho ni', 'eiga', 'o', 'mimasen', 'ka'];
 
 const COPY: Record<Locale, Copy> = {
   en: {
-    eyebrow: 'Yumo on the web · app.yumo.lol',
     title: 'Do not just translate a phrase. Understand every word in it',
     lede: 'The Yumo translator cuts any Japanese sentence into words and explains each one in detail: meaning, word type, role in the sentence and verb pieces, with an example for the word you are looking at. That is how a phrase stops being a block to memorise and becomes Japanese you can rebuild yourself.',
     sentenceMeaning: 'Will you watch a movie with me?',
@@ -40,14 +39,11 @@ const COPY: Record<Locale, Copy> = {
     exampleMeaning: 'We watch a movie together.',
     tonesTitle: 'The same phrase in 3 tones',
     tones: [['Casual', '一緒に映画見ない？'], ['Polite', '一緒に映画を見ませんか？'], ['Formal', 'ご一緒に映画をご覧になりませんか？']],
-    freeNote: '3 free translations a week, in both directions, by text or voice. Pro+ removes the limit.',
-    cta: 'Try the translator on app.yumo.lol',
     more: 'See everything the translator does',
     alt: 'The Yumo web translator breaking a Japanese sentence down word by word with meanings and an example',
     caption: 'Yumo on the web: every word explained, with an example.',
   },
   fr: {
-    eyebrow: 'Yumo sur le web · app.yumo.lol',
     title: 'Ne traduis pas seulement une phrase. Comprends chaque mot dedans',
     lede: 'Le traducteur Yumo découpe n’importe quelle phrase japonaise en mots et explique chacun en détail : signification, type de mot, rôle dans la phrase et morceaux du verbe, avec un exemple pour le mot que tu regardes. La phrase arrête d’être un bloc à mémoriser et devient du japonais que tu peux reconstruire toi-même.',
     sentenceMeaning: 'Tu veux regarder un film avec moi ?',
@@ -65,14 +61,11 @@ const COPY: Record<Locale, Copy> = {
     exampleMeaning: 'On regarde un film ensemble.',
     tonesTitle: 'La même phrase en 3 tons',
     tones: [['Familier', '一緒に映画見ない？'], ['Poli', '一緒に映画を見ませんか？'], ['Formel', 'ご一緒に映画をご覧になりませんか？']],
-    freeNote: '3 traductions gratuites par semaine, dans les deux sens, en texte ou à la voix. Pro+ enlève la limite.',
-    cta: 'Essayer le traducteur sur app.yumo.lol',
     more: 'Voir tout ce que fait le traducteur',
     alt: 'Le traducteur web Yumo qui découpe une phrase japonaise mot à mot avec significations et exemple',
     caption: 'Yumo sur le web : chaque mot expliqué, avec un exemple.',
   },
   de: {
-    eyebrow: 'Yumo im Web · app.yumo.lol',
     title: 'Übersetze einen Satz nicht nur. Verstehe jedes Wort darin',
     lede: 'Der Yumo-Übersetzer zerlegt jeden japanischen Satz in Wörter und erklärt jedes im Detail: Bedeutung, Wortart, Rolle im Satz und Verbteile, mit einem Beispiel für das Wort, das du gerade ansiehst. So ist ein Satz kein Block mehr zum Auswendiglernen, sondern Japanisch, das du selbst neu bauen kannst.',
     sentenceMeaning: 'Willst du mit mir einen Film schauen?',
@@ -90,14 +83,11 @@ const COPY: Record<Locale, Copy> = {
     exampleMeaning: 'Wir schauen zusammen einen Film.',
     tonesTitle: 'Derselbe Satz in 3 Tonlagen',
     tones: [['Locker', '一緒に映画見ない？'], ['Höflich', '一緒に映画を見ませんか？'], ['Formell', 'ご一緒に映画をご覧になりませんか？']],
-    freeNote: '3 kostenlose Übersetzungen pro Woche, in beide Richtungen, per Text oder Stimme. Pro+ hebt die Grenze auf.',
-    cta: 'Übersetzer auf app.yumo.lol testen',
     more: 'Alles sehen, was der Übersetzer kann',
     alt: 'Der Yumo-Webübersetzer zerlegt einen japanischen Satz Wort für Wort mit Bedeutungen und Beispiel',
     caption: 'Yumo im Web: jedes Wort erklärt, mit Beispiel.',
   },
   es: {
-    eyebrow: 'Yumo en la web · app.yumo.lol',
     title: 'No traduzcas solo una frase. Entiende cada palabra dentro de ella',
     lede: 'El traductor de Yumo corta cualquier frase japonesa en palabras y explica cada una en detalle: significado, tipo de palabra, papel en la frase y piezas del verbo, con un ejemplo para la palabra que estás mirando. La frase deja de ser un bloque para memorizar y se convierte en japonés que puedes reconstruir tú.',
     sentenceMeaning: '¿Quieres ver una película conmigo?',
@@ -115,14 +105,11 @@ const COPY: Record<Locale, Copy> = {
     exampleMeaning: 'Vemos una película juntos.',
     tonesTitle: 'La misma frase en 3 tonos',
     tones: [['Informal', '一緒に映画見ない？'], ['Cortés', '一緒に映画を見ませんか？'], ['Formal', 'ご一緒に映画をご覧になりませんか？']],
-    freeNote: '3 traducciones gratis por semana, en ambos sentidos, por texto o voz. Pro+ quita el límite.',
-    cta: 'Probar el traductor en app.yumo.lol',
     more: 'Ver todo lo que hace el traductor',
     alt: 'El traductor web de Yumo descompone una frase japonesa palabra por palabra con significados y un ejemplo',
     caption: 'Yumo en la web: cada palabra explicada, con un ejemplo.',
   },
   ko: {
-    eyebrow: '웹에서 쓰는 Yumo · app.yumo.lol',
     title: '문장만 번역하지 마세요. 그 안의 모든 단어를 이해하세요',
     lede: 'Yumo 번역기는 일본어 문장을 단어로 쪼개서 하나하나 자세히 설명해요. 뜻, 품사, 문장 속 역할, 동사의 조각까지 보여 주고, 보고 있는 단어의 예문도 만들어 줘요. 문장이 외워야 할 덩어리가 아니라, 직접 다시 만들 수 있는 일본어가 돼요.',
     sentenceMeaning: '나랑 같이 영화 볼래요?',
@@ -140,14 +127,11 @@ const COPY: Record<Locale, Copy> = {
     exampleMeaning: '같이 영화를 봐요.',
     tonesTitle: '같은 문장, 3가지 말투',
     tones: [['친근하게', '一緒に映画見ない？'], ['정중하게', '一緒に映画を見ませんか？'], ['격식 있게', 'ご一緒に映画をご覧になりませんか？']],
-    freeNote: '주 3회 무료 번역, 양방향 모두, 텍스트와 음성으로 돼요. Pro+는 제한이 없어요.',
-    cta: 'app.yumo.lol에서 번역기 써 보기',
     more: '번역기가 하는 일 전부 보기',
     alt: '일본어 문장을 단어별로 쪼개 뜻과 예문을 보여 주는 Yumo 웹 번역기',
     caption: '웹 Yumo: 모든 단어를 예문과 함께 설명해요.',
   },
   vi: {
-    eyebrow: 'Yumo trên web · app.yumo.lol',
     title: 'Đừng chỉ dịch một câu. Hãy hiểu từng từ trong câu',
     lede: 'Trình dịch Yumo cắt mọi câu tiếng Nhật thành từng từ và giải thích chi tiết từng từ: nghĩa, loại từ, vai trò trong câu và các mảnh của động từ, kèm ví dụ cho từ bạn đang xem. Câu nói không còn là một khối phải học thuộc, mà thành tiếng Nhật bạn tự dựng lại được.',
     sentenceMeaning: 'Bạn xem phim cùng mình nhé?',
@@ -165,8 +149,6 @@ const COPY: Record<Locale, Copy> = {
     exampleMeaning: 'Chúng mình cùng xem một bộ phim.',
     tonesTitle: 'Cùng một câu, 3 sắc thái',
     tones: [['Thân mật', '一緒に映画見ない？'], ['Lịch sự', '一緒に映画を見ませんか？'], ['Trang trọng', 'ご一緒に映画をご覧になりませんか？']],
-    freeNote: '3 lượt dịch miễn phí mỗi tuần, cả hai chiều, bằng chữ hoặc giọng nói. Pro+ bỏ giới hạn.',
-    cta: 'Thử trình dịch tại app.yumo.lol',
     more: 'Xem trình dịch làm được những gì',
     alt: 'Trình dịch web Yumo tách một câu tiếng Nhật từng từ với nghĩa và ví dụ',
     caption: 'Yumo trên web: từng từ được giải thích kèm ví dụ.',
@@ -178,80 +160,73 @@ const TONE_ROMAJI = ['issho ni eiga minai?', 'issho ni eiga o mimasen ka?', 'go-
 export function PhrasesSaas({ locale }: { locale: Locale }) {
   const c = COPY[locale];
   return (
-    <section className="mt-16 rounded-2xl border border-accent/40 bg-surface p-6 sm:p-8">
-      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">{c.eyebrow}</p>
-      <h2 className="mt-2 text-2xl font-semibold tracking-tight text-ink">{c.title}</h2>
-      <p className="mt-3 max-w-prose text-[15px] leading-relaxed text-muted">{c.lede}</p>
-
-      <figure className="mt-8">
-        <div className="relative aspect-[8/5] overflow-hidden rounded-2xl border border-line bg-black">
-          <Image
-            src={`/translator/web-${locale}.webp`}
-            alt={c.alt}
-            fill
-            sizes="(max-width: 768px) 100vw, 832px"
-            className="object-cover object-top"
-          />
+    <section className="mt-14 border-t border-line pt-12 lg:mt-20 lg:pt-16">
+      <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
+        <div>
+          <h2 className="text-[26px] font-semibold leading-tight tracking-tight text-ink md:text-[30px]">{c.title}</h2>
+          <p className="mt-4 max-w-prose text-[16px] leading-relaxed text-muted">{c.lede}</p>
         </div>
-        <figcaption className="mt-2 text-sm text-muted">{c.caption}</figcaption>
-      </figure>
-
-      <p lang="ja" className="font-jp mt-8 text-2xl font-semibold text-ink sm:text-3xl">
-        一緒に映画を見ませんか？
-      </p>
-      <p className="mt-1 text-sm text-accent">issho ni eiga o mimasen ka?</p>
-      <p className="mt-1 text-[15px] text-muted">{c.sentenceMeaning}</p>
-
-      <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-        {c.words.map((w) => (
-          <div key={w.jp} className="rounded-2xl border border-line bg-black/30 px-4 py-4">
-            <p lang="ja" className="font-jp text-2xl font-semibold text-ink">{w.jp}</p>
-            <p className="mt-1 text-sm text-accent">{w.reading}</p>
-            <p className="mt-2 text-sm font-medium text-ink">{w.meaning}</p>
-            <p className="mt-1 text-xs leading-relaxed text-muted">{w.role}</p>
+        <figure>
+          <div className="relative aspect-[8/5] overflow-hidden rounded-2xl border border-line bg-black">
+            <Image
+              src={`/translator/web-${locale}.webp`}
+              alt={c.alt}
+              fill
+              sizes="(max-width: 1024px) 100vw, 520px"
+              className="object-cover object-top"
+            />
           </div>
-        ))}
+          <figcaption className="mt-3 text-sm text-muted">{c.caption}</figcaption>
+        </figure>
+      </div>
+
+      {/* The sentence itself is the heading of its breakdown: each word stands over its own notes. */}
+      <div className="mt-14">
+        <p className="text-[19px] font-medium text-ink">{c.sentenceMeaning}</p>
+        <ul className="mt-6 grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 lg:grid-cols-[1.2fr_1fr_1fr_1.5fr_1.1fr]">
+          {c.words.map((w) => (
+            <li key={w.jp}>
+              <p lang="ja" className="font-jp whitespace-nowrap text-[34px] font-semibold leading-tight text-ink lg:text-[46px]">{w.jp}</p>
+              <p className="mt-3 text-sm text-accent">{w.reading}</p>
+              <p className="mt-1 text-[15px] font-medium text-ink">{w.meaning}</p>
+              <p className="mt-1 text-sm leading-relaxed text-muted">{w.role}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="mt-14 grid gap-12 lg:grid-cols-2 lg:gap-16">
+        <div>
+          <h3 className="text-xl font-semibold tracking-tight text-ink">{c.whyTitle}</h3>
+          <p className="mt-3 max-w-prose text-[16px] leading-relaxed text-muted"><JpText text={c.why} /></p>
+          <p className="mt-8 text-sm text-muted"><JpText text={c.exampleLabel} /></p>
+          <p lang="ja" className="font-jp mt-1 text-[24px] font-semibold text-ink">{c.example}</p>
+          <p className="mt-1 text-[15px] text-ink">{c.exampleMeaning}</p>
+          <p className="text-sm text-accent">issho ni eiga o mimasu.</p>
+        </div>
+        <div>
+          <h3 className="text-xl font-semibold tracking-tight text-ink">{c.tonesTitle}</h3>
+          <ul className="mt-2 divide-y divide-line">
+            {c.tones.map(([label, sentence], ti) => (
+              <li key={label} className="grid gap-1 py-4 sm:grid-cols-[110px_1fr] sm:gap-4">
+                <span className="text-[15px] font-semibold text-ink">{label}</span>
+                <span>
+                  <span lang="ja" className="font-jp block text-lg font-semibold leading-snug text-ink">{sentence}</span>
+                  <span className="mt-0.5 block text-sm text-accent">{TONE_ROMAJI[ti]}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
 
       <SaasCta locale={locale} />
-
-      <h3 className="mt-8 text-lg font-semibold text-ink">{c.whyTitle}</h3>
-      <p className="mt-2 max-w-prose text-[15px] leading-relaxed text-muted">{c.why}</p>
-
-      <div className="mt-6 rounded-2xl border border-line bg-black/30 px-5 py-4">
-        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">{c.exampleLabel}</p>
-        <p lang="ja" className="font-jp mt-2 text-xl font-semibold text-ink">{c.example}</p>
-        <p className="mt-1 text-sm text-accent">issho ni eiga o mimasu.</p>
-        <p className="mt-1 text-sm text-muted">{c.exampleMeaning}</p>
-      </div>
-
-      <h3 className="mt-8 text-lg font-semibold text-ink">{c.tonesTitle}</h3>
-      <div className="mt-4 grid gap-3 sm:grid-cols-3">
-        {c.tones.map(([label, sentence], ti) => (
-          <div key={label} className="rounded-2xl border border-line bg-black/30 px-4 py-4">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">{label}</p>
-            <p lang="ja" className="font-jp mt-2 text-[15px] font-medium leading-relaxed text-ink">{sentence}</p>
-            <p className="mt-1 text-sm text-accent">{TONE_ROMAJI[ti]}</p>
-            <p className="mt-1 text-sm text-muted">{c.sentenceMeaning}</p>
-          </div>
-        ))}
-      </div>
-
-      <p className="mt-6 text-sm text-muted">{c.freeNote}</p>
-      <div className="mt-5 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
-        <Link
-          href={WEB_APP_URL}
-          className="rounded-full bg-accent px-5 py-3 text-sm font-semibold text-black transition-opacity hover:opacity-90"
-        >
-          {c.cta}
-        </Link>
-        <Link
-          href={localePath(locale, 'japanese-translator')}
-          className="text-sm font-medium text-accent underline-offset-4 hover:underline"
-        >
-          {c.more}
-        </Link>
-      </div>
+      <Link
+        href={localePath(locale, 'japanese-translator')}
+        className="mt-5 inline-block text-sm font-medium text-accent underline-offset-4 hover:underline"
+      >
+        {c.more}
+      </Link>
     </section>
   );
 }

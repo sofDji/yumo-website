@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { Footer } from '@/components/chrome/Footer';
 import { NavBar } from '@/components/chrome/NavBar';
 import { Rich } from '@/components/jlpt/Rich';
+import { JpText } from './JpText';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { LocalPrice } from '@/components/ui/LocalPrice';
 import { getDictionary, localePath, type Locale } from '@/lib/i18n';
@@ -34,6 +35,7 @@ export function RefShell({
   children,
   after,
   current,
+  art,
 }: {
   locale: Locale;
   navPath: string;
@@ -45,6 +47,8 @@ export function RefShell({
   faq: Qa[];
   children: ReactNode;
   after?: ReactNode;
+  /** The page's drawing. With one, the page is wider and opens on two columns. */
+  art?: ReactNode;
   /** Which reference this is, so the links below leave it out. */
   current: 'hiragana' | 'katakana' | 'jlpt/n5-kanji' | 'japanese-widget' | 'japanese-translator' | 'learn-japanese' | 'japanese-vocabulary' | 'japanese-flashcards' | 'japanese-for-beginners' | 'japanese-phrases' | 'japanese-numbers' | 'jlpt-vocabulary' | 'japanese-for-travel' | 'japanese-grammar' | 'jlpt-preparation' | 'anime-japanese-phrases' | 'read-manga-in-japanese' | 'anime-to-learn-japanese';
 }) {
@@ -54,18 +58,30 @@ export function RefShell({
     <>
       <NavBar locale={locale} t={t.nav} path={navPath} />
 
-      <main className="mx-auto w-full max-w-4xl px-6 py-20">
+      <main className={`mx-auto w-full px-6 py-20 ${art ? 'max-w-6xl' : 'max-w-4xl'}`}>
         <JsonLd data={graph} />
 
-        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-accent">{eyebrow}</p>
-        <h1 className="text-[34px] font-semibold leading-tight tracking-tight md:text-[42px]">{h1}</h1>
-        <div className="mt-8 space-y-5 text-[16px] leading-relaxed text-muted">{intro}</div>
+        {art ? (
+          <header className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <h1 className="text-[36px] font-semibold leading-[1.1] tracking-tight md:text-[52px]">{h1}</h1>
+              <div className="mt-6 space-y-5 text-[16px] leading-relaxed text-muted">{intro}</div>
+            </div>
+            {art}
+          </header>
+        ) : (
+          <>
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-accent">{eyebrow}</p>
+            <h1 className="text-[34px] font-semibold leading-tight tracking-tight md:text-[42px]">{h1}</h1>
+            <div className="mt-8 space-y-5 text-[16px] leading-relaxed text-muted">{intro}</div>
+          </>
+        )}
 
         {children}
 
-        <section className="mt-20 border-t border-line pt-12">
+        <section className={`mt-20 border-t border-line pt-12 ${art ? 'lg:grid lg:grid-cols-[5fr_7fr] lg:gap-16' : ''}`}>
           <h2 className="text-2xl font-semibold tracking-tight text-ink">{faqTitle}</h2>
-          <dl className="mt-8 space-y-7">
+          <dl className={`mt-8 space-y-7 ${art ? 'lg:mt-0' : ''}`}>
             {faq.map((item) => (
               <div key={item.q}>
                 <dt className="text-[15px] font-medium text-ink">{item.q}</dt>
@@ -105,13 +121,13 @@ export function Intro({ paragraphs }: { paragraphs: string[] }) {
  * home page shows. The JSON-LD gets the US price through fill() instead.
  */
 export function PriceText({ text, locale }: { text: string; locale: Locale }) {
-  if (!text.includes('{price}')) return <>{text}</>;
+  if (!text.includes('{price}')) return <JpText text={text} />;
   const [before, after] = text.split('{price}');
   return (
     <>
-      {before}
+      <JpText text={before} />
       <LocalPrice locale={locale} />
-      {after}
+      <JpText text={after} />
     </>
   );
 }
@@ -167,7 +183,7 @@ export function AppAside({ locale, app }: { locale: Locale; app: { title: string
   return (
     <aside className="mt-16 rounded-2xl border border-line bg-surface p-8 shadow-soft">
       <h2 className="text-xl font-semibold tracking-tight text-ink">{app.title}</h2>
-      <p className="mt-3 text-[15px] leading-relaxed text-muted">{app.body}</p>
+      <p className="mt-3 text-[15px] leading-relaxed text-muted"><PriceText text={app.body} locale={locale} /></p>
       <Link
         href={localePath(locale)}
         className="mt-6 inline-block rounded-xl bg-ink px-5 py-3 text-sm font-medium text-ground transition-opacity hover:opacity-90"
