@@ -76,13 +76,13 @@ export function AnimeSearch({ locale, children }: { locale: Locale; children: Re
             }}
             placeholder={copy.placeholder}
             autoComplete="off"
-            className="min-w-0 flex-1 rounded-xl border border-line bg-black/30 px-4 py-3 text-[15px] text-ink placeholder:text-muted focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/60"
+            className="min-w-0 flex-1 rounded-xl border border-line bg-black/30 px-4 py-3 text-[15px] text-ink placeholder:text-muted hover:border-muted/50 focus:border-muted/60 focus:outline-none focus-visible:outline-none focus:ring-2 focus:ring-ink/20"
           />
           {query !== '' && (
             <button
               type="button"
               onClick={clear}
-              className="shrink-0 rounded-xl border border-accent/60 px-3 py-3 text-sm font-semibold text-accent focus:outline-none focus:ring-2 focus:ring-accent/60"
+              className="shrink-0 rounded-xl border border-line px-3 py-3 text-sm font-semibold text-ink hover:border-muted/50 focus:outline-none focus-visible:outline-none focus:ring-2 focus:ring-ink/20"
             >
               {copy.clear}
             </button>
@@ -101,7 +101,7 @@ export function AnimeSearch({ locale, children }: { locale: Locale; children: Re
           <button
             type="button"
             onClick={clear}
-            className="mt-4 rounded-full bg-accent px-4 py-2 text-sm font-bold text-black focus:outline-none focus:ring-2 focus:ring-accent/60"
+            className="mt-4 rounded-full bg-accent px-4 py-2 text-sm font-bold text-black focus:outline-none focus-visible:outline-none focus:ring-2 focus:ring-ink/30"
           >
             {copy.clear}
           </button>
