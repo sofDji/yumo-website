@@ -21,7 +21,7 @@ export function HomeScreen({ word, locale }: { word: SiteWord; locale: Locale })
             {word.kanji}
           </p>
           <p className="mt-[2.4cqw] font-jp text-[3.8cqw] leading-tight text-white/90">{word.kana}</p>
-          <p className="text-[3.3cqw] italic leading-tight text-white/80">{word.romaji}</p>
+          <p className="text-[3.3cqw] not-italic leading-tight text-white/80">{word.romaji}</p>
           <p className="mt-[1.6cqw] text-[4cqw] font-medium leading-snug">{word.meaning[locale]}</p>
         </div>
       </Panel>

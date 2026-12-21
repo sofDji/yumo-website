@@ -23,7 +23,7 @@ export function WidgetSection({
       eyebrow={t.eyebrow}
       title={
         <>
-          {t.titleLead} <span className="font-serif font-normal italic">{t.titleAccent}</span>
+          {t.titleLead} <span className="font-sans font-semibold not-italic">{t.titleAccent}</span>
           {t.titleTail ? ` ${t.titleTail}` : ''}
         </>
       }

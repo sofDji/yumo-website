@@ -87,7 +87,7 @@ function Tier({
             sits beside, so it wears the page's accent voice rather than the
             small grey type it used to. */}
         {suffix && (
-          <span className="ml-2 font-serif text-2xl font-normal italic text-accent">{suffix}</span>
+          <span className="ml-2 font-sans text-2xl font-semibold not-italic text-accent">{suffix}</span>
         )}
       </p>
 
@@ -152,7 +152,7 @@ export function Pricing({
       eyebrow={t.eyebrow}
       title={
         <>
-          {t.titleLead} <span className="font-serif font-normal italic">{t.titleAccent}</span>
+          {t.titleLead} <span className="font-sans font-semibold not-italic">{t.titleAccent}</span>
         </>
       }
       lede={t.lede}

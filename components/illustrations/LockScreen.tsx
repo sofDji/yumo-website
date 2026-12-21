@@ -48,7 +48,7 @@ export function LockScreen({ word, locale, t }: { word: SiteWord; locale: Locale
           </span>
           は法律で禁止すべきだ。
         </p>
-        <p lang="ja-Latn" className="mt-[1.4cqw] text-[3cqw] italic leading-tight text-white/75">
+        <p lang="ja-Latn" className="mt-[1.4cqw] text-[3cqw] not-italic leading-tight text-white/75">
           <span style={{ color: LIVE_LIME }} className="font-bold">
             getsuyoubi
           </span>{' '}

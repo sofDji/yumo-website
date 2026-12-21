@@ -12,7 +12,7 @@ export function PrivacySection({ locale, t }: { locale: Locale; t: Dictionary['p
           <div>
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-accent">{t.eyebrow}</p>
             <h2 className="text-[30px] font-semibold leading-[1.15] tracking-tight md:text-[34px]">
-              {t.titleLead} <span className="font-serif font-normal italic text-accent">{t.titleAccent}</span>
+              {t.titleLead} <span className="font-sans font-semibold not-italic text-accent">{t.titleAccent}</span>
             </h2>
             {/* Always the English policy: it is the binding version and the one
                 the App Store listing cites. */}

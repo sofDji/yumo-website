@@ -46,7 +46,7 @@ export function LearnSection({
       eyebrow={c.eyebrow}
       title={
         <>
-          {c.titleLead} <span className="font-serif font-normal italic text-accent">{c.titleAccent}</span>
+          {c.titleLead} <span className="font-sans font-semibold not-italic text-accent">{c.titleAccent}</span>
         </>
       }
       lede={fill(c.lede, { total })}

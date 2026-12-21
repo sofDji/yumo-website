@@ -35,7 +35,7 @@ export function TranslatorSection({
       eyebrow={t.eyebrow}
       title={
         <>
-          {t.titleLead} <span className="font-serif font-normal italic text-accent">{t.titleAccent}</span>
+          {t.titleLead} <span className="font-sans font-semibold not-italic text-accent">{t.titleAccent}</span>
         </>
       }
       lede={t.lede}

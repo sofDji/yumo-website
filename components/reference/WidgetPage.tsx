@@ -66,7 +66,7 @@ export function WidgetPage({ locale }: { locale: Locale }) {
         <ol className="mt-8 space-y-7">
           {copy.steps.map((step, i) => (
             <li key={step.h} className="flex gap-4">
-              <span className="mt-0.5 font-serif text-lg italic text-accent">{i + 1}</span>
+              <span className="mt-0.5 font-sans text-lg font-semibold not-italic text-accent">{i + 1}</span>
               <div>
                 <h3 className="text-[15px] font-medium text-ink">{step.h}</h3>
                 <p className="mt-2 text-[15px] leading-relaxed text-muted">{step.p}</p>

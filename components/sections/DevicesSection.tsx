@@ -46,7 +46,7 @@ export function DevicesSection({ locale }: { locale: Locale }) {
       eyebrow={t.dEyebrow}
       title={
         <>
-          {t.dLead} <span className="font-serif font-normal italic text-accent">{t.dAccent}</span>
+          {t.dLead} <span className="font-sans font-semibold not-italic text-accent">{t.dAccent}</span>
         </>
       }
       lede={WEB_SALES ? t.dLedeSales : t.dLede}

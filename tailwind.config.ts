@@ -18,8 +18,7 @@ const config: Config = {
         n1: '#F43F5E',
       },
       fontFamily: {
-        sans: ['var(--font-sans)', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        serif: ['var(--font-serif)', 'Georgia', 'serif'],
+        sans: ['var(--font-sans)', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         // No webfont for Japanese. Google serves Zen Kaku Gothic New as 364
         // @font-face rules over 367 woff2 files (4.2 MB, 267 KB of
         // render-blocking CSS) because CJK fonts ship unicode-range subsets.

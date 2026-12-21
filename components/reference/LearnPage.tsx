@@ -95,7 +95,7 @@ export function LearnPage({ locale, page }: { locale: Locale; page: LearnPageKey
               : 'mt-14'
           }
         >
-          <p aria-hidden="true" className="font-serif text-lg italic text-accent">
+          <p aria-hidden="true" className="font-sans text-lg font-semibold not-italic text-accent">
             {String(i + 1).padStart(2, '0')}
           </p>
           <h2 className="mt-1 text-2xl font-semibold tracking-tight text-ink">{section.h}</h2>

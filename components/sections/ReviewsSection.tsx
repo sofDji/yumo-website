@@ -30,7 +30,7 @@ export function ReviewsSection({
             </div>
           </div>
           <h2 className="text-[34px] font-semibold leading-tight tracking-[-0.025em] md:text-[44px]">
-            {t.titleLead} <span className="font-serif font-normal italic text-accent">{t.titleAccent}</span> {t.titleEnd}
+            {t.titleLead} <span className="font-sans font-semibold not-italic text-accent">{t.titleAccent}</span> {t.titleEnd}
           </h2>
         </div>
       </Reveal>
