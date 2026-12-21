@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { localePath, type Locale } from '@/lib/i18n';
 import { WEB_APP_URL } from '@/lib/site';
+import { SaasCta } from './SaasCta';
 
 // The SaaS translator, shown on the phrases page: a real sentence cut into
 // words, each card with reading, meaning and role, then the same sentence in
@@ -211,6 +212,8 @@ export function PhrasesSaas({ locale }: { locale: Locale }) {
           </div>
         ))}
       </div>
+
+      <SaasCta locale={locale} />
 
       <h3 className="mt-8 text-lg font-semibold text-ink">{c.whyTitle}</h3>
       <p className="mt-2 max-w-prose text-[15px] leading-relaxed text-muted">{c.why}</p>
