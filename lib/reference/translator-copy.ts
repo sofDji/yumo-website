@@ -80,9 +80,9 @@ export interface TranslatorCopy {
 
 export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
   en: {
-    title: 'Japanese Translator that Explains Every Word',
+    title: 'Free Japanese Translator: Every Word Explained',
     description:
-      'Translate into Japanese and see how it is built: every word explained, casual, polite or formal, with kanji, kana and romaji. Free, online or on iPhone.',
+      'Free Japanese translator: type a sentence, get natural Japanese with kanji, kana and romaji, then every word explained. Casual, polite or formal, online or on iPhone.',
     eyebrow: 'Yumo Translator',
     h1: 'A Japanese translator that explains every word',
     intro: [
@@ -215,7 +215,7 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
     ],
   },
   fr: {
-    title: 'Traducteur japonais qui explique chaque mot',
+    title: 'Traducteur japonais gratuit : chaque mot expliqué',
     description:
       'Traduisez en japonais et comprenez la phrase : chaque mot expliqué, en familier, poli ou soutenu, avec kanji, kana et romaji. En ligne ou sur iPhone.',
     eyebrow: 'Le Traducteur Yumo',
@@ -350,7 +350,7 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
     ],
   },
   de: {
-    title: 'Japanisch-Übersetzer, der jedes Wort erklärt',
+    title: 'Kostenloser Japanisch-Übersetzer: jedes Wort erklärt',
     description:
       'Übersetze ins Japanische und versteh den Satz: jedes Wort erklärt, locker, höflich oder förmlich, mit Kanji, Kana und Romaji. Online oder auf dem iPhone.',
     eyebrow: 'Der Yumo-Übersetzer',
@@ -485,7 +485,7 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
     ],
   },
   es: {
-    title: 'Traductor de japonés que explica cada palabra',
+    title: 'Traductor de japonés gratis: cada palabra explicada',
     description:
       'Traduce al japonés y mira cómo se construye la frase: cada palabra explicada, en tono informal, cortés o formal, con kanji, kana y romaji. Online o en iPhone.',
     eyebrow: 'El Traductor de Yumo',
@@ -620,7 +620,7 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
     ],
   },
   ko: {
-    title: '단어 하나하나 설명해 주는 일본어 번역기',
+    title: '무료 일본어 번역기: 단어 하나하나 설명',
     description:
       '일본어로 번역하고 문장이 어떻게 만들어졌는지 보세요. 단어마다 설명하고, 반말·존댓말·격식체로, 한자·가나·로마자와 함께 보여 줘요. 웹과 iPhone에서.',
     eyebrow: 'Yumo 번역기',
@@ -755,7 +755,7 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
     ],
   },
   vi: {
-    title: 'Trình dịch tiếng Nhật giải thích từng từ',
+    title: 'Dịch tiếng Nhật miễn phí: giải thích từng từ',
     description:
       'Dịch sang tiếng Nhật và hiểu cả câu: giải thích từng từ, sắc thái thân mật, lịch sự hay trang trọng, kèm kanji, kana và romaji. Trên web và iPhone.',
     eyebrow: 'Trình dịch Yumo',

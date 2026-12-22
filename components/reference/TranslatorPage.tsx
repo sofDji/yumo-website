@@ -9,7 +9,7 @@ import { TRANSLATOR_COPY } from '@/lib/reference/translator-copy';
 import { EXAMPLES, THANKS, TONES, type Tone } from '@/lib/reference/translator-ja';
 import { jlptGraph } from '@/lib/schema';
 import { FREE_TRANSLATIONS } from '@/lib/site';
-import { ON_STORE, ON_WEB, WEB_APP_LIVE } from '@/lib/web-app';
+import { ON_STORE, WEB_APP_LIVE } from '@/lib/web-app';
 import { RefShell } from './RefShell';
 import { ExampleCard } from './ExampleCard';
 import { FixDemo } from './FixDemo';
@@ -103,14 +103,14 @@ export function TranslatorPage({ locale }: { locale: Locale }) {
               <Copy text={withFree(p)} locale={locale} />
             </p>
           ))}
-          {/* Whoever searched for a translator gets one: the box here, the App Store on an iPhone. */}
+          {/* Whoever searched for a translator gets one, right here, on every device:
+              they came to translate a sentence now. iPhones also get the App Store
+              below it, for the app and its widget. */}
           <div className="pt-4">
             {WEB_APP_LIVE ? (
               <>
-                <div className={ON_WEB}>
-                  <SentenceBox locale={locale} />
-                </div>
-                <div className={ON_STORE}>
+                <SentenceBox locale={locale} />
+                <div className={`${ON_STORE} pt-5`}>
                   <StoreCta locale={locale} t={t.cta} />
                 </div>
               </>
