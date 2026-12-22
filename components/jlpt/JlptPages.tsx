@@ -22,6 +22,7 @@ import { APP_STORE_URL, PRO_PRICE_LABEL } from '@/lib/site';
 import { LEVEL_COLORS, LEVEL_LABELS, LEVELS, type Level } from '@/lib/tokens';
 import { plain, Rich } from './Rich';
 import { WordTable } from './WordTable';
+import { n5CsvName } from '@/lib/jlpt/csv';
 
 const HUB = { name: 'JLPT', path: '/jlpt' };
 
@@ -98,6 +99,19 @@ export function N5Page({ locale }: { locale: Locale }) {
             </Link>
           ))}
         </p>
+        <section className="mt-12 rounded-2xl border border-line bg-surface p-8 shadow-soft">
+          <h2 className="text-xl font-semibold tracking-tight text-ink">{N5_DOWNLOAD[locale].title}</h2>
+          <p className="mt-3 text-[15px] leading-relaxed text-muted">
+            {fill(N5_DOWNLOAD[locale].body, values)}
+          </p>
+          <a
+            href={`/downloads/${n5CsvName(locale)}`}
+            download
+            className="mt-6 inline-block rounded-xl border border-line px-5 py-3 text-sm font-medium text-ink transition-colors hover:border-ink"
+          >
+            {N5_DOWNLOAD[locale].cta} ↓
+          </a>
+        </section>
         <aside className="mt-16 rounded-2xl border border-line bg-surface p-8 shadow-soft">
           <h2 className="text-xl font-semibold tracking-tight text-ink">{copy.aside.title}</h2>
           <p className="mt-3 text-[15px] leading-relaxed text-muted">
@@ -115,6 +129,40 @@ export function N5Page({ locale }: { locale: Locale }) {
     />
   );
 }
+
+// The download under the N5 list: the whole list as a file to keep.
+const N5_DOWNLOAD: Record<Locale, { title: string; body: string; cta: string }> = {
+  en: {
+    title: 'Download the N5 list',
+    body: 'All {n} words in one CSV file: open it in Excel, Numbers or Google Sheets, or import it into Anki as ready-made cards.',
+    cta: 'Download CSV',
+  },
+  fr: {
+    title: 'Télécharger la liste N5',
+    body: 'Les {n} mots dans un fichier CSV : ouvrez-le dans Excel, Numbers ou Google Sheets, ou importez-le dans Anki en cartes prêtes à réviser.',
+    cta: 'Télécharger le CSV',
+  },
+  de: {
+    title: 'Die N5-Liste herunterladen',
+    body: 'Alle {n} Wörter in einer CSV-Datei: in Excel, Numbers oder Google Sheets öffnen oder als fertige Karten in Anki importieren.',
+    cta: 'CSV herunterladen',
+  },
+  es: {
+    title: 'Descargar la lista N5',
+    body: 'Las {n} palabras en un archivo CSV: ábrelo en Excel, Numbers o Google Sheets, o impórtalo en Anki como tarjetas listas.',
+    cta: 'Descargar CSV',
+  },
+  ko: {
+    title: 'N5 단어 목록 다운로드',
+    body: '{n}개 단어 전체를 CSV 파일 하나로: Excel, Numbers, Google 스프레드시트에서 열거나 Anki에 카드로 바로 가져올 수 있어요.',
+    cta: 'CSV 다운로드',
+  },
+  vi: {
+    title: 'Tải danh sách N5',
+    body: 'Toàn bộ {n} từ trong một tệp CSV: mở bằng Excel, Numbers hoặc Google Sheets, hoặc nhập vào Anki thành thẻ học sẵn.',
+    cta: 'Tải tệp CSV',
+  },
+};
 
 // ——— N4 to N1, English previews —————————————————————————————————————————————
 
