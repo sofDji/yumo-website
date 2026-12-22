@@ -20,12 +20,15 @@ export function ReviewsSection({
     <section id="reviews" className="mx-auto w-full max-w-6xl px-6 py-14 md:py-24">
       <Reveal>
         <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-          <div className="flex items-center gap-4" aria-label={fill(rated, { rating: APP_STORE_RATING })}>
+          <div className="flex items-center gap-4">
             <p aria-hidden className="text-[64px] font-semibold leading-none tracking-[-0.03em] text-accent">
               {APP_STORE_RATING}
             </p>
-            <div aria-hidden>
-              <p className="tracking-[0.1em] text-accent">★★★★★</p>
+            <div>
+              <p className="sr-only">{fill(rated, { rating: APP_STORE_RATING })}</p>
+              <p aria-hidden className="tracking-[0.1em] text-accent">
+                ★★★★★
+              </p>
               <p className="mt-1 text-sm text-muted">{onStore}</p>
             </div>
           </div>
