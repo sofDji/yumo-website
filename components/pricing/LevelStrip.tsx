@@ -54,7 +54,8 @@ export function LevelStrip({
                   ? {
                       background: LEVEL_COLORS[level],
                       borderColor: LEVEL_COLORS[level],
-                      color: '#FFFFFF',
+                      // Black, as in the word lists: white is too faint on the green.
+                      color: '#000000',
                     }
                   : {
                       background: 'transparent',

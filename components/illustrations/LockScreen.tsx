@@ -20,7 +20,7 @@ export function LockScreen({ word, locale, t }: { word: SiteWord; locale: Locale
 
       <Panel x={6} y={40} w={64} tilt="rotateY(16deg) rotateX(5deg) rotateZ(-2deg)" className="rounded-[4cqw] p-[4cqw]">
         <div className="flex items-center gap-[2.4cqw]">
-          <span className="rounded-full px-[2cqw] py-[0.6cqw] text-[2.6cqw] font-bold text-white" style={{ background: color }}>
+          <span className="rounded-full px-[2cqw] py-[0.6cqw] text-[2.6cqw] font-bold text-black" style={{ background: color }}>
             {LEVEL_LABELS[word.level]}
           </span>
           <span lang="ja" className="font-jp text-[7cqw] font-medium leading-none">

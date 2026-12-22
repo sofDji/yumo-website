@@ -127,7 +127,7 @@ export function TranslatorBox({ locale }: { locale: Locale }) {
               {right}
             </span>
           </div>
-          <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[#6E6E73]">
+          <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[#8A8A90]">
             {text.length} / {MAX_SENTENCE}
           </span>
         </div>
@@ -143,7 +143,7 @@ export function TranslatorBox({ locale }: { locale: Locale }) {
           placeholder={ui.placeholder}
           onChange={(e) => change(e.target.value)}
           onKeyDown={onKeyDown}
-          className="h-[106px] w-full resize-none border-0 bg-transparent px-[2px] py-[6px] text-[20px] leading-[1.4] text-white outline-none placeholder:text-[#6E6E73] md:h-auto md:text-[22px]"
+          className="h-[106px] w-full resize-none border-0 bg-transparent px-[2px] py-[6px] text-[20px] leading-[1.4] text-white outline-none placeholder:text-[#8A8A90] md:h-auto md:text-[22px]"
         />
 
         <div className="flex items-center gap-2">
@@ -158,7 +158,7 @@ export function TranslatorBox({ locale }: { locale: Locale }) {
               <path d="M9 4V3h6v1" />
             </svg>
           </button>
-          <span className="ml-auto hidden text-[12px] text-[#6E6E73] md:inline">{ui.hint}</span>
+          <span className="ml-auto hidden text-[12px] text-[#8A8A90] md:inline">{ui.hint}</span>
           <button
             type="submit"
             disabled={!trimmed}

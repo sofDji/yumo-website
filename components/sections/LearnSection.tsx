@@ -10,6 +10,8 @@ import { sampleByLevel } from '@/lib/select-words';
 import { LEVEL_COLORS, LEVEL_LABELS, LEVELS, totalWordsLabel, WORD_COUNTS } from '@/lib/tokens';
 import { WORDS } from '@/lib/words';
 
+// N2's violet as text: a shade lighter, or it is too faint on the card.
+const N2_TEXT = '#9A72F7';
 const MAX = Math.max(...LEVELS.map((l) => WORD_COUNTS[l]));
 const SAMPLES = sampleByLevel(WORDS, 22);
 const ROWS = (['n5', 'n3', 'n1'] as const).map((l) => SAMPLES[l]);
@@ -61,7 +63,7 @@ export function LearnSection({
             <ul className="mt-1 flex flex-col gap-2.5">
               {LEVELS.map((level) => (
                 <li key={level} className="flex items-center gap-3.5 text-[13px]">
-                  <span className="w-8 font-semibold" style={{ color: LEVEL_COLORS[level] }}>
+                  <span className="w-8 font-semibold" style={{ color: level === 'n2' ? N2_TEXT : LEVEL_COLORS[level] }}>
                     {LEVEL_LABELS[level]}
                   </span>
                   <span className="h-2.5 flex-1 rounded-full bg-[#2e2e2b]">

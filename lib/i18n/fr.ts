@@ -4,6 +4,7 @@ import type { Dictionary } from './en';
 // build rather than silently rendering English inside a French page.
 export const fr: Dictionary = {
   nav: {
+    label: 'Principal',
     home: 'Accueil Yumo',
     links: [
       { href: 'japanese-translator', label: 'Traducteur' },
@@ -374,6 +375,7 @@ export const fr: Dictionary = {
     caption: "apprends le japonais avec Yumo",
   },
   footer: {
+    label: 'Bas de page',
     tagline: "Le japonais, sans ouvrir d'application.",
     support: 'Assistance',
     privacy: 'Confidentialité',

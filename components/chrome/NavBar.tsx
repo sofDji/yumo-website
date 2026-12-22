@@ -53,7 +53,7 @@ export function NavBar({
     <div data-print-hide className="sticky top-4 z-50 px-4">
       {/* Three columns with equal sides, so the links sit in the true center
           of the page, however wide the logo and the store button are. */}
-      <nav className="mx-auto grid w-full max-w-6xl grid-cols-[1fr_auto_1fr] items-center gap-2">
+      <nav aria-label={t.label} className="mx-auto grid w-full max-w-6xl grid-cols-[1fr_auto_1fr] items-center gap-2">
         <Link
           href={localePath(locale)}
           className="justify-self-start rounded-full bg-black/40 px-2.5 py-1 backdrop-blur-md"

@@ -7,6 +7,7 @@ import type { Dictionary } from './en';
 // formatter prints for the counts filled in at render time.
 export const es: Dictionary = {
   nav: {
+    label: 'Principal',
     home: 'Inicio de Yumo',
     links: [
       { href: 'japanese-translator', label: 'Traductor' },
@@ -376,6 +377,7 @@ export const es: Dictionary = {
     caption: "aprende japonés con Yumo",
   },
   footer: {
+    label: 'Pie de página',
     tagline: 'Japonés, sin abrir ninguna app.',
     support: 'Ayuda',
     privacy: 'Privacidad',

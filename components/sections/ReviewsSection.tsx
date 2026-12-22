@@ -38,7 +38,7 @@ export function ReviewsSection({
         </div>
       </Reveal>
 
-      <ReviewSlider prev={t.prev} next={t.next}>
+      <ReviewSlider label={`${t.titleLead} ${t.titleAccent} ${t.titleEnd}`} prev={t.prev} next={t.next}>
         {REVIEWS.map((review) => {
           const shown = reviewFor(review, locale, t);
           return (
@@ -53,7 +53,7 @@ export function ReviewsSection({
                 <blockquote className="mt-2 flex-1 text-[15px] leading-relaxed text-muted">{shown.body}</blockquote>
                 <figcaption className="mt-5 text-[13px] text-muted">
                   {review.author}
-                  {shown.translatedNote && <span className="opacity-70"> · {shown.translatedNote}</span>}
+                  {shown.translatedNote && <span> · {shown.translatedNote}</span>}
                 </figcaption>
             </figure>
           );

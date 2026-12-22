@@ -20,8 +20,9 @@ function Arrow({ direction, label, disabled, onClick }: { direction: 'prev' | 'n
 }
 
 // A row that swipes natively on a phone and snaps card by card. The arrows move
-// by one card, for anyone without a touchscreen or a trackpad.
-export function ReviewSlider({ children, prev, next }: { children: ReactNode; prev: string; next: string }) {
+// by one card, for anyone without a touchscreen or a trackpad, and so do the
+// arrow keys once the row has the focus.
+export function ReviewSlider({ label, children, prev, next }: { label: string; children: ReactNode; prev: string; next: string }) {
   const track = useRef<HTMLDivElement>(null);
   const [atStart, setAtStart] = useState(true);
   const [atEnd, setAtEnd] = useState(false);
@@ -53,6 +54,14 @@ export function ReviewSlider({ children, prev, next }: { children: ReactNode; pr
         ref={track}
         onScroll={update}
         data-review-track
+        role="group"
+        aria-label={label}
+        tabIndex={0}
+        onKeyDown={(e) => {
+          if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+          e.preventDefault();
+          move(e.key === 'ArrowRight' ? 1 : -1);
+        }}
         className="no-scrollbar flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth"
       >
         {children}

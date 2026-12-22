@@ -3,6 +3,8 @@
 // error rather than a silent fallback to English.
 export const en = {
   nav: {
+    /** Accessible name, to tell this menu from the footer's. */
+    label: 'Main',
     home: 'Yumo home',
     links: [
       { href: 'japanese-translator', label: 'Translator' },
@@ -386,6 +388,7 @@ export const en = {
     caption: "learn Japanese with Yumo",
   },
   footer: {
+    label: 'Footer',
     tagline: 'Japanese, without opening an app.',
     support: 'Support',
     privacy: 'Privacy',

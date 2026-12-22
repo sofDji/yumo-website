@@ -6,6 +6,7 @@ import type { Dictionary } from './en';
 // Written by Claude, not a native speaker.
 export const vi: Dictionary = {
   nav: {
+    label: 'Menu chính',
     home: 'Trang chủ Yumo',
     links: [
       { href: 'japanese-translator', label: 'Dịch' },
@@ -374,6 +375,7 @@ export const vi: Dictionary = {
     caption: "học tiếng Nhật cùng Yumo",
   },
   footer: {
+    label: 'Chân trang',
     tagline: 'Tiếng Nhật, không cần mở ứng dụng.',
     support: 'Hỗ trợ',
     privacy: 'Quyền riêng tư',

@@ -61,7 +61,6 @@ export function Faq({ locale, t }: { locale: Locale; t: FaqCopy }) {
 
               <motion.div
                 id={`faq-panel-${i}`}
-                role="region"
                 className="faq-panel overflow-hidden"
                 initial={{ height: 0, opacity: 0 }}
                 animate={{ height: isOpen ? 'auto' : 0, opacity: isOpen ? 1 : 0 }}

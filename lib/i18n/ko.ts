@@ -6,6 +6,7 @@ import type { Dictionary } from './en';
 // the site and the screens it pictures use the same words.
 export const ko: Dictionary = {
   nav: {
+    label: '주 메뉴',
     home: 'Yumo 홈',
     links: [
       { href: 'japanese-translator', label: '번역기' },
@@ -375,6 +376,7 @@ export const ko: Dictionary = {
     caption: "Yumo와 함께 일본어를 배워요",
   },
   footer: {
+    label: '바닥글',
     tagline: '앱을 열지 않아도 만나는 일본어.',
     support: '지원',
     privacy: '개인정보 처리방침',

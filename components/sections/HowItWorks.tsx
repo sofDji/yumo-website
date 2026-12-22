@@ -5,7 +5,7 @@ import { Section } from '@/components/layout/Section';
 import { fill, type Dictionary, type Locale } from '@/lib/i18n';
 import { HOME_COPY } from '@/lib/home-copy';
 import type { SiteWord } from '@/lib/select-words';
-import { LEVEL_COLORS, LEVEL_LABELS } from '@/lib/tokens';
+import { LEVEL_LABELS } from '@/lib/tokens';
 import { SaasCta } from '@/components/reference/SaasCta';
 
 // The quiz and the Lock Screen speak of the same word, so the four steps read
@@ -164,7 +164,8 @@ function Lock({ locale }: { locale: Locale }) {
           <span className="flex items-center gap-1.5">
             <span
               className="rounded-full bg-white px-1.5 text-[8px] font-bold"
-              style={{ color: LEVEL_COLORS[MOVIE.level] }}
+              // N5's green, darkened to read on white.
+              style={{ color: '#047857' }}
             >
               {LEVEL_LABELS[MOVIE.level]}
             </span>

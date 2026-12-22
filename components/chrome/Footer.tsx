@@ -50,7 +50,7 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary['footer'] 
           <SocialLinks label={t.social} />
         </div>
 
-        <nav className="max-w-2xl text-sm">
+        <nav aria-label={t.label} className="max-w-2xl text-sm">
           <ul className="flex flex-wrap gap-x-6 gap-y-2 text-[15px] font-medium">
             {main.map((l) => (
               <li key={l.href}>

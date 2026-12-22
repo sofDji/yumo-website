@@ -5,6 +5,7 @@ import type { Dictionary } from './en';
 // "du" throughout, as the app itself addresses its users.
 export const de: Dictionary = {
   nav: {
+    label: 'Hauptmenü',
     home: 'Yumo Startseite',
     links: [
       { href: 'japanese-translator', label: 'Übersetzer' },
@@ -374,6 +375,7 @@ export const de: Dictionary = {
     caption: "lerne Japanisch mit Yumo",
   },
   footer: {
+    label: 'Fußzeile',
     tagline: 'Japanisch, ohne eine App zu öffnen.',
     support: 'Hilfe',
     privacy: 'Datenschutz',

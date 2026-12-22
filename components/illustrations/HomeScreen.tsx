@@ -39,7 +39,7 @@ export function HomeScreen({ word, locale }: { word: SiteWord; locale: Locale })
           {word.kanji}
         </p>
         <div className="min-w-0">
-          <span className="inline-block rounded-full px-[2cqw] py-[0.5cqw] text-[2.6cqw] font-bold" style={{ background: color }}>
+          <span className="inline-block rounded-full px-[2cqw] py-[0.5cqw] text-[2.6cqw] font-bold text-black" style={{ background: color }}>
             {LEVEL_LABELS[word.level]}
           </span>
           <p className="mt-[1.2cqw] truncate font-jp text-[3.4cqw] text-white/70">
