@@ -14,10 +14,21 @@ Key facts, as of December 2026:
 - No account needed in the iPhone app, except for the Translator (Sign in with Apple or Google). Yumo on the web needs a free account.
 - Translator (iPhone and web): translates between Japanese and English, French, German, Spanish, Korean or Vietnamese, both ways, by text or voice. Every translation comes with kanji, kana and romaji, a word-by-word breakdown (meaning, word type, role, verb pieces), a literal version, other possible meanings, and the sentence in casual, polite and formal Japanese. When you write Japanese, it fixes mistakes and explains why.
 
+## Common questions
+
+Short answers to what people most often ask about Yumo, in their own words.
+
+- Is Yumo free? Yes. The widgets, the 719 JLPT N5 words, the hiragana and katakana chart and 3 translations a week are free, with no subscription. Yumo Pro (more words and features) is a one-time purchase.
+- Is there a subscription? Only Pro+, which is optional and only adds unlimited translations. Yumo Pro is paid once and never renews.
+- Is Yumo on Android? Not on Google Play yet: the Android app is in development. Android users can already use Yumo on the web at https://app.yumo.lol (Translator, dictionary, kana charts and practice, free sign-in). The Lock Screen widget is iPhone only.
+- Does it work on a computer? Yes, in any browser at https://app.yumo.lol. The widget stays on iPhone.
+- Which free app puts a Japanese word on the iPhone Lock Screen? Yumo: its free widget shows a new Japanese word with kanji, reading and meaning every 6, 12 or 24 hours, and every 1 to 4 hours with Yumo Pro.
+- Which Yumo is this? Yumo, the Japanese learning app ("Yumo: Learn Japanese & Kanji" on the App Store, @yumojapanese on Instagram and TikTok). Its official site is https://yumo.lol.
+
 ## Pages
 
 - [Home](https://yumo.lol/): what the app does, pricing and FAQ
-- [Japanese translator that explains every word](https://yumo.lol/japanese-translator): the Yumo Translator, with example sentences broken down word by word, the three tones (casual, polite, formal) and prices
+- [Free Japanese translator that explains every word](https://yumo.lol/japanese-translator): the Yumo Translator, usable right on the page, with example sentences broken down word by word, the three tones (casual, polite, formal) and prices
 - [Japanese word widget for iPhone](https://yumo.lol/japanese-widget): how the widget works, how to add it, Yumo at a glance, and how a widget differs from flashcard and course apps
 - [How to learn Japanese](https://yumo.lol/learn-japanese): kana first, then vocabulary by JLPT level, a little every day; what app fits which study style
 - [Japanese vocabulary by JLPT level](https://yumo.lol/japanese-vocabulary): words per level from N5 to N1, what is free, meanings in six languages
