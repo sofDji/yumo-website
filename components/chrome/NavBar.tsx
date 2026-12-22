@@ -50,7 +50,7 @@ export function NavBar({
     );
 
   return (
-    <div className="sticky top-4 z-50 px-4">
+    <div data-print-hide className="sticky top-4 z-50 px-4">
       {/* Three columns with equal sides, so the links sit in the true center
           of the page, however wide the logo and the store button are. */}
       <nav className="mx-auto grid w-full max-w-6xl grid-cols-[1fr_auto_1fr] items-center gap-2">

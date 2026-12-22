@@ -6,6 +6,7 @@ import { KANJI_COPY } from '@/lib/reference/kanji-copy';
 import { kanjiValues } from '@/lib/reference/metadata';
 import { jlptGraph } from '@/lib/schema';
 import { AppAside, Intro, RefShell } from './RefShell';
+import { KanaGrid, KanaQuiz, KanaToolbar } from './KanaTools';
 
 export { kanaMetadata, kanjiMetadata } from '@/lib/reference/metadata';
 
@@ -42,6 +43,7 @@ export function KanaPage({ locale, script }: { locale: Locale; script: Script })
       faq={faq}
       after={<AppAside locale={locale} app={copy.app} />}
     >
+      <KanaToolbar locale={locale} />
       <ChartSection title={copy.basic[script]} rows={rows(BASIC_ROWS)} cols={5} />
       <ChartSection title={copy.dakuten.h} lede={copy.dakuten.p} rows={rows(DAKUTEN_ROWS)} cols={5} />
       <ChartSection title={copy.combo.h} lede={copy.combo.p} rows={rows(COMBO_ROWS)} cols={3} />
@@ -65,6 +67,11 @@ export function KanaPage({ locale, script }: { locale: Locale; script: Script })
           </a>
         </p>
       </section>
+
+      <KanaQuiz
+        locale={locale}
+        cells={rows(BASIC_ROWS).flat().filter((cell): cell is KanaCell => cell !== null)}
+      />
     </RefShell>
   );
 }
@@ -84,25 +91,7 @@ function ChartSection({
     <section className="mt-16">
       <h2 className="text-2xl font-semibold tracking-tight text-ink">{title}</h2>
       {lede && <p className="mt-3 max-w-prose text-[15px] leading-relaxed text-muted">{lede}</p>}
-      <div
-        className={`mt-6 grid gap-2 ${cols === 5 ? 'grid-cols-5 max-w-xl' : 'grid-cols-3 max-w-sm'}`}
-      >
-        {rows.flat().map((cell, i) =>
-          cell ? (
-            <div
-              key={cell.kana}
-              className="flex flex-col items-center rounded-xl border border-line bg-surface py-3"
-            >
-              <span lang="ja" className="font-jp text-[26px] leading-tight text-ink md:text-[30px]">
-                {cell.kana}
-              </span>
-              <span className="mt-1 text-xs text-muted">{cell.romaji}</span>
-            </div>
-          ) : (
-            <div key={`empty-${i}`} aria-hidden="true" />
-          ),
-        )}
-      </div>
+      <KanaGrid rows={rows} cols={cols} />
     </section>
   );
 }

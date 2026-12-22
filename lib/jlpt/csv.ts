@@ -19,10 +19,11 @@ export function n5Csv(locale: Locale): string {
   const lines = [
     '#separator:Comma',
     '#html:false',
+    // Names the columns for Anki and for anyone opening it in a spreadsheet,
+    // without a header row Anki would import as a card.
     '#columns:Kanji,Kana,Romaji,Meaning',
     // The glosses are CC BY-SA, so the file carries its credit with it.
     `#JLPT N5 vocabulary, ${N5_WORDS.length} words, from ${SITE_URL}. Meanings derived from JMdict (EDRDG), CC BY-SA 4.0.`,
-    'Kanji,Kana,Romaji,Meaning',
     ...N5_WORDS.map((w) => [w.kanji, w.kana, w.romaji, w.meaning[locale]].map(cell).join(',')),
   ];
   return lines.join('\n') + '\n';

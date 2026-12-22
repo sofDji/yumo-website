@@ -250,3 +250,29 @@ textarea:focus-visible { outline: none; }
 @media (prefers-reduced-motion: reduce) {
   .noren-panel { animation: none; }
 }
+
+/* The kana charts print as a clean sheet: black on white, the site's chrome
+   and the interactive parts left out. */
+@media print {
+  footer,
+  aside,
+  .fixed,
+  [data-print-hide],
+  [data-store-cta] {
+    display: none !important;
+  }
+  body,
+  body * {
+    color: #000 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  html,
+  body {
+    background: #fff !important;
+  }
+  [data-kana-chart] button {
+    border-color: #999 !important;
+    break-inside: avoid;
+  }
+}

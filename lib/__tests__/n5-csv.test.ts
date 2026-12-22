@@ -5,7 +5,7 @@ import { N5_WORDS } from '../jlpt/n5';
 describe('N5 download', () => {
   it('has one row per word after the Anki header lines', () => {
     const lines = n5Csv('fr').trimEnd().split('\n');
-    const rows = lines.filter((l) => !l.startsWith('#')).slice(1);
+    const rows = lines.filter((l) => !l.startsWith('#'));
     expect(rows).toHaveLength(N5_WORDS.length);
     expect(lines[0]).toBe('#separator:Comma');
   });
