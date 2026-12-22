@@ -208,7 +208,7 @@ function WorkCard({ locale, slug }: { locale: Locale; slug: string }) {
   return (
     <figure data-work-slug={slug} data-work-search={`${w.name} ${slug.replace(/-/g, ' ')} ${SEARCH_ALIASES[slug] ?? ''}`} className="w-[42vw] shrink-0 snap-start sm:w-auto">
       <div className="relative aspect-[3/4] overflow-hidden rounded-lg bg-surface">
-        <Image src={`/anime/${slug}.svg`} alt={`${ui.alt} ${w.name}`} fill loading="lazy" sizes="(max-width: 640px) 42vw, 180px" className="object-cover" />
+        <Image src={`/anime/${slug}.webp`} alt={`${ui.alt} ${w.name}`} fill loading="lazy" sizes="(max-width: 640px) 42vw, 180px" className="object-cover" />
         <span className="absolute left-3 top-3 rounded-full bg-black/70 px-2 py-1 text-xs font-bold text-white">{w.level}</span>
       </div>
       <figcaption className="pt-3">
