@@ -46,7 +46,7 @@ export function ExampleCard({
 
   return (
     <article className="overflow-hidden rounded-3xl border border-line bg-surface shadow-lift">
-      <div className="grid gap-8 p-6 md:grid-cols-[1.1fr_1fr] md:p-8">
+      <div className="grid gap-6 p-5 md:grid-cols-[1.1fr_1fr] md:p-6">
         <div>
           {example.direction === 'to_ja' ? (
             <>
@@ -68,7 +68,7 @@ export function ExampleCard({
             </>
           )}
 
-          <p lang="ja" className="mt-4 flex flex-wrap items-end gap-x-1.5 font-jp text-[30px] font-bold leading-tight md:text-[34px]">
+          <p lang="ja" className="mt-3 flex flex-wrap items-end gap-x-1.5 font-jp text-[24px] font-bold leading-tight md:text-[26px]">
             {example.tokens.map((tok, i) => {
               const on = i === active;
               return (
@@ -118,16 +118,16 @@ export function ExampleCard({
           {example.tokens.map((tok, i) => (
             <div key={tok.ja} id={`${id}-${i}`} hidden={i !== active} className="pop-in mt-5">
               <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                <span lang="ja" className="font-jp text-[40px] font-bold leading-none text-ink">
+                <span lang="ja" className="font-jp text-[30px] font-bold leading-none text-ink">
                   {tok.ja}
                 </span>
-                <span className="text-[14px] text-muted">{tok.romaji}</span>
+                <span className="text-[13px] text-muted">{tok.romaji}</span>
               </div>
-              <div className="mt-4 flex flex-wrap items-center gap-2.5">
+              <div className="mt-3 flex flex-wrap items-center gap-2.5">
                 <span className="rounded-md bg-line px-2 py-0.5 font-mono text-[10px] tracking-[0.12em] text-muted">
                   ◆ {ui.pos[tok.pos]}
                 </span>
-                <span className="text-[19px] font-semibold text-ink">{c.meanings[i]}</span>
+                <span className="text-[16px] font-semibold text-ink">{c.meanings[i]}</span>
               </div>
               {tok.pieces && c.pieces && (
                 <div className="mt-5">
@@ -151,7 +151,7 @@ export function ExampleCard({
           ))}
 
           {/* The words as dots, like the app's map under the sentence. */}
-          <div className="mt-auto flex gap-1.5 pt-6" aria-hidden="true">
+          <div className="mt-auto flex gap-1.5 pt-4" aria-hidden="true">
             {example.tokens.map((tok, i) => (
               <span
                 key={tok.ja}
@@ -162,7 +162,7 @@ export function ExampleCard({
         </div>
       </div>
 
-      <div className="grid gap-4 border-t border-line px-6 py-5 md:grid-cols-2 md:px-8">
+      <div className="grid gap-4 border-t border-line px-5 py-4 md:grid-cols-2 md:px-6">
         <div>
           <Label>{ui.literal}</Label>
           <p className="mt-1 text-[15px] text-muted">{c.literal}</p>
@@ -180,7 +180,7 @@ export function ExampleCard({
         onClick={() => setOpen(!open)}
         aria-expanded={open}
         aria-controls={`${id}-insight`}
-        className="flex w-full items-center justify-between gap-4 border-t border-accent/25 bg-accent/[0.06] px-6 py-4 text-left transition-colors hover:bg-accent/[0.1] md:px-8"
+        className="flex w-full items-center justify-between gap-4 border-t border-accent/25 bg-accent/[0.06] px-5 py-3 text-left transition-colors hover:bg-accent/[0.1] md:px-6"
       >
         <span className="text-[14px] font-semibold text-accent">
           {ui.didYouKnow} <span className="text-ink">{c.insightTitle}</span>
@@ -192,7 +192,7 @@ export function ExampleCard({
           +
         </span>
       </button>
-      <div id={`${id}-insight`} hidden={!open} className="pop-in bg-accent/[0.06] px-6 pb-6 md:px-8">
+      <div id={`${id}-insight`} hidden={!open} className="pop-in bg-accent/[0.06] px-5 pb-5 md:px-6">
         <p className="text-[15px] leading-relaxed text-ink/90">{c.insight}</p>
       </div>
     </article>

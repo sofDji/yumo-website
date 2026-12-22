@@ -10,7 +10,7 @@ import { jlptGraph } from '@/lib/schema';
 import { FREE_TRANSLATIONS } from '@/lib/site';
 import { WEB_APP_LIVE } from '@/lib/web-app';
 import { RefShell } from './RefShell';
-import { ExampleCard } from './ExampleCard';
+import { ExampleTabs } from './ExampleTabs';
 import { FixDemo } from './FixDemo';
 import { ToneDemo } from './ToneDemo';
 import { SaasCta } from './SaasCta';
@@ -177,10 +177,8 @@ export function TranslatorPage({ locale }: { locale: Locale }) {
       </div>
 
       <Section title={copy.examplesTitle} lede={copy.examplesLede}>
-        <div className="mt-10 space-y-8">
-          {EXAMPLES.map((example) => (
-            <ExampleCard key={example.id} example={example} ui={copy.ui} c={copy.examples[example.id]} />
-          ))}
+        <div className="mt-10">
+          <ExampleTabs examples={EXAMPLES} ui={copy.ui} copy={copy.examples} />
         </div>
         <SaasCta locale={locale} />
       </Section>
