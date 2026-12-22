@@ -11,6 +11,7 @@ import { WIDGET_COPY } from './widget-copy';
 import { LEARN_COPY, type LearnPageKey } from './learn-copy';
 import { FREE_TRANSLATIONS } from '../site';
 import { totalWordsLabel, WORD_COUNTS } from '../tokens';
+import { sourcePair, type SourceSlug } from './source-pairs';
 
 // Titles, descriptions and hreflang for the reference pages. Kept apart from
 // the page components so tests can check them without rendering anything.
@@ -64,4 +65,9 @@ export function learnMetadata(locale: Locale, page: LearnPageKey): Metadata {
     free: nf.format(FREE_TRANSLATIONS),
   };
   return refMetadata(locale, page, copy.title, fill(copy.description, values));
+}
+
+export function sourceMetadata(locale: Locale, page: SourceSlug): Metadata {
+  const pair = sourcePair(locale, page);
+  return refMetadata(locale, page, pair.title, pair.description);
 }

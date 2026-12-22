@@ -14,6 +14,7 @@ import { ExampleTabs } from './ExampleTabs';
 import { FixDemo } from './FixDemo';
 import { ToneDemo } from './ToneDemo';
 import { SaasCta } from './SaasCta';
+import { SourceLinks } from './SourcePage';
 import { TranslatorBox } from './TranslatorBox';
 
 export { translatorMetadata } from '@/lib/reference/metadata';
@@ -143,6 +144,7 @@ export function TranslatorPage({ locale }: { locale: Locale }) {
       }
       faqTitle={copy.faqTitle}
       faq={faq}
+      after={<SourceLinks locale={locale} />}
     >
       <Section title={hero.aboutTitle}>
         <div className="mt-6 space-y-5 text-[16px] leading-relaxed text-muted">

@@ -12,6 +12,7 @@ import { KANJI_COPY } from '@/lib/reference/kanji-copy';
 import { TRANSLATOR_COPY } from '@/lib/reference/translator-copy';
 import { WIDGET_COPY } from '@/lib/reference/widget-copy';
 import { LEARN_COPY } from '@/lib/reference/learn-copy';
+import type { SourceSlug } from '@/lib/reference/source-pairs';
 
 // The frame every reference page shares: the kana charts, the N5 kanji and the
 // widget guide. Each page passes its own body; the shell adds the heading, the
@@ -50,7 +51,7 @@ export function RefShell({
   /** The page's drawing. With one, the page is wider and opens on two columns. */
   art?: ReactNode;
   /** Which reference this is, so the links below leave it out. */
-  current: 'hiragana' | 'katakana' | 'jlpt/n5-kanji' | 'japanese-widget' | 'japanese-translator' | 'learn-japanese' | 'japanese-vocabulary' | 'japanese-flashcards' | 'japanese-for-beginners' | 'japanese-phrases' | 'japanese-numbers' | 'jlpt-vocabulary' | 'japanese-for-travel' | 'japanese-grammar' | 'jlpt-preparation' | 'anime-japanese-phrases' | 'read-manga-in-japanese' | 'anime-to-learn-japanese';
+  current: 'hiragana' | 'katakana' | 'jlpt/n5-kanji' | 'japanese-widget' | 'japanese-translator' | 'learn-japanese' | 'japanese-vocabulary' | 'japanese-flashcards' | 'japanese-for-beginners' | 'japanese-phrases' | 'japanese-numbers' | 'jlpt-vocabulary' | 'japanese-for-travel' | 'japanese-grammar' | 'jlpt-preparation' | 'anime-japanese-phrases' | 'read-manga-in-japanese' | 'anime-to-learn-japanese' | SourceSlug;
 }) {
   const t = getDictionary(locale);
 
