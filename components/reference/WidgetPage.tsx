@@ -98,7 +98,7 @@ export function WidgetPage({ locale }: { locale: Locale }) {
           <table className="w-full min-w-[560px] border-collapse text-left text-[14px]">
             <thead>
               <tr className="border-b border-line">
-                <th scope="col" className="py-3 pr-4" />
+                <td className="py-3 pr-4" />
                 {copy.compareCols.map((col, i) => (
                   <th
                     key={col}

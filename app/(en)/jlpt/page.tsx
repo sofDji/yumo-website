@@ -107,20 +107,20 @@ export default function JlptHubPage() {
 
         <p className="mt-16 text-[15px] text-muted">
           Want these words without studying them? The{' '}
-          <Link href="/japanese-widget" className="text-accent underline-offset-4 hover:underline">
+          <Link href="/japanese-widget" className="text-accent underline decoration-accent/40 underline-offset-4 hover:decoration-accent">
             Japanese word widget
           </Link>{' '}
           puts one on your Lock Screen every few hours, starting with N5. For the characters
           themselves, see the{' '}
-          <Link href="/jlpt/n5-kanji" className="text-accent underline-offset-4 hover:underline">
+          <Link href="/jlpt/n5-kanji" className="text-accent underline decoration-accent/40 underline-offset-4 hover:decoration-accent">
             JLPT N5 kanji list
           </Link>{' '}
           and the{' '}
-          <Link href="/hiragana" className="text-accent underline-offset-4 hover:underline">
+          <Link href="/hiragana" className="text-accent underline decoration-accent/40 underline-offset-4 hover:decoration-accent">
             hiragana
           </Link>{' '}
           and{' '}
-          <Link href="/katakana" className="text-accent underline-offset-4 hover:underline">
+          <Link href="/katakana" className="text-accent underline decoration-accent/40 underline-offset-4 hover:decoration-accent">
             katakana
           </Link>{' '}
           charts.
