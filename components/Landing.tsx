@@ -36,7 +36,7 @@ export function Landing({ locale }: { locale: Locale }) {
           changes. `clip` rather than `hidden`, because hidden would make main a
           scroll container and break every position: sticky inside it. */}
       <main className="overflow-x-clip">
-        <Hero locale={locale} t={t.hero} getApp={t.nav.getApp} />
+        <Hero locale={locale} t={t.hero} />
         <ReviewsSection locale={locale} t={t.reviews} rated={t.hero.rated} onStore={t.hero.onStore} />
         {TRANSLATOR_LIVE && (
           <TranslatorSection locale={locale} t={t.translator} getApp={t.nav.getIphone} />

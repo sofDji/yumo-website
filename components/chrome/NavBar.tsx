@@ -11,7 +11,7 @@ import { WEB_COPY } from '@/lib/web-copy';
 import { LanguageMenu } from './LanguageMenu';
 
 const BUTTON =
-  'inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-accent px-3.5 py-2 text-xs font-semibold text-ground shadow-soft transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-px hover:shadow-lift';
+  'inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-white px-3.5 py-2 text-xs font-semibold text-ground shadow-soft transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-px hover:shadow-lift';
 
 export function NavBar({
   locale,

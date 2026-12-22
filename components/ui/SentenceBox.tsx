@@ -9,8 +9,11 @@ import { WEB_COPY } from '@/lib/web-copy';
  * Write a sentence here, read its translation in Yumo on the web. Nothing is
  * translated or sent from this page: the button opens the app with the
  * sentence, and an empty box opens the app's own Translator.
+ *
+ * `compact` is the hero's version: one line, so the cards below it show on the
+ * first screen.
  */
-export function SentenceBox({ locale }: { locale: Locale }) {
+export function SentenceBox({ locale, compact = false }: { locale: Locale; compact?: boolean }) {
   const t = WEB_COPY[locale];
   const id = useId();
   const [text, setText] = useState('');
@@ -23,6 +26,40 @@ export function SentenceBox({ locale }: { locale: Locale }) {
     if (e.key !== 'Enter' || e.shiftKey || e.nativeEvent.isComposing) return;
     e.preventDefault();
     go();
+  }
+
+  if (compact) {
+    return (
+      <form
+        data-store-cta
+        onSubmit={(e) => {
+          e.preventDefault();
+          go();
+        }}
+        className="flex w-full items-center gap-2 rounded-[18px] border border-[#333] bg-[#181818] p-[7px] pl-4 text-left transition-colors duration-200 focus-within:border-white/40 md:pl-5"
+      >
+        <label htmlFor={id} className="sr-only">
+          {t.boxLabel}
+        </label>
+        <input
+          id={id}
+          type="text"
+          enterKeyHint="go"
+          autoComplete="off"
+          value={text}
+          onChange={(e) => setText(e.target.value)}
+          maxLength={MAX_SENTENCE}
+          placeholder={t.boxPlaceholder}
+          className="sentence-line min-w-0 flex-1 text-ellipsis bg-transparent py-2 text-[16px] text-ink placeholder:text-[14px] placeholder:text-muted md:placeholder:text-[16px]"
+        />
+        <button
+          type="submit"
+          className="shrink-0 whitespace-nowrap rounded-xl bg-accent px-3.5 py-3 text-[14px] font-semibold text-[#15160F] transition-colors duration-200 hover:bg-white md:px-5"
+        >
+          {t.translate}
+        </button>
+      </form>
+    );
   }
 
   return (

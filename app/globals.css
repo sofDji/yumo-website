@@ -147,65 +147,120 @@ html[data-device='android'] .on-android { display: contents; }
 }
 .hero-enter { animation: hero-enter 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
 
-.hero-glow {
-  background-image:
-    radial-gradient(circle at 18% 22%, rgba(233, 236, 165, 0.12), transparent 30%),
-    radial-gradient(circle at 82% 55%, rgba(120, 160, 120, 0.1), transparent 34%);
+.hero-stage {
+  background:
+    radial-gradient(60% 42% at 50% 0, #1d1e1c, transparent 70%),
+    linear-gradient(115deg, transparent 22%, rgba(255, 255, 255, 0.035) 34%, transparent 46%),
+    linear-gradient(180deg, #0b0b0b 70%, var(--ground));
+}
+.hero-title {
+  background: linear-gradient(180deg, #fff 35%, #a9a9a4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
-/* The hero's cards, fanned out and cut off by the bottom of the header. */
-.word-fan {
-  --step: 1;
-  height: 352px;
-  width: 100%;
+/* The hero's five cards, fanned out and cut off by the bottom of the header.
+   --s scales the fan as a whole, so it keeps its shape down to a tablet. */
+.feature-fan {
+  --s: 1;
+  position: relative;
+  height: calc(422px * var(--s));
+  margin-top: 44px;
 }
-/* Every card runs off the bottom of the hero, the middle one included. */
-.word-fan::after {
+.feature-fan > ul,
+.fan-cta {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform-origin: 0 0;
+}
+.feature-fan > ul { transform: scale(var(--s)); }
+.feature-fan::after {
   content: "";
   position: absolute;
   inset: auto 0 0;
   height: 70px;
   z-index: 6;
   pointer-events: none;
-  background: linear-gradient(180deg, rgba(5, 5, 5, 0), #050505);
+  background: linear-gradient(180deg, rgba(5, 5, 5, 0), var(--ground));
 }
-.fan-card {
+.feature-card {
   position: absolute;
-  left: 50%;
+  left: -143px;
   top: 0;
-  width: 216px;
-  height: 392px;
-  box-sizing: border-box;
-  padding: 18px;
-  border-radius: 22px;
-  color: #fff;
-  background-size: cover;
-  background-position: center;
-  box-shadow: 0 -6px 30px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(255, 255, 255, 0.14);
-  transform: translateX(calc(-50% + var(--x) * var(--step))) translateY(var(--y)) rotate(var(--r));
+  width: 286px;
+  height: 470px;
+  padding: 24px;
+  border-radius: 30px;
+  overflow: hidden;
+  background: #0c0d0d;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.9), 0 -14px 60px rgba(0, 0, 0, 0.65);
+  transform: translate(var(--x), var(--y)) rotate(var(--r));
   transition: transform 0.35s var(--ease);
   animation: fan-rise 0.9s var(--ease) var(--delay) backwards;
 }
+/* The lit edge, above the picture. */
+.feature-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+.feature-card-title,
+.feature-card-sub { position: relative; }
+.feature-card-title {
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+.feature-card-sub {
+  margin-top: 5px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.fan-cta {
+  z-index: 7;
+  margin: -22px 0 0 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 5px 5px 18px;
+  border-radius: 99px;
+  background: #fff;
+  color: #111;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s var(--ease);
+}
+.fan-cta:hover { transform: scale(1.03); }
 @keyframes fan-rise {
   from {
     opacity: 0;
-    transform: translateX(calc(-50% + var(--x) * var(--step) * 0.3)) translateY(120px) rotate(0deg);
+    transform: translate(calc(var(--x) * 0.3), 120px) rotate(0deg);
   }
 }
 @media (hover: hover) and (min-width: 768px) {
-  .fan-card:hover {
-    z-index: 10 !important;
-    transform: translateX(calc(-50% + var(--x) * var(--step))) translateY(calc(var(--y) - 14px)) rotate(0deg);
-  }
+  .feature-card:hover { transform: translate(var(--x), calc(var(--y) - 12px)) rotate(var(--r)); }
 }
-@media (max-width: 900px) {
-  .word-fan { --step: 0.72; }
+@media (max-width: 1260px) { .feature-fan { --s: 0.8; } }
+@media (max-width: 1010px) { .feature-fan { --s: 0.62; } }
+/* A phone shows the iPhone card, and the two beside it peeking in: their
+   titles would be cut by the screen, so only the objects show. */
+@media (max-width: 767px) {
+  .feature-fan { --s: 0.8; height: 342px; margin-top: 72px; }
+  .feature-card { height: 500px; }
+  .feature-card-outer { display: none; }
+  .feature-card-side .feature-card-title,
+  .feature-card-side .feature-card-sub { opacity: 0; }
+  .fan-cta { margin: -34px 0 0 -22px; }
 }
-@media (max-width: 640px) {
-  .word-fan { --step: 0.56; height: 340px; }
-  .fan-card { width: 196px; height: 372px; padding: 15px; }
-  .fan-card-outer { display: none; }
-}
+@media (max-width: 359px) { .fan-cta { margin-left: -56px; } }
 
 :focus-visible {
   outline: 2px solid var(--accent);
@@ -213,7 +268,8 @@ html[data-device='android'] .on-android { display: contents; }
   border-radius: 4px;
 }
 /* The sentence box shows its own focus (lighter border): no lime ring inside it. */
-textarea:focus-visible { outline: none; }
+textarea:focus-visible,
+.sentence-line:focus-visible { outline: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
