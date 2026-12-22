@@ -32,14 +32,15 @@ describe('kana chart', () => {
 });
 
 describe('nav', () => {
-  it('links the home page sections in page order', () => {
+  it('links real pages, the same ones in every language', () => {
     for (const locale of LOCALES) {
       expect(getDictionary(locale).nav.links.map((l) => l.href)).toEqual([
-        '#translator',
-        '#how',
-        '#widgets',
-        '#learn',
-        '#pricing',
+        'japanese-translator',
+        'japanese-widget',
+        'learn-japanese',
+        // The hub exists in English only; the others have the N5 list.
+        locale === 'en' ? 'jlpt' : 'jlpt/n5',
+        'pricing',
       ]);
     }
   });

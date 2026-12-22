@@ -8,11 +8,11 @@ export const vi: Dictionary = {
   nav: {
     home: 'Trang chủ Yumo',
     links: [
-      { href: '#translator', label: 'Dịch' },
-      { href: '#how', label: 'Cách hoạt động' },
-      { href: '#widgets', label: 'Widget' },
-      { href: '#learn', label: 'Học' },
-      { href: '#pricing', label: 'Giá' },
+      { href: 'japanese-translator', label: 'Dịch' },
+      { href: 'japanese-widget', label: 'Widget' },
+      { href: 'learn-japanese', label: 'Học' },
+      { href: 'jlpt/n5', label: 'JLPT' },
+      { href: 'pricing', label: 'Giá' },
     ],
     comingSoon: 'Sắp ra mắt',
     getIphone: 'Tải cho iPhone',
@@ -376,7 +376,6 @@ export const vi: Dictionary = {
   footer: {
     tagline: 'Tiếng Nhật, không cần mở ứng dụng.',
     support: 'Hỗ trợ',
-    jlpt: 'Danh sách từ N5',
     privacy: 'Quyền riêng tư',
     terms: 'Điều khoản',
     contact: 'Liên hệ',

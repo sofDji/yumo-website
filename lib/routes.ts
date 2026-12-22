@@ -47,8 +47,8 @@ const LOCALISED: Route[] = LOCALISED_ROUTES.flatMap((page) => {
     path,
     alternates,
     // The reference pages are what people search for without knowing Yumo
-    // exists; support is for people who already have it.
-    priority: page === '' ? 1 : page === 'support' ? 0.6 : 0.8,
+    // exists; support and pricing are for people who already know it.
+    priority: page === '' ? 1 : page === 'support' || page === 'pricing' ? 0.6 : 0.8,
   }));
 });
 

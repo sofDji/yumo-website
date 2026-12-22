@@ -4,6 +4,8 @@ interface Props {
   id: string;
   eyebrow?: string;
   title?: ReactNode;
+  /** The title is the page's own heading, not one section of it. */
+  h1?: boolean;
   lede?: string;
   /** A call to action shown beside the title on a wide screen, under it on a phone. */
   action?: ReactNode;
@@ -11,7 +13,8 @@ interface Props {
   className?: string;
 }
 
-export function Section({ id, eyebrow, title, lede, action, children, className = '' }: Props) {
+export function Section({ id, eyebrow, title, h1 = false, lede, action, children, className = '' }: Props) {
+  const Heading = h1 ? 'h1' : 'h2';
   return (
     <section id={id} className={`mx-auto w-full max-w-6xl px-6 py-14 md:py-24 ${className}`}>
       {(eyebrow || title) && (
@@ -23,9 +26,9 @@ export function Section({ id, eyebrow, title, lede, action, children, className 
             </p>
           )}
           {title && (
-            <h2 className="text-[32px] font-semibold leading-[1.12] tracking-tight md:text-[44px]">
+            <Heading className="text-[32px] font-semibold leading-[1.12] tracking-tight md:text-[44px]">
               {title}
-            </h2>
+            </Heading>
           )}
           {lede && <p className="mt-4 max-w-prose text-[17px] leading-relaxed text-muted">{lede}</p>}
           </div>

@@ -3,6 +3,7 @@ import { fill, localePath, numberFormat, type Locale } from '../i18n';
 import type { LOCALISED_ROUTES } from '../i18n/locales';
 import { N5_KANJI } from '../jlpt/n5-kanji';
 import { shareMetadata } from '../metadata';
+import { PRICING_COPY } from '../pricing-copy';
 import { hreflang } from '../routes';
 import { KANA_COPY, type Script } from './kana-copy';
 import { KANJI_COPY } from './kanji-copy';
@@ -49,6 +50,11 @@ export function kanjiMetadata(locale: Locale): Metadata {
 export function widgetMetadata(locale: Locale): Metadata {
   const copy = WIDGET_COPY[locale];
   return refMetadata(locale, 'japanese-widget', copy.title, copy.description);
+}
+
+export function pricingMetadata(locale: Locale): Metadata {
+  const copy = PRICING_COPY[locale];
+  return refMetadata(locale, 'pricing', copy.title, copy.description);
 }
 
 export function translatorMetadata(locale: Locale): Metadata {

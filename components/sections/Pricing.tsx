@@ -120,6 +120,7 @@ export function Pricing({
   cta,
   nf,
   words,
+  h1,
 }: {
   locale: Locale;
   t: Dictionary['pricing'];
@@ -128,6 +129,8 @@ export function Pricing({
   /** The levels section's "{n} words" template, reused rather than translated
    *  a second time so the strip reads the same in both locales. */
   words: string;
+  /** On /pricing, the page's heading in place of the section's title. */
+  h1?: string;
 }) {
   const total = totalWordsLabel(nf);
   const n5 = nf.format(WORD_COUNTS.n5);
@@ -149,9 +152,10 @@ export function Pricing({
   return (
     <Section
       id="pricing"
-      eyebrow={t.eyebrow}
+      eyebrow={h1 ? undefined : t.eyebrow}
+      h1={h1 !== undefined}
       title={
-        <>
+        h1 ?? <>
           {t.titleLead} <span className="font-sans font-semibold not-italic">{t.titleAccent}</span>
         </>
       }

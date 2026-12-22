@@ -29,4 +29,4 @@ Prices in US dollars for the United States App Store, as of December 2026. Other
 - 100 credits: $6.99
 - Credits never expire.
 
-More: https://yumo.lol/#pricing
+More: https://yumo.lol/pricing

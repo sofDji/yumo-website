@@ -54,6 +54,7 @@ export const LOCALE_TAG: Record<Locale, string> = {
 export const LOCALISED_ROUTES = [
   '',
   'support',
+  'pricing',
   'jlpt/n5',
   'jlpt/n5-kanji',
   'hiragana',

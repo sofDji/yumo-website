@@ -16,6 +16,7 @@ import { N5_COPY, PREVIEW_COPY } from '../jlpt/copy';
 import { LEVEL_LISTS } from '../jlpt/levels';
 import { STORE_PRICES } from '../app-store-prices';
 import { N5_KANJI } from '../jlpt/n5-kanji';
+import { PRICING_COPY, pricingFaq } from '../pricing-copy';
 import { KANA_COPY } from '../reference/kana-copy';
 import { KANJI_COPY } from '../reference/kanji-copy';
 import { WIDGET_COPY } from '../reference/widget-copy';
@@ -84,7 +85,7 @@ describe('routes', () => {
         '/ko/support',
         '/vi/support',
         '/jlpt',
-        ...['japanese-widget', 'japanese-translator', 'hiragana', 'katakana', 'jlpt/n5-kanji', 'learn-japanese', 'japanese-vocabulary', 'japanese-flashcards', 'japanese-for-beginners', 'japanese-phrases', 'japanese-numbers', 'jlpt-vocabulary', 'japanese-for-travel', 'japanese-grammar', 'jlpt-preparation', 'anime-japanese-phrases', 'read-manga-in-japanese', 'anime-to-learn-japanese', 'english-to-japanese', 'french-to-japanese', 'german-to-japanese', 'spanish-to-japanese', 'korean-to-japanese', 'vietnamese-to-japanese'].flatMap((page) => [
+        ...['pricing', 'japanese-widget', 'japanese-translator', 'hiragana', 'katakana', 'jlpt/n5-kanji', 'learn-japanese', 'japanese-vocabulary', 'japanese-flashcards', 'japanese-for-beginners', 'japanese-phrases', 'japanese-numbers', 'jlpt-vocabulary', 'japanese-for-travel', 'japanese-grammar', 'jlpt-preparation', 'anime-japanese-phrases', 'read-manga-in-japanese', 'anime-to-learn-japanese', 'english-to-japanese', 'french-to-japanese', 'german-to-japanese', 'spanish-to-japanese', 'korean-to-japanese', 'vietnamese-to-japanese'].flatMap((page) => [
           `/${page}`,
           ...['fr', 'de', 'es', 'ko', 'vi'].map((l) => `/${l}/${page}`),
         ]),
@@ -127,6 +128,32 @@ describe('routes', () => {
       for (const path of Object.values(route.alternates)) {
         expect(known.has(path)).toBe(true);
       }
+    }
+  });
+});
+
+describe('the pricing page', () => {
+  it('answers the questions about money, in every language', () => {
+    expect(pricingFaq('en', getDictionary('en').faq).map((item) => item.q)).toEqual([
+      'Is Yumo free?',
+      'How much does Yumo Pro cost?',
+      'Is Yumo Pro a subscription?',
+      'How many translations are free?',
+      'Do I need an account?',
+      'How do I get a refund?',
+    ]);
+    for (const locale of LOCALES) {
+      const faq = pricingFaq(locale, getDictionary(locale).faq);
+      expect(faq[1].a).toContain(PRO_PRICE_LABEL);
+      expect(faq[5].a).toContain('reportaproblem.apple.com');
+      for (const item of faq) expect(item.a).not.toMatch(/\{\w+\}/);
+    }
+  });
+
+  it('fits its title and description in a search result', () => {
+    for (const locale of LOCALES) {
+      expect(PRICING_COPY[locale].title.length).toBeLessThanOrEqual(60);
+      expect(PRICING_COPY[locale].description.length).toBeLessThanOrEqual(160);
     }
   });
 });

@@ -69,8 +69,9 @@ export function NavBar({
           {t.links.map((l) => (
             <li key={l.href}>
               <Link
-                href={`${localePath(locale)}${l.href}`}
-                className="whitespace-nowrap rounded-full px-3 py-2 text-sm text-muted transition-colors duration-200 hover:bg-ground hover:text-ink"
+                href={localePath(locale, l.href)}
+                aria-current={l.href === path ? 'page' : undefined}
+                className="whitespace-nowrap rounded-full px-3 py-2 text-sm text-muted transition-colors duration-200 hover:bg-ground hover:text-ink aria-[current=page]:text-ink"
               >
                 {l.label}
               </Link>

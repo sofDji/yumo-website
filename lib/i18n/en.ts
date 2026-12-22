@@ -5,11 +5,11 @@ export const en = {
   nav: {
     home: 'Yumo home',
     links: [
-      { href: '#translator', label: 'Translator' },
-      { href: '#how', label: 'How it works' },
-      { href: '#widgets', label: 'Widgets' },
-      { href: '#learn', label: 'Learn' },
-      { href: '#pricing', label: 'Pricing' },
+      { href: 'japanese-translator', label: 'Translator' },
+      { href: 'japanese-widget', label: 'Widgets' },
+      { href: 'learn-japanese', label: 'Learn' },
+      { href: 'jlpt', label: 'JLPT' },
+      { href: 'pricing', label: 'Pricing' },
     ],
     comingSoon: 'Coming soon',
     getIphone: 'Get it for iPhone',
@@ -388,7 +388,6 @@ export const en = {
   footer: {
     tagline: 'Japanese, without opening an app.',
     support: 'Support',
-    jlpt: 'JLPT word lists',
     privacy: 'Privacy',
     terms: 'Terms',
     contact: 'Contact',

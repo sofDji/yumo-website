@@ -6,11 +6,11 @@ export const fr: Dictionary = {
   nav: {
     home: 'Accueil Yumo',
     links: [
-      { href: '#translator', label: 'Traducteur' },
-      { href: '#how', label: 'Comment ça marche' },
-      { href: '#widgets', label: 'Widgets' },
-      { href: '#learn', label: 'Apprendre' },
-      { href: '#pricing', label: 'Tarif' },
+      { href: 'japanese-translator', label: 'Traducteur' },
+      { href: 'japanese-widget', label: 'Widgets' },
+      { href: 'learn-japanese', label: 'Apprendre' },
+      { href: 'jlpt/n5', label: 'JLPT' },
+      { href: 'pricing', label: 'Tarif' },
     ],
     comingSoon: 'Bientôt disponible',
     getIphone: 'Télécharger pour iPhone',
@@ -376,7 +376,6 @@ export const fr: Dictionary = {
   footer: {
     tagline: "Le japonais, sans ouvrir d'application.",
     support: 'Assistance',
-    jlpt: 'Liste de mots N5',
     privacy: 'Confidentialité',
     terms: 'Conditions',
     contact: 'Contact',

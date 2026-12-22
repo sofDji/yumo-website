@@ -38,6 +38,7 @@ Short answers to what people most often ask about Yumo, in their own words.
 - [Japanese numbers and counting](https://yumo.lol/japanese-numbers): numbers 1 to 10, how bigger numbers are built, and counters
 - [JLPT vocabulary by level](https://yumo.lol/jlpt-vocabulary): vocabulary from N5 to N1 in learning order, free N5 list
 - [Yumo on the web](https://app.yumo.lol): the Translator, the dictionary, the kana charts and practice in a browser
+- [Pricing](https://yumo.lol/pricing): the free plan, Yumo Pro and Pro+, with common questions about paying
 - [Pricing (Markdown)](https://yumo.lol/pricing.md): every plan and price in one file
 - [Support](https://yumo.lol/support): help with the widget, audio and purchases
 

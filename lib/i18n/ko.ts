@@ -8,11 +8,11 @@ export const ko: Dictionary = {
   nav: {
     home: 'Yumo 홈',
     links: [
-      { href: '#translator', label: '번역기' },
-      { href: '#how', label: '사용 방법' },
-      { href: '#widgets', label: '위젯' },
-      { href: '#learn', label: '배우기' },
-      { href: '#pricing', label: '가격' },
+      { href: 'japanese-translator', label: '번역기' },
+      { href: 'japanese-widget', label: '위젯' },
+      { href: 'learn-japanese', label: '배우기' },
+      { href: 'jlpt/n5', label: 'JLPT' },
+      { href: 'pricing', label: '가격' },
     ],
     comingSoon: '출시 예정',
     getIphone: 'iPhone용 받기',
@@ -377,7 +377,6 @@ export const ko: Dictionary = {
   footer: {
     tagline: '앱을 열지 않아도 만나는 일본어.',
     support: '지원',
-    jlpt: 'N5 단어 목록',
     privacy: '개인정보 처리방침',
     terms: '이용약관',
     contact: '문의',
