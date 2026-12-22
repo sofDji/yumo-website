@@ -261,6 +261,39 @@ html[data-device='android'] .on-android { display: contents; }
   .fan-cta { margin: -34px 0 0 -22px; }
 }
 @media (max-width: 359px) { .fan-cta { margin-left: -56px; } }
+/* On a computer the hero fills the window: the text gets air under the nav and
+   the cards run to the bottom edge. The 38px are what the nav above it takes,
+   less the hero's own pull upwards. Not on a portrait screen, far too tall. */
+@media (min-width: 1024px) and (min-aspect-ratio: 5/4) {
+  /* header., to win over the padding utilities on the element. */
+  header.hero-stage {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh + 38px);
+    min-height: calc(100svh + 38px);
+    padding-top: clamp(104px, 13vh, 190px);
+  }
+  /* Never tall enough to show where the middle card ends. */
+  .feature-fan {
+    flex: 1 0 auto;
+    max-height: calc(455px * var(--s));
+    margin-top: auto;
+  }
+  .hero-stage > div:not(.feature-fan) { padding-bottom: 46px; }
+}
+@media (min-width: 1600px) and (min-height: 900px) and (min-aspect-ratio: 5/4) {
+  .feature-fan { --s: 1.08; }
+  .hero-stage h1 { font-size: 80px; }
+}
+@media (min-width: 1860px) and (min-height: 1060px) and (min-aspect-ratio: 5/4) {
+  .feature-fan { --s: 1.26; }
+  .hero-stage h1 { font-size: 92px; }
+}
+@media (min-width: 2200px) and (min-height: 1240px) and (min-aspect-ratio: 5/4) {
+  .feature-fan { --s: 1.55; }
+  .hero-stage h1 { font-size: 104px; }
+  .hero-stage > div:not(.feature-fan) { max-width: 1100px; }
+}
 
 :focus-visible {
   outline: 2px solid var(--accent);
