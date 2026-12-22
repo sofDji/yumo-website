@@ -388,7 +388,7 @@ export const fr: Dictionary = {
   meta: {
     title: "Application Yumo : apprendre le japonais en widget",
     description:
-      "L’application Yumo affiche un nouveau mot japonais sur l’écran verrouillé de votre iPhone, et son traducteur IA explique chaque phrase mot à mot. N5 gratuit, plus de 8 000 mots, du N5 au N1.",
+      "L’application Yumo affiche un mot japonais sur l’écran verrouillé de votre iPhone, et son traducteur IA explique chaque mot. N5 gratuit, plus de 8 000 mots.",
     ogDescription:
       "Un nouveau mot japonais toutes les quelques heures, et un traducteur qui vous apprend la phrase. Plus de 8 000 mots, du N5 au N1.",
   },

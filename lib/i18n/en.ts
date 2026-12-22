@@ -402,7 +402,7 @@ export const en = {
   meta: {
     title: "Yumo App: Learn Japanese with a Lock Screen Word Widget",
     description:
-      "The official Yumo app puts a new Japanese word on your iPhone Lock Screen every few hours, and its AI translator explains any sentence word by word. Free N5, 8,000+ words, JLPT N5 to N1.",
+      "The official Yumo app puts a new Japanese word on your iPhone Lock Screen every few hours, and its AI translator explains every word. Free N5, 8,000+ words to N1.",
     ogDescription:
       'A new Japanese word every few hours, and a translator that teaches you the sentence. 8,000+ words, JLPT N5 to N1.',
   },

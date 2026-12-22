@@ -160,7 +160,7 @@ const DISCOVERY_COPY: Record<Locale, Record<'learn-japanese' | 'japanese-vocabul
     'japanese-flashcards': {
       title: 'Japanese Flashcards, Without the Review Pile-Up',
       description:
-        'Japanese flashcards work, until reviews pile up. Yumo is the alternative: a new JLPT word on your Lock Screen every few hours, {n5} N5 words free, no deck to maintain.',
+        'Japanese flashcards work, until reviews pile up. Yumo is the alternative: a new JLPT word on your Lock Screen every few hours, 719 N5 words free, no deck.',
       eyebrow: 'Japanese flashcards',
       h1: 'Japanese flashcards, and the widget alternative',
       linkLabel: 'Japanese flashcards',
@@ -205,9 +205,9 @@ const DISCOVERY_COPY: Record<Locale, Record<'learn-japanese' | 'japanese-vocabul
   },
   fr: {
     'learn-japanese': {
-      title: 'Comment apprendre le japonais : une méthode simple par niveau',
+      title: 'Apprendre le japonais : une méthode simple par niveau',
       description:
-        'Comment apprendre le japonais sans s’épuiser : les kana d’abord, puis le vocabulaire par niveau JLPT, un peu chaque jour. Yumo affiche un mot nouveau sur votre écran verrouillé.',
+        'Apprendre le japonais sans s’épuiser : les kana d’abord, puis le vocabulaire par niveau JLPT, un peu chaque jour, avec un mot sur l’écran verrouillé.',
       eyebrow: 'Apprendre le japonais',
       h1: 'Comment apprendre le japonais',
       linkLabel: 'Comment apprendre le japonais',
@@ -305,7 +305,7 @@ const DISCOVERY_COPY: Record<Locale, Record<'learn-japanese' | 'japanese-vocabul
     'japanese-flashcards': {
       title: 'Flashcards japonais, sans la pile de révisions en retard',
       description:
-        'Les flashcards japonais marchent, jusqu’à ce que les révisions s’accumulent. Yumo est l’alternative : un mot JLPT nouveau sur l’écran verrouillé toutes les quelques heures, {n5} mots N5 gratuits.',
+        'Les flashcards japonais marchent, jusqu’à ce que les révisions s’accumulent. L’alternative : un mot JLPT sur l’écran verrouillé, 719 mots N5 gratuits.',
       eyebrow: 'Flashcards japonais',
       h1: 'Les flashcards japonais, et l’alternative widget',
       linkLabel: 'Flashcards japonais',
@@ -595,7 +595,7 @@ const DISCOVERY_COPY: Record<Locale, Record<'learn-japanese' | 'japanese-vocabul
     'japanese-flashcards': {
       title: 'Flashcard tiếng Nhật, không còn đống bài ôn tồn đọng',
       description:
-        'Flashcard tiếng Nhật hiệu quả, cho tới khi bài ôn chất đống. Yumo là lựa chọn thay thế: một từ JLPT mới trên màn hình khóa sau mỗi vài giờ, {n5} từ N5 miễn phí, không phải quản lý bộ thẻ.',
+        'Flashcard tiếng Nhật hiệu quả, cho tới khi bài ôn chất đống. Yumo thay thế: một từ JLPT mới trên màn hình khóa mỗi vài giờ, 719 từ N5 miễn phí.',
       eyebrow: 'Flashcard tiếng Nhật',
       h1: 'Flashcard tiếng Nhật, và lựa chọn tiện ích',
       linkLabel: 'Flashcard tiếng Nhật',
@@ -642,7 +642,7 @@ const DISCOVERY_COPY: Record<Locale, Record<'learn-japanese' | 'japanese-vocabul
     'learn-japanese': {
       title: 'Japanisch lernen: eine einfache Methode nach Level',
       description:
-        'Japanisch lernen ohne auszubrennen: erst Kana, dann Vokabeln nach JLPT-Level, jeden Tag ein bisschen. Yumo zeigt alle paar Stunden ein neues Wort auf dem Sperrbildschirm.',
+        'Japanisch lernen ohne auszubrennen: erst Kana, dann Vokabeln nach JLPT-Level, jeden Tag ein bisschen, mit einem Wort auf dem Sperrbildschirm.',
       eyebrow: 'Japanisch lernen',
       h1: 'Wie man Japanisch lernt',
       linkLabel: 'Japanisch lernen',
@@ -740,7 +740,7 @@ const DISCOVERY_COPY: Record<Locale, Record<'learn-japanese' | 'japanese-vocabul
     'japanese-flashcards': {
       title: 'Japanisch Karteikarten, ohne den Wiederholungs-Stau',
       description:
-        'Japanisch Karteikarten wirken, bis sich Wiederholungen stauen. Yumo ist die Alternative: alle paar Stunden ein neues JLPT-Wort auf dem Sperrbildschirm, {n5} N5-Wörter kostenlos.',
+        'Japanisch Karteikarten wirken, bis sich Wiederholungen stauen. Die Alternative: ein JLPT-Wort auf dem Sperrbildschirm, 719 N5-Wörter kostenlos.',
       eyebrow: 'Japanisch Karteikarten',
       h1: 'Japanisch Karteikarten, und die Widget-Alternative',
       linkLabel: 'Japanisch Karteikarten',
@@ -787,7 +787,7 @@ const DISCOVERY_COPY: Record<Locale, Record<'learn-japanese' | 'japanese-vocabul
     'learn-japanese': {
       title: 'Cómo aprender japonés: un método simple por niveles',
       description:
-        'Cómo aprender japonés sin quemarte: primero el kana, luego vocabulario por nivel JLPT, un poco cada día. Yumo pone una palabra nueva en tu pantalla de bloqueo cada pocas horas.',
+        'Cómo aprender japonés sin quemarte: primero el kana, luego vocabulario por nivel JLPT, un poco cada día, con una palabra en tu pantalla de bloqueo.',
       eyebrow: 'Aprender japonés',
       h1: 'Cómo aprender japonés',
       linkLabel: 'Cómo aprender japonés',
@@ -885,7 +885,7 @@ const DISCOVERY_COPY: Record<Locale, Record<'learn-japanese' | 'japanese-vocabul
     'japanese-flashcards': {
       title: 'Tarjetas de japonés, sin la pila de repasos atrasados',
       description:
-        'Las tarjetas de japonés funcionan, hasta que los repasos se acumulan. Yumo es la alternativa: una palabra JLPT nueva en tu pantalla de bloqueo cada pocas horas, {n5} palabras N5 gratis.',
+        'Las tarjetas de japonés funcionan, hasta que los repasos se acumulan. La alternativa: una palabra JLPT en tu pantalla de bloqueo, 719 palabras N5 gratis.',
       eyebrow: 'Tarjetas de japonés',
       h1: 'Tarjetas de japonés, y la alternativa del widget',
       linkLabel: 'Tarjetas de japonés',
