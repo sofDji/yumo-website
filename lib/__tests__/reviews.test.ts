@@ -4,7 +4,7 @@ import { LOCALES } from '../i18n/locales';
 import { getDictionary } from '../i18n';
 import { en } from '../i18n/en';
 import { fr } from '../i18n/fr';
-import { HERO_CARDS, HERO_CARD_COPY, heroCardImage } from '../hero-cards';
+import { HERO_CARDS, HERO_CARD_COPY, HERO_CARD_WORDS, heroCardImage } from '../hero-cards';
 import { reviewFor, REVIEWS } from '../reviews';
 import { APP_STORE_RATING, APP_STORE_URL, SOCIAL, STORE_TITLE } from '../site';
 
@@ -97,9 +97,10 @@ describe('the hero cards', () => {
     expect(HERO_CARDS).toHaveLength(5);
     for (const locale of LOCALES) {
       for (const card of HERO_CARDS) {
-        expect(HERO_CARD_COPY[locale][card].title.length).toBeGreaterThan(0);
-        expect(HERO_CARD_COPY[locale][card].sub.length).toBeGreaterThan(0);
-        expect(existsSync(`public${heroCardImage(card, locale)}`)).toBe(true);
+        expect(HERO_CARD_COPY[locale][card].meaning.length).toBeGreaterThan(0);
+        expect(HERO_CARD_COPY[locale][card].definition).toMatch(/\.$/);
+        expect(existsSync(`public${heroCardImage(card)}`)).toBe(true);
+        expect(HERO_CARD_WORDS[card].kana).toMatch(/^[\u3041-\u3096]+$/);
       }
     }
   });

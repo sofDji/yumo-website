@@ -1,58 +1,64 @@
 import type { Locale } from './i18n/locales';
 
-/** What Yumo does, one card each, in the order they fan out from left to right. */
+/** What Yumo does, one Japanese verb each, in the order they fan out from left to right. */
 export const HERO_CARDS = ['translate', 'understand', 'remember', 'practise', 'listen'] as const;
 export type HeroCard = (typeof HERO_CARDS)[number];
 
-/**
- * The picture on a card, from public/hero/cards. They hold Japanese only, so
- * all languages share them, except the iPhone: its date and the meaning in the
- * widget are the reader's own.
- */
-export const heroCardImage = (card: HeroCard, locale: Locale) =>
-  `/hero/cards/${card === 'remember' ? `remember-${locale}` : card}.webp`;
+/** The gradient behind a card, from public/hero/cards. */
+export const heroCardImage = (card: HeroCard) => `/hero/cards/${card}.webp`;
 
-export const HERO_CARD_COPY: Record<Locale, Record<HeroCard, { title: string; sub: string }>> = {
+/** The word on a card. The romaji is written as in the app: renshuu, not renshū. */
+export const HERO_CARD_WORDS: Record<HeroCard, { kanji: string; kana: string; romaji: string }> = {
+  translate: { kanji: '訳す', kana: 'やくす', romaji: 'yakusu' },
+  understand: { kanji: '分かる', kana: 'わかる', romaji: 'wakaru' },
+  remember: { kanji: '覚える', kana: 'おぼえる', romaji: 'oboeru' },
+  practise: { kanji: '練習する', kana: 'れんしゅうする', romaji: 'renshuu suru' },
+  listen: { kanji: '聞く', kana: 'きく', romaji: 'kiku' },
+};
+
+/** Its meaning and a short definition. Two lines at most on a side card, or
+ *  the last one sinks into the bottom of the hero. */
+export const HERO_CARD_COPY: Record<Locale, Record<HeroCard, { meaning: string; definition: string }>> = {
   en: {
-    translate: { title: 'Translate', sub: 'your sentence' },
-    understand: { title: 'Understand', sub: 'word by word' },
-    remember: { title: 'Remember', sub: 'on your screen' },
-    practise: { title: 'Practise', sub: 'with a quiz' },
-    listen: { title: 'Listen', sub: 'to every word' },
+    translate: { meaning: 'Translate', definition: 'Say a sentence in another language.' },
+    understand: { meaning: 'Understand', definition: 'Grasp what each word means.' },
+    remember: { meaning: 'Remember', definition: 'Keep a word in mind for good.' },
+    practise: { meaning: 'Practise', definition: 'Do it again and again to improve.' },
+    listen: { meaning: 'Listen', definition: 'Pay attention to every word.' },
   },
   fr: {
-    translate: { title: 'Traduire', sub: 'votre phrase' },
-    understand: { title: 'Comprendre', sub: 'mot à mot' },
-    remember: { title: 'Retenir', sub: 'sur votre écran' },
-    practise: { title: 'Pratiquer', sub: 'avec un quiz' },
-    listen: { title: 'Écouter', sub: 'chaque mot' },
+    translate: { meaning: 'Traduire', definition: 'Dire une phrase dans une autre langue.' },
+    understand: { meaning: 'Comprendre', definition: 'Saisir le sens de chaque mot.' },
+    remember: { meaning: 'Retenir', definition: 'Garder un mot en mémoire, pour de bon.' },
+    practise: { meaning: 'Pratiquer', definition: 'S’exercer encore et encore pour progresser.' },
+    listen: { meaning: 'Écouter', definition: 'Tendre l’oreille à chaque mot.' },
   },
   de: {
-    translate: { title: 'Übersetzen', sub: 'deinen Satz' },
-    understand: { title: 'Verstehen', sub: 'Wort für Wort' },
-    remember: { title: 'Behalten', sub: 'auf deinem Bildschirm' },
-    practise: { title: 'Üben', sub: 'mit einem Quiz' },
-    listen: { title: 'Anhören', sub: 'jedes Wort' },
+    translate: { meaning: 'Übersetzen', definition: 'Etwas in einer anderen Sprache sagen.' },
+    understand: { meaning: 'Verstehen', definition: 'Den Sinn jedes Wortes erfassen.' },
+    remember: { meaning: 'Behalten', definition: 'Sich ein Wort dauerhaft merken.' },
+    practise: { meaning: 'Üben', definition: 'Wiederholen, um besser zu werden.' },
+    listen: { meaning: 'Anhören', definition: 'Auf jedes Wort genau achten.' },
   },
   es: {
-    translate: { title: 'Traducir', sub: 'tu frase' },
-    understand: { title: 'Entender', sub: 'palabra por palabra' },
-    remember: { title: 'Recordar', sub: 'en tu pantalla' },
-    practise: { title: 'Practicar', sub: 'con un quiz' },
-    listen: { title: 'Escuchar', sub: 'cada palabra' },
+    translate: { meaning: 'Traducir', definition: 'Decir una frase en otro idioma.' },
+    understand: { meaning: 'Entender', definition: 'Captar el sentido de cada palabra.' },
+    remember: { meaning: 'Recordar', definition: 'Guardar una palabra en la memoria.' },
+    practise: { meaning: 'Practicar', definition: 'Repetir una y otra vez para mejorar.' },
+    listen: { meaning: 'Escuchar', definition: 'Prestar atención a cada palabra.' },
   },
   ko: {
-    translate: { title: '번역하기', sub: '내 문장을' },
-    understand: { title: '이해하기', sub: '단어 하나하나' },
-    remember: { title: '기억하기', sub: '내 화면에서' },
-    practise: { title: '연습하기', sub: '퀴즈로' },
-    listen: { title: '듣기', sub: '모든 단어를' },
+    translate: { meaning: '번역하다', definition: '문장을 다른 언어로 옮기는 것.' },
+    understand: { meaning: '이해하다', definition: '단어 하나하나의 뜻을 아는 것.' },
+    remember: { meaning: '기억하다', definition: '단어를 오래 기억해 두는 것.' },
+    practise: { meaning: '연습하다', definition: '잘할 때까지 되풀이하는 것.' },
+    listen: { meaning: '듣다', definition: '모든 단어에 귀 기울이는 것.' },
   },
   vi: {
-    translate: { title: 'Dịch', sub: 'câu của bạn' },
-    understand: { title: 'Hiểu', sub: 'từng từ một' },
-    remember: { title: 'Ghi nhớ', sub: 'trên màn hình của bạn' },
-    practise: { title: 'Luyện tập', sub: 'với câu đố' },
-    listen: { title: 'Nghe', sub: 'từng từ' },
+    translate: { meaning: 'Dịch', definition: 'Nói một câu bằng ngôn ngữ khác.' },
+    understand: { meaning: 'Hiểu', definition: 'Nắm được nghĩa của từng từ.' },
+    remember: { meaning: 'Ghi nhớ', definition: 'Giữ một từ thật lâu trong trí nhớ.' },
+    practise: { meaning: 'Luyện tập', definition: 'Làm đi làm lại để tiến bộ hơn.' },
+    listen: { meaning: 'Nghe', definition: 'Chú ý lắng nghe từng từ.' },
   },
 };

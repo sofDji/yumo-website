@@ -200,28 +200,57 @@ html[data-device='android'] .on-android { display: contents; }
   transition: transform 0.35s var(--ease);
   animation: fan-rise 0.9s var(--ease) var(--delay) backwards;
 }
+/* Darkens the gradient, which lies underneath, enough for the white text. */
+.feature-card > img { z-index: -1; }
+.feature-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.36) 230px, rgba(0, 0, 0, 0.2) 330px);
+}
 /* The lit edge, above the picture. */
 .feature-card::after {
   content: "";
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), inset 0 0 0 1px rgba(255, 255, 255, 0.14);
 }
-.feature-card-title,
-.feature-card-sub { position: relative; }
-.feature-card-title {
-  font-size: 27px;
+.feature-word { position: relative; color: #fff; }
+.feature-word-kanji {
+  font-size: 54px;
+  font-weight: 700;
+  line-height: 59px;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.feature-word-long { font-size: 42px; }
+.feature-word-kana { margin-top: 10px; font-size: 17px; font-weight: 600; }
+.feature-word-romaji { margin-top: 2px; font-size: 15px; font-weight: 500; }
+.feature-word-meaning {
+  margin-top: 17px;
+  font-size: 23px;
   font-weight: 600;
-  line-height: 1.1;
-  letter-spacing: -0.025em;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
 }
-.feature-card-sub {
-  margin-top: 5px;
-  font-size: 15px;
+/* No wider than what the next card leaves in sight. */
+.feature-word-definition {
+  margin-top: 6px;
+  max-width: 172px;
+  font-size: 14.5px;
   font-weight: 500;
-  color: var(--muted);
+  line-height: 1.4;
+  text-wrap: balance;
+  word-break: keep-all;
 }
+.text-right .feature-word-definition { margin-left: auto; }
+.feature-card-main .feature-word { padding-top: 14px; }
+.feature-card-main .feature-word-kanji { font-size: 70px; line-height: 77px; }
+.feature-card-main .feature-word-kana { font-size: 20px; }
+.feature-card-main .feature-word-romaji { font-size: 17px; }
+.feature-card-main .feature-word-meaning { margin-top: 22px; font-size: 29px; }
+.feature-card-main .feature-word-definition { max-width: 225px; font-size: 16.5px; }
 .fan-cta {
   z-index: 7;
   margin: -22px 0 0 22px;
@@ -250,17 +279,29 @@ html[data-device='android'] .on-android { display: contents; }
 }
 @media (max-width: 1260px) { .feature-fan { --s: 0.8; } }
 @media (max-width: 1010px) { .feature-fan { --s: 0.62; } }
-/* A phone shows the iPhone card, and the two beside it peeking in: their
-   titles would be cut by the screen, so only the objects show. */
+/* A phone shows the middle card, and the two beside it peeking in: too narrow
+   for the text, they carry their word alone, upright as in a Japanese book. */
 @media (max-width: 767px) {
   .feature-fan { --s: 0.8; height: 342px; margin-top: 72px; }
   .feature-card { height: 500px; }
   .feature-card-outer { display: none; }
-  .feature-card-side .feature-card-title,
-  .feature-card-side .feature-card-sub { opacity: 0; }
+  .feature-card-side .feature-word > :not(.feature-word-kanji) { display: none; }
+  .feature-card-side .feature-word { position: absolute; top: 52px; left: 178px; transform: translateX(-50%); }
+  .feature-card-side.text-right .feature-word { left: 108px; }
+  .feature-card-side .feature-word-kanji {
+    font-size: 50px;
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    writing-mode: vertical-rl;
+  }
   .fan-cta { margin: -34px 0 0 -22px; }
 }
-@media (max-width: 359px) { .fan-cta { margin-left: -56px; } }
+@media (max-width: 359px) {
+  .fan-cta { margin-left: -56px; }
+  .feature-card-side .feature-word { left: 197px; }
+  .feature-card-side.text-right .feature-word { left: 89px; }
+  .feature-card-side .feature-word-kanji { font-size: 34px; }
+}
 /* On a computer the hero fills the window: the text gets air under the nav and
    the cards run to the bottom edge. The 38px are what the nav above it takes,
    less the hero's own pull upwards. Not on a portrait screen, far too tall. */

@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import type { CSSProperties } from 'react';
-import { HERO_CARDS, HERO_CARD_COPY, heroCardImage } from '@/lib/hero-cards';
+import { HERO_CARDS, HERO_CARD_COPY, HERO_CARD_WORDS, heroCardImage } from '@/lib/hero-cards';
 import type { Locale } from '@/lib/i18n';
 import { APP_STORE_URL, PLAY_STORE_URL } from '@/lib/site';
 import { webAppLink } from '@/lib/web-app';
@@ -30,9 +30,9 @@ function Cta({ href, label }: { href: string; label: string }) {
 }
 
 /**
- * What Yumo does, as five cards fanned out and cut off by the bottom of the
- * hero. Each object sits in the middle of its card, and the cards in front may
- * cover part of it.
+ * What Yumo does, as five Japanese verbs explained the way the app explains a
+ * word: kanji, kana, romaji, meaning. They are fanned out and cut off by the
+ * bottom of the hero.
  */
 export function FeatureFan({ locale }: { locale: Locale }) {
   const t = WEB_COPY[locale];
@@ -42,11 +42,12 @@ export function FeatureFan({ locale }: { locale: Locale }) {
         {HERO_CARDS.map((card, i) => {
           const place = PLACES[i];
           const side = Math.abs(i - 2);
+          const word = HERO_CARD_WORDS[card];
           const copy = HERO_CARD_COPY[locale][card];
           return (
             <li
               key={card}
-              className={`feature-card ${side === 2 ? 'feature-card-outer' : side === 1 ? 'feature-card-side' : ''} ${
+              className={`feature-card ${['feature-card-main', 'feature-card-side', 'feature-card-outer'][side]} ${
                 i > 2 ? 'text-right' : ''
               }`}
               style={
@@ -60,15 +61,29 @@ export function FeatureFan({ locale }: { locale: Locale }) {
               }
             >
               <Image
-                src={heroCardImage(card, locale)}
+                src={heroCardImage(card)}
                 alt=""
                 fill
                 sizes="286px"
                 priority={side === 0}
                 className="object-cover"
               />
-              <p className="feature-card-title">{copy.title}</p>
-              <p className="feature-card-sub">{copy.sub}</p>
+              <div className="feature-word">
+                <p
+                  lang="ja"
+                  className={`feature-word-kanji font-jp ${word.kanji.length > 3 ? 'feature-word-long' : ''}`}
+                >
+                  {word.kanji}
+                </p>
+                <p lang="ja" className="feature-word-kana font-jp">
+                  {word.kana}
+                </p>
+                <p lang="ja-Latn" className="feature-word-romaji">
+                  {word.romaji}
+                </p>
+                <p className="feature-word-meaning">{copy.meaning}</p>
+                <p className="feature-word-definition">{copy.definition}</p>
+              </div>
             </li>
           );
         })}
