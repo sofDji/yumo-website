@@ -25,6 +25,12 @@ describe('webAppLink', () => {
     expect(new URLSearchParams(url.hash.slice(1)).get('text')).toBe(text);
   });
 
+  it('carries the pair the visitor set, next to the sentence', () => {
+    const url = new URL(webAppLink('fr', { text: '猫', direction: 'to_ja' }, BASE));
+    expect(new URLSearchParams(url.hash.slice(1)).get('dir')).toBe('to_ja');
+    expect(webAppLink('fr', { text: '猫' }, BASE)).not.toContain('dir=');
+  });
+
   it('leaves an empty sentence out and cuts an over-long one', () => {
     expect(webAppLink('en', { text: '  ' }, BASE)).not.toContain('#');
     const url = new URL(webAppLink('en', { text: 'a'.repeat(999) }, BASE));

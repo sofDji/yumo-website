@@ -21,12 +21,14 @@ export type Device = 'desktop' | 'ios' | 'android';
  */
 export function webAppLink(
   locale: Locale,
-  { paywall, text }: { paywall?: 'pro' | 'plus'; text?: string } = {},
+  { paywall, text, direction }: { paywall?: 'pro' | 'plus'; text?: string; direction?: 'to_ja' | 'from_ja' } = {},
   base: string = WEB_APP_URL,
 ): string {
   const query = new URLSearchParams({ lang: locale, ...(paywall ? { paywall } : {}) });
   const sentence = text?.trim().slice(0, MAX_SENTENCE);
-  return `${base}/translator?${query}${sentence ? `#text=${encodeURIComponent(sentence)}` : ''}`;
+  // After the #, so no server sees the sentence. dir is the pair as the visitor set it.
+  const hash = sentence ? `#text=${encodeURIComponent(sentence)}${direction ? `&dir=${direction}` : ''}` : '';
+  return `${base}/translator?${query}${hash}`;
 }
 
 /** Runs in the browser through deviceScript, so it must not use anything outside itself. */
