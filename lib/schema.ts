@@ -56,6 +56,10 @@ function organization() {
     '@type': 'Organization',
     '@id': ORG_ID,
     name: 'Yumo',
+    // "Yumo" alone is shared with other brands (Search Console shows the bare
+    // name at position 10). These are the names the store listing and the
+    // social handles (yumojapanese) use, so Google can tie them to this site.
+    alternateName: ['Yumo app', 'Yumo Japanese', STORE_TITLE],
     url: `${SITE_URL}/`,
     logo: {
       '@type': 'ImageObject',
@@ -66,7 +70,9 @@ function organization() {
     founder: { '@type': 'Person', name: 'SofDji' },
     // The same profiles the footer links, so the markup never claims an
     // account the page doesn't show.
-    sameAs: Object.values(SOCIAL).map((profile) => profile.url),
+    // The store listings count too: they are the brand's most authoritative
+    // pages, and naming them links "Yumo" the app to this site.
+    sameAs: [...Object.values(SOCIAL).map((profile) => profile.url), ...storeUrls()],
     // The address the support page and footer already publish, and the only
     // channel there is — so it is stated as the one contact point.
     contactPoint: {

@@ -253,9 +253,9 @@ describe('home JSON-LD', () => {
     }
   });
 
-  it('ties the organization to exactly the profiles the footer links', () => {
+  it('ties the organization to exactly the profiles and store listings the page links', () => {
     const org = ofType(graphs.en, 'Organization');
-    expect(org.sameAs).toEqual(Object.values(SOCIAL).map((p) => p.url));
+    expect(org.sameAs).toEqual([...Object.values(SOCIAL).map((p) => p.url), ...storeUrls()]);
     for (const url of org.sameAs as string[]) {
       expect(url).toMatch(/^https:\/\//);
     }

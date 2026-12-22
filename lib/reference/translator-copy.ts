@@ -82,7 +82,7 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
   en: {
     title: 'Free Japanese Translator: Every Word Explained',
     description:
-      'Free Japanese translator: type a sentence, get natural Japanese with kanji, kana and romaji, then every word explained. Casual, polite or formal, online or on iPhone.',
+      'Free Japanese translator: get natural Japanese with kanji, kana and romaji, and every word explained. Casual, polite or formal, online or on iPhone.',
     eyebrow: 'Yumo Translator',
     h1: 'A Japanese translator that explains every word',
     intro: [
