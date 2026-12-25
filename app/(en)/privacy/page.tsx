@@ -6,7 +6,7 @@ import { pageGraph } from '@/lib/schema';
 import { SUPPORT_EMAIL } from '@/lib/site';
 
 const DESCRIPTION =
-  'Yumo has no advertising and no tracking. Only the Translator needs an account. What the app sends, to whom, how to delete it, and what this website measures.';
+  'Yumo has no advertising and no tracking. Only the Translator uses an account. What the app sends, to whom, how to delete it, and what this website measures.';
 
 const TITLE = 'Yumo Privacy Policy — no ads, no tracking';
 
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective December 14, 2026">
+    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective December 25, 2026">
       <JsonLd
         data={pageGraph({
           locale: 'en',
@@ -31,8 +31,8 @@ export default function PrivacyPage() {
       <p>
         Yumo is a Japanese vocabulary app. Most of it works entirely on your
         device, with no account. The Translator is the exception: it needs an
-        account and an internet connection, and it is described below. Yumo has
-        no advertising and no tracking.
+        internet connection and, after a first sentence, an account. It is
+        described below. Yumo has no advertising and no tracking.
       </p>
 
       <h2>Data stored on your device</h2>
@@ -53,9 +53,16 @@ export default function PrivacyPage() {
         receives the push token Apple assigns to your device, an anonymous
         identifier, your device model, operating system version, language, time
         zone and IP address, and when you open the app or a notification. This is
-        used only to deliver these notifications and count how many were opened —
-        never for advertising, and it is not linked to your Yumo account. Turn off <em>News &amp; updates</em> in Yumo&apos;s
-        Settings to stop them at any time.
+        used only to deliver these notifications and count how many were opened,
+        never for advertising. Turn off <em>News &amp; updates</em> in
+        Yumo&apos;s Settings to stop them at any time.
+      </p>
+      <p>
+        If you sign in to the Translator, the app also sends our server the
+        OneSignal identifier of your device, which is then linked to your Yumo
+        account. We use it only to remind you, at most once a week, that your
+        free translations are ready again. The same switch stops these
+        reminders.
       </p>
 
       <h2>Sentence on the Lock Screen (Yumo Pro, iPhone)</h2>
@@ -80,11 +87,23 @@ export default function PrivacyPage() {
       <h2>The Translator and your account</h2>
       <p>
         The Translator turns a sentence you type or say into Japanese, or
-        Japanese into your language, and explains it word by word. To use it you
-        sign in with Apple or Google. Sign-in is handled by{' '}
+        Japanese into your language, and explains it word by word. Your first
+        sentence can be translated without signing in; after that, you sign in
+        with Apple or Google. Accounts are handled by{' '}
         <a href="https://supabase.com/privacy">Supabase</a>, which hosts
         Yumo&apos;s server database together with{' '}
         <a href="https://vercel.com/legal/privacy-policy">Vercel</a>.
+      </p>
+      <p>
+        <strong>Your first sentence, before you sign in.</strong> To translate
+        it, the app creates a temporary account on our server: a random
+        identifier with no name and no email. It holds that sentence, its
+        translation, what you open about it, your app language and settings
+        listed below, and the record of the AI requests it caused. If you then
+        sign in, the sentence moves to your account. If you don&apos;t, we
+        remove unused temporary accounts from time to time. The cost and time of
+        those AI requests are also kept for about two days, to limit what free
+        sentences cost us each day.
       </p>
       <p>
         <strong>What your account holds.</strong> Your email address (Apple
@@ -107,8 +126,8 @@ export default function PrivacyPage() {
         server sends Anthropic the text of your sentence and our instructions,
         and nothing that identifies you: not your name, email or account
         identifier. Anthropic processes it under its commercial terms, which do
-        not allow it to train its models on this data. The app tells you this on
-        the sign-in screen before you start.
+        not allow it to train its models on this data. The app tells you this
+        before you send your first sentence.
       </p>
       <p>
         <strong>Shared translations.</strong> When a sentence has been
@@ -207,7 +226,7 @@ export default function PrivacyPage() {
 
       <h2>Children</h2>
       <p>
-        Outside the Translator, Yumo collects no personal data from anyone. The
+        Outside the Translator and the services described above, Yumo collects no personal data from anyone. The
         Translator is not meant for children under 13, and we don&apos;t
         knowingly hold an account for one. If you think a child has an account,
         write to us and we will delete it.
