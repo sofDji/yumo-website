@@ -12,6 +12,11 @@ export function inviteCode(pathname: string): string | null {
   return /^[2-9A-HJKMNP-Z]{6}$/.test(code) ? code : null;
 }
 
+/** The Translator in the browser, which keeps the code until the friend signs in. */
+export function webInviteUrl(lang: Locale, code: string | null): string {
+  return `https://app.yumo.lol/translator?lang=${lang}${code ? `&invite=${code}` : ''}`;
+}
+
 type InviteCopy = {
   title: string;
   description: string;
@@ -20,6 +25,7 @@ type InviteCopy = {
   gift: string;
   credits: string;
   download: string;
+  web: string;
   codeLabel: string;
   copy: string;
   copied: string;
@@ -37,11 +43,12 @@ export const INVITE_COPY: Record<Locale, InviteCopy> = {
     gift: 'And gives you {credits} to write back.',
     credits: '5 translations',
     download: 'Download Yumo',
+    web: 'Continue on the web',
     codeLabel: 'Code to enter when you sign up',
     copy: 'Copy the code',
     copied: 'Code copied',
-    note: 'For a new account. Free, on iPhone.',
-    noteBoth: 'For a new account. Free, on iPhone and Android.',
+    note: 'For a new account. Free, on iPhone and on the web.',
+    noteBoth: 'For a new account. Free, on iPhone, Android and the web.',
   },
   fr: {
     title: 'On apprend le japonais ensemble\u00A0?',
@@ -51,11 +58,12 @@ export const INVITE_COPY: Record<Locale, InviteCopy> = {
     gift: 'Et t’offre {credits} pour lui répondre.',
     credits: '5 traductions',
     download: 'Télécharger Yumo',
+    web: 'Continuer sur le web',
     codeLabel: 'Code à donner à l’inscription',
     copy: 'Copier le code',
     copied: 'Code copié',
-    note: 'Pour un nouveau compte. Gratuit, sur iPhone.',
-    noteBoth: 'Pour un nouveau compte. Gratuit, sur iPhone et Android.',
+    note: 'Pour un nouveau compte. Gratuit, sur iPhone et sur le web.',
+    noteBoth: 'Pour un nouveau compte. Gratuit, sur iPhone, Android et sur le web.',
   },
   de: {
     title: 'Lernen wir zusammen Japanisch?',
@@ -65,11 +73,12 @@ export const INVITE_COPY: Record<Locale, InviteCopy> = {
     gift: 'Und schenkt dir {credits} für deine Antwort.',
     credits: '5 Übersetzungen',
     download: 'Yumo laden',
+    web: 'Im Browser weitermachen',
     codeLabel: 'Code für die Anmeldung',
     copy: 'Code kopieren',
     copied: 'Code kopiert',
-    note: 'Für ein neues Konto. Kostenlos, auf dem iPhone.',
-    noteBoth: 'Für ein neues Konto. Kostenlos, für iPhone und Android.',
+    note: 'Für ein neues Konto. Kostenlos, auf dem iPhone und im Web.',
+    noteBoth: 'Für ein neues Konto. Kostenlos, für iPhone, Android und im Web.',
   },
   es: {
     title: '¿Aprendemos japonés juntos?',
@@ -79,11 +88,12 @@ export const INVITE_COPY: Record<Locale, InviteCopy> = {
     gift: 'Y te regala {credits} para responderle.',
     credits: '5 traducciones',
     download: 'Descargar Yumo',
+    web: 'Continuar en la web',
     codeLabel: 'Código para el registro',
     copy: 'Copiar el código',
     copied: 'Código copiado',
-    note: 'Para una cuenta nueva. Gratis, en iPhone.',
-    noteBoth: 'Para una cuenta nueva. Gratis, en iPhone y Android.',
+    note: 'Para una cuenta nueva. Gratis, en iPhone y en la web.',
+    noteBoth: 'Para una cuenta nueva. Gratis, en iPhone, Android y en la web.',
   },
   ko: {
     title: '같이 일본어 공부할래요?',
@@ -93,11 +103,12 @@ export const INVITE_COPY: Record<Locale, InviteCopy> = {
     gift: '답장할 수 있게 {credits}도 선물했어요.',
     credits: '번역 5회',
     download: 'Yumo 다운로드',
+    web: '웹에서 계속하기',
     codeLabel: '가입할 때 넣는 코드',
     copy: '코드 복사',
     copied: '코드를 복사했어요',
-    note: '새 계정에서 쓸 수 있어요. 무료, iPhone용.',
-    noteBoth: '새 계정에서 쓸 수 있어요. 무료, iPhone과 Android용.',
+    note: '새 계정에서 쓸 수 있어요. 무료, iPhone과 웹에서.',
+    noteBoth: '새 계정에서 쓸 수 있어요. 무료, iPhone, Android, 웹에서.',
   },
   vi: {
     title: 'Mình học tiếng Nhật cùng nhau nhé?',
@@ -107,10 +118,11 @@ export const INVITE_COPY: Record<Locale, InviteCopy> = {
     gift: 'Và tặng bạn {credits} để trả lời.',
     credits: '5 lượt dịch',
     download: 'Tải Yumo',
+    web: 'Tiếp tục trên web',
     codeLabel: 'Mã để nhập khi đăng ký',
     copy: 'Sao chép mã',
     copied: 'Đã sao chép mã',
-    note: 'Dành cho tài khoản mới. Miễn phí, trên iPhone.',
-    noteBoth: 'Dành cho tài khoản mới. Miễn phí, trên iPhone và Android.',
+    note: 'Dành cho tài khoản mới. Miễn phí, trên iPhone và web.',
+    noteBoth: 'Dành cho tài khoản mới. Miễn phí, trên iPhone, Android và web.',
   },
 };

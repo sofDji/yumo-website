@@ -1,13 +1,18 @@
 import { describe, expect, it } from 'vitest';
 import vercel from '../../vercel.json';
 import { LOCALES } from '../i18n';
-import { INVITE_COPY, INVITE_CREDITS, inviteCode } from '../invite';
+import { INVITE_COPY, INVITE_CREDITS, inviteCode, webInviteUrl } from '../invite';
 
 describe('a friend’s link', () => {
   it('reads the code, and nothing that could not be one', () => {
     expect(inviteCode('/i/K7M2QX')).toBe('K7M2QX');
     expect(inviteCode('/i/k7m2qx/')).toBe('K7M2QX');
     for (const path of ['/i/', '/i/K7M2Q', '/i/K7M2Q0', '/invite/fr', '/i/<b>x</b>']) expect(inviteCode(path)).toBeNull();
+  });
+
+  it('carries the code to the web app', () => {
+    expect(webInviteUrl('fr', 'K7M2QX')).toBe('https://app.yumo.lol/translator?lang=fr&invite=K7M2QX');
+    expect(webInviteUrl('de', null)).toBe('https://app.yumo.lol/translator?lang=de');
   });
 
   it('names the same gift in every language', () => {

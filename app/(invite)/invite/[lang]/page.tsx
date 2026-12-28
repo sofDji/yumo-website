@@ -1,3 +1,4 @@
+import { ContinueOnWeb } from '@/components/invite/ContinueOnWeb';
 import { InviteCode } from '@/components/invite/InviteCode';
 import { Logo } from '@/components/ui/Logo';
 import type { Locale } from '@/lib/i18n';
@@ -6,7 +7,8 @@ import { APP_STORE_URL, PLAY_STORE_URL } from '@/lib/site';
 
 // An invitation written in Japanese, read word by word the way the app shows it.
 export default async function InvitePage({ params }: { params: Promise<{ lang: string }> }) {
-  const t = INVITE_COPY[(await params).lang as Locale];
+  const lang = (await params).lang as Locale;
+  const t = INVITE_COPY[lang];
   const [before, after] = t.gift.split('{credits}');
   return (
     <main className="mx-auto flex min-h-svh max-w-[430px] flex-col px-6 pb-8 pt-7">
@@ -33,6 +35,7 @@ export default async function InvitePage({ params }: { params: Promise<{ lang: s
           <span className="on-android"><Download href={PLAY_STORE_URL} label={t.download} /></span>
         </>
       )}
+      <ContinueOnWeb lang={lang} label={t.web} />
       <InviteCode label={t.codeLabel} copy={t.copy} copied={t.copied} />
       <p className="mt-3.5 text-center text-[13px] leading-5 text-muted">{PLAY_STORE_URL === '' ? t.note : t.noteBoth}</p>
     </main>
