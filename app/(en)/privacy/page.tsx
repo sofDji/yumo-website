@@ -209,15 +209,20 @@ export default function PrivacyPage() {
       <h2>Yumo on the web</h2>
       <p>
         Yumo also runs in a browser, at{' '}
-        <a href="https://app.yumo.lol">app.yumo.lol</a>. It needs an account, the
-        same one as the app&apos;s Translator, and what is said above about that
-        account and your translations applies there too. It uses cookies only to
-        keep you signed in and remember your language. Your saved words and
-        practice progress stay in your browser&apos;s storage. If you speak a
-        sentence, your browser turns it into text: some browsers, such as Chrome,
-        send the audio to their maker to do so. A sentence you type on this
-        website is not sent to us until you are signed in there. It waits in your
-        browser, and is then translated like any other.
+        <a href="https://app.yumo.lol">app.yumo.lol</a>. It uses the same account
+        as the app&apos;s Translator, and your first sentence can be translated
+        without one: what is said above about that first sentence, your account
+        and your translations applies there too. It uses cookies only to keep you
+        signed in, and to remember your language, a friend&apos;s code or the
+        offer you were looking at. Your saved words and practice progress stay in
+        your browser&apos;s storage. If you speak a sentence, your browser turns
+        it into text: some browsers, such as Chrome, send the audio to their
+        maker to do so.
+      </p>
+      <p>
+        A sentence you type on this website is sent to us when that page opens,
+        if it is your first one. Otherwise it waits in your browser until you are
+        signed in.
       </p>
 
       <h2>This website</h2>
