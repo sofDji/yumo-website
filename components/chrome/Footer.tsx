@@ -11,6 +11,7 @@ const GUIDES = [
   'japanese-phrases',
   'japanese-vocabulary',
   'japanese-grammar',
+  'japanese-verbs',
   'japanese-numbers',
   'japanese-for-travel',
   'jlpt-preparation',

@@ -70,6 +70,7 @@ export const LOCALISED_ROUTES = [
   'jlpt-vocabulary',
   'japanese-for-travel',
   'japanese-grammar',
+  'japanese-verbs',
   'jlpt-preparation',
   'anime-japanese-phrases',
   'read-manga-in-japanese',
