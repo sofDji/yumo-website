@@ -1,5 +1,27 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "git": {
+    "deploymentEnabled": {
+      "design/hero-3d-cards": false
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/i/:code",
+      "has": [
+        {
+          "type": "query",
+          "key": "l",
+          "value": "(?<l>en|fr|de|es|ko|vi)"
+        }
+      ],
+      "destination": "/invite/:l"
+    },
+    {
+      "source": "/i/:code",
+      "destination": "/invite/en"
+    }
+  ],
   "redirects": [
     {
       "source": "/features/japanese-translator",
