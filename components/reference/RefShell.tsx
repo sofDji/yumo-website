@@ -51,7 +51,7 @@ export function RefShell({
   /** The page's drawing. With one, the page is wider and opens on two columns. */
   art?: ReactNode;
   /** Which reference this is, so the links below leave it out. */
-  current: 'hiragana' | 'katakana' | 'jlpt/n5-kanji' | 'japanese-widget' | 'japanese-translator' | 'learn-japanese' | 'japanese-vocabulary' | 'japanese-flashcards' | 'japanese-for-beginners' | 'japanese-phrases' | 'japanese-numbers' | 'jlpt-vocabulary' | 'japanese-for-travel' | 'japanese-grammar' | 'jlpt-preparation' | 'anime-japanese-phrases' | 'read-manga-in-japanese' | 'anime-to-learn-japanese' | SourceSlug;
+  current: 'hiragana' | 'katakana' | 'jlpt/n5-kanji' | 'japanese-widget' | 'japanese-translator' | 'learn-japanese' | 'japanese-vocabulary' | 'japanese-flashcards' | 'japanese-for-beginners' | 'japanese-phrases' | 'japanese-numbers' | 'jlpt-vocabulary' | 'japanese-for-travel' | 'japanese-grammar' | 'japanese-verbs' | 'jlpt-preparation' | 'anime-japanese-phrases' | 'read-manga-in-japanese' | 'anime-to-learn-japanese' | SourceSlug;
 }) {
   const t = getDictionary(locale);
 
@@ -152,6 +152,7 @@ function RefLinks({ locale, current }: { locale: Locale; current: string }) {
     { path: 'jlpt-vocabulary', label: LEARN_COPY[locale]['jlpt-vocabulary'].linkLabel },
     { path: 'japanese-for-travel', label: LEARN_COPY[locale]['japanese-for-travel'].linkLabel },
     { path: 'japanese-grammar', label: LEARN_COPY[locale]['japanese-grammar'].linkLabel },
+    { path: 'japanese-verbs', label: LEARN_COPY[locale]['japanese-verbs'].linkLabel },
     { path: 'jlpt-preparation', label: LEARN_COPY[locale]['jlpt-preparation'].linkLabel },
     { path: 'anime-japanese-phrases', label: LEARN_COPY[locale]['anime-japanese-phrases'].linkLabel },
     { path: 'read-manga-in-japanese', label: LEARN_COPY[locale]['read-manga-in-japanese'].linkLabel },

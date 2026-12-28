@@ -7,6 +7,7 @@ import {
   type Row,
 } from '@/lib/reference/exhibit-copy';
 import type { LearnPageKey } from '@/lib/reference/learn-copy';
+import { VERBS, VERB_UI } from '@/lib/reference/verbs-copy';
 import { LEVELS, LEVEL_COLORS, LEVEL_LABELS, WORD_COUNTS } from '@/lib/tokens';
 import { AnimeRegister, AnimeTones } from './AnimeVisuals';
 import { stripWords } from './PageArt';
@@ -216,6 +217,56 @@ function Contractions({ locale }: { locale: Locale }) {
   );
 }
 
+
+/** One verb per group, with its group named under the meaning. */
+function VerbGroups({ locale }: { locale: Locale }) {
+  const ui = VERB_UI[locale];
+  const sample = ['飲む', '食べる', 'する'].map((jp) => VERBS.find((v) => v.jp === jp)!);
+  return (
+    <Rows
+      items={sample.map((v) => ({
+        jp: v.jp,
+        reading: v.romaji,
+        meaning: `${v.meaning[locale]} · ${ui.groups[v.group - 1]}`,
+      }))}
+    />
+  );
+}
+
+/** The four forms of nomu that matter first. */
+function VerbForms({ locale }: { locale: Locale }) {
+  const ui = VERB_UI[locale];
+  const nomu = VERBS.find((v) => v.jp === '飲む')!;
+  return (
+    <Rows
+      items={[
+        { jp: nomu.jp, reading: nomu.romaji, meaning: nomu.meaning[locale] },
+        { jp: nomu.te, reading: nomu.teRomaji, meaning: ui.teForm },
+        { jp: nomu.nai, reading: nomu.naiRomaji, meaning: ui.negative },
+        { jp: nomu.ta, reading: nomu.taRomaji, meaning: ui.past },
+      ]}
+    />
+  );
+}
+
+/** Polite masu forms, the safe default. */
+function VerbPolite({ locale }: { locale: Locale }) {
+  const items = [
+    { jp: '飲みます', reading: 'nomimasu', base: '飲む' },
+    { jp: '食べます', reading: 'tabemasu', base: '食べる' },
+    { jp: '行きます', reading: 'ikimasu', base: '行く' },
+  ];
+  return (
+    <Rows
+      items={items.map((it) => ({
+        jp: it.jp,
+        reading: it.reading,
+        meaning: VERBS.find((v) => v.jp === it.base)!.meaning[locale],
+      }))}
+    />
+  );
+}
+
 /** The exhibits of a page, by section index. */
 export function exhibitsFor(page: LearnPageKey, locale: Locale): (ReactNode | undefined)[] {
   switch (page) {
@@ -229,6 +280,8 @@ export function exhibitsFor(page: LearnPageKey, locale: Locale): (ReactNode | un
       return [<KanaPairs key="k" />, <LevelGuide key="l" locale={locale} />, <Widget key="w" locale={locale} />, <Sentence key="s" locale={locale} />];
     case 'japanese-grammar':
       return [<Sentence key="s" locale={locale} />, <ParticleGrid key="p" locale={locale} />, <Rows key="g" items={local(GO, locale)} />];
+    case 'japanese-verbs':
+      return [<VerbGroups key="g" locale={locale} />, <VerbForms key="f" locale={locale} />, <VerbPolite key="p" locale={locale} />];
     case 'japanese-numbers':
       return [<OneToTen key="t" />, <BuiltNumbers key="b" />, <Counters key="c" locale={locale} />];
     case 'japanese-vocabulary':

@@ -46,6 +46,14 @@ export const ART_CAPTION: Record<LearnPageKey, L10n> = {
     ko: 'Watashi wa mizu o nomimasu, 저는 물을 마셔요. 조사는 앞 단어에 붙고, 동사는 항상 맨 뒤에 와요.',
     vi: 'Watashi wa mizu o nomimasu, tôi uống nước. Mỗi trợ từ móc vào từ đứng trước nó, và động từ luôn ở cuối.',
   },
+  'japanese-verbs': {
+    en: 'One verb, three branches: nomu, to drink, becomes nonde (te form), nomanai (do not drink) and nonda (drank). The group decides the branch.',
+    fr: 'Un verbe, trois branches : nomu, boire, donne nonde (forme en te), nomanai (ne pas boire) et nonda (a bu). C’est le groupe qui décide de la branche.',
+    de: 'Ein Verb, drei Zweige: nomu, trinken, wird nonde (te-Form), nomanai (nicht trinken) und nonda (trank). Die Gruppe entscheidet über den Zweig.',
+    es: 'Un verbo, tres ramas: nomu, beber, da nonde (forma te), nomanai (no beber) y nonda (bebió). El grupo decide la rama.',
+    ko: '동사 하나, 가지 세 개예요. nomu(마시다)는 nonde(て형), nomanai(마시지 않다), nonda(마셨다)가 돼요. 그룹이 가지를 정해요.',
+    vi: 'Một động từ, ba nhánh: nomu, uống, thành nonde (dạng te), nomanai (không uống) và nonda (đã uống). Nhóm quyết định nhánh.',
+  },
   'japanese-numbers': {
     en: 'Twenty-five on a soroban, the Japanese abacus. The bead above the bar is worth 5, each bead below is worth 1.',
     fr: 'Vingt-cinq sur un soroban, le boulier japonais. La boule au-dessus de la barre vaut 5, chaque boule en dessous vaut 1.',

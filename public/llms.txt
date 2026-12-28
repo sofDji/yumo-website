@@ -58,6 +58,7 @@ Each page above also exists in French (/fr/...), German (/de/...), Spanish (/es/
 - [Terms](https://yumo.lol/terms)
 - [Japanese for travel](https://yumo.lol/japanese-for-travel): survival phrases for transport, restaurants, hotels and shopping in Japan
 - [Japanese grammar and particles](https://yumo.lol/japanese-grammar): wa, ga, wo, ni, de and SOV word order with examples
+- [Japanese verbs and conjugation](https://yumo.lol/japanese-verbs): the 3 verb groups, te form, negative and past of 50 essential verbs with romaji and meanings in six languages, example sentences broken down word by word
 - [JLPT preparation](https://yumo.lol/jlpt-preparation): study plan by level for the July and December JLPT sessions
 - [Anime Japanese phrases you can actually say](https://yumo.lol/anime-japanese-phrases): anime phrases sorted by register, say anywhere, friends only, anime only, with a word by word breakdown
 - [Read your first manga in Japanese](https://yumo.lol/read-manga-in-japanese): furigana, series by estimated JLPT level, bubble contractions and a reading method

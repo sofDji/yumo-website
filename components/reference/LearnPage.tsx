@@ -12,6 +12,7 @@ import { JpText } from './JpText';
 import { PageArt } from './PageArt';
 import { PhrasesSaas } from './PhrasesSaas';
 import { SaasCta } from './SaasCta';
+import { VerbsTable } from './VerbsTable';
 import { AppAside, PriceText, RefShell } from './RefShell';
 
 export { learnMetadata } from '@/lib/reference/metadata';
@@ -121,6 +122,8 @@ export function LearnPage({ locale, page }: { locale: Locale; page: LearnPageKey
       )}
 
       {page === 'japanese-phrases' && <PhrasesSaas locale={locale} />}
+
+      {page === 'japanese-verbs' && <VerbsTable locale={locale} />}
 
       {(page === 'japanese-vocabulary' || page === 'jlpt-vocabulary') && (
         <section className="mt-14 grid gap-6 border-t border-line pt-12 lg:mt-20 lg:grid-cols-[5fr_7fr] lg:gap-16 lg:pt-16">

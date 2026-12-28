@@ -421,6 +421,33 @@ function Television() {
   );
 }
 
+// ——— Verbs: one stem, three branches ————————————————————————————————————————
+function VerbTree() {
+  const branches: { jp: string; romaji: string; y: number; fill: string }[] = [
+    { jp: '飲んで', romaji: 'nonde', y: 96, fill: P.matcha },
+    { jp: '飲まない', romaji: 'nomanai', y: 240, fill: P.shu },
+    { jp: '飲んだ', romaji: 'nonda', y: 384, fill: P.ai },
+  ];
+  return (
+    <>
+      <rect width="600" height="480" fill={P.paper} />
+      {branches.map((b) => (
+        <path key={b.jp} d={`M210 240 C 300 240, 320 ${b.y}, 392 ${b.y}`} stroke={P.ink} strokeWidth="5" fill="none" />
+      ))}
+      <circle cx="150" cy="240" r="86" fill={P.yolk} stroke={P.ink} strokeWidth="5" />
+      <H t="飲む" x={150} y={240} size={58} />
+      <L t="nomu" x={150} y={282} size={24} />
+      {branches.map((b) => (
+        <g key={b.jp}>
+          <rect x="392" y={b.y - 52} width="176" height="104" rx="18" fill={b.fill} />
+          <H t={b.jp} x={480} y={b.y + 2} size={40} fill={P.white} />
+          <L t={b.romaji} x={480} y={b.y + 36} size={22} fill={P.white} />
+        </g>
+      ))}
+    </>
+  );
+}
+
 export function PageArt({ locale, page }: { locale: Locale; page: LearnPageKey }) {
   const art: Record<LearnPageKey, ReactNode> = {
     'japanese-phrases': <Noren />,
@@ -428,6 +455,7 @@ export function PageArt({ locale, page }: { locale: Locale; page: LearnPageKey }
     'japanese-for-beginners': <Practice />,
     'learn-japanese': <Manuscript />,
     'japanese-grammar': <Train locale={locale} />,
+    'japanese-verbs': <VerbTree />,
     'japanese-numbers': <Soroban />,
     'japanese-vocabulary': <PictureCards />,
     'jlpt-vocabulary': <MenuStrips locale={locale} />,
