@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective December 25, 2026">
+    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective December 28, 2026">
       <JsonLd
         data={pageGraph({
           locale: 'en',
@@ -142,7 +142,17 @@ export default function PrivacyPage() {
         iPhone&apos;s own speech recognition turns your voice into text, and
         Apple may process the audio to do so under{' '}
         <a href="https://www.apple.com/legal/privacy/">Apple&apos;s privacy policy</a>.
-        Yumo receives only the text, never the audio.
+        On Android, the speech service set on your phone, usually Google&apos;s,
+        does the same under its own privacy policy. Yumo receives only the text, never the audio.
+      </p>
+      <p>
+        <strong>Inviting a friend.</strong> If you open <em>Invite a friend</em>,
+        our server creates a code for your account. When someone creates an
+        account with your code, we record which account invited which, the date,
+        and whether the reward was given, so that each of you gets your free
+        translations once. You only see when a friend joined, never their name or
+        email. If one of the two accounts is deleted, the record stays but loses
+        its link to that account, so that a reward can&apos;t be claimed twice.
       </p>
       <p>
         <strong>Deleting it.</strong> In the Translator&apos;s history you can
