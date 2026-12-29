@@ -54,7 +54,7 @@ describe('App Store reviews', () => {
   });
 
   it('only shows the rating the store reports', () => {
-    expect(APP_STORE_RATING).toBe('4.9');
+    expect(APP_STORE_RATING).toBe('4.8');
   });
 });
 

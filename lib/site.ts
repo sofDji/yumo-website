@@ -34,7 +34,7 @@ export const WEB_SALES: boolean = true;
 
 // The average App Store rating, shown without a count while the count is small.
 // Update it by hand from App Store Connect.
-export const APP_STORE_RATING = '4.9';
+export const APP_STORE_RATING = '4.8';
 
 // The story maker's switch: the "New" line in the hero and its section.
 // While it is true the site advertises the feature, so main should carry it only
