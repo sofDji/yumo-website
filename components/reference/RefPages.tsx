@@ -1,8 +1,10 @@
+import type { ReactNode } from 'react';
 import { fill, localePath, type Locale } from '@/lib/i18n';
 import { BASIC_ROWS, COMBO_ROWS, DAKUTEN_ROWS, toKatakana, type KanaCell } from '@/lib/kana';
 import { N5_KANJI, type KanjiGroup } from '@/lib/jlpt/n5-kanji';
 import { KANA_COPY, type Script } from '@/lib/reference/kana-copy';
 import { KANJI_COPY } from '@/lib/reference/kanji-copy';
+import { kanjiHref } from '@/lib/reference/n5-pages';
 import { kanjiValues } from '@/lib/reference/metadata';
 import { jlptGraph } from '@/lib/schema';
 import { AppAside, Intro, RefShell } from './RefShell';
@@ -152,7 +154,7 @@ export function KanjiPage({ locale }: { locale: Locale }) {
           <h2 className="text-2xl font-semibold tracking-tight text-ink">{copy.groups[group]}</h2>
           <div className="mt-6 grid gap-3 md:grid-cols-2">
             {N5_KANJI.filter((k) => k.group === group).map((k) => (
-              <article key={k.k} className="flex gap-4 rounded-2xl border border-line bg-surface p-5">
+              <article key={k.k} className="relative flex gap-4 rounded-2xl border border-line bg-surface p-5 transition-colors has-[a:hover]:border-ink/40">
                 <div className="flex w-14 shrink-0 flex-col items-center">
                   <span lang="ja" className="font-jp text-[40px] leading-none text-ink">
                     {k.k}
@@ -162,7 +164,9 @@ export function KanjiPage({ locale }: { locale: Locale }) {
                   </span>
                 </div>
                 <div className="min-w-0 text-[14px] leading-relaxed">
-                  <h3 className="text-[15px] font-medium text-ink">{k.meaning[locale]}</h3>
+                  <h3 className="text-[15px] font-medium text-ink">
+                    <KanjiLink href={kanjiHref(locale, k.k)}>{k.meaning[locale]}</KanjiLink>
+                  </h3>
                   <dl className="mt-1 grid grid-cols-[auto_1fr] gap-x-3 text-muted">
                     {k.on.length > 0 && (
                       <>
@@ -198,3 +202,13 @@ export function KanjiPage({ locale }: { locale: Locale }) {
     </RefShell>
   );
 }
+
+/** The whole card opens the kanji's page, in the languages that have one. */
+const KanjiLink = ({ href, children }: { href: string | null; children: ReactNode }) =>
+  href ? (
+    <a href={href} className="underline decoration-muted/60 decoration-1 underline-offset-4 after:absolute after:inset-0 after:rounded-2xl">
+      {children}
+    </a>
+  ) : (
+    children
+  );

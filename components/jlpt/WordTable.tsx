@@ -1,5 +1,6 @@
 import { fill, type Locale } from '@/lib/i18n';
 import { LIST_UI } from '@/lib/jlpt/copy';
+import { wordHref } from '@/lib/reference/n5-pages';
 import { byRow, ROW_ROMAJI, type JlptWord } from '@/lib/jlpt/types';
 
 /**
@@ -24,6 +25,8 @@ const LIST = [
   '[&_span:nth-child(2)]:text-[13px] [&_span:nth-child(2)]:text-muted',
   '[&_span:last-child]:ml-auto [&_span:last-child]:text-right [&_span:last-child]:text-[13px]',
   '[&_span:last-child]:leading-snug [&_span:last-child]:text-muted',
+  // A word with its own page: the underline says so without a second column.
+  '[&_a]:underline [&_a]:decoration-muted/60 [&_a]:decoration-1 [&_a]:underline-offset-[6px] [&_a:hover]:text-accent',
 ].join(' ');
 
 export function WordTable({ words, locale = 'en' }: { words: JlptWord[]; locale?: Locale }) {
@@ -80,13 +83,16 @@ export function WordTable({ words, locale = 'en' }: { words: JlptWord[]; locale?
             {/* lang on the list, not the rows: the kanji and kana are Japanese,
                 so only the gloss has to opt back out. */}
             <ul lang="ja" className={LIST}>
-              {rowWords.map((word) => (
-                <li key={`${word.kanji}-${word.kana}`}>
-                  <span>{word.kanji}</span>
-                  <span>{word.kana}</span>
-                  <span lang={locale}>{word.meaning[locale]}</span>
-                </li>
-              ))}
+              {rowWords.map((word) => {
+                const href = wordHref(locale, word);
+                return (
+                  <li key={`${word.kanji}-${word.kana}`}>
+                    <span>{href ? <a href={href}>{word.kanji}</a> : word.kanji}</span>
+                    <span>{word.kana}</span>
+                    <span lang={locale}>{word.meaning[locale]}</span>
+                  </li>
+                );
+              })}
             </ul>
           </section>
         ))}

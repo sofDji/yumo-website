@@ -31,6 +31,15 @@ export function webAppLink(
   return `${base}/translator?${query}${hash}`;
 }
 
+/**
+ * The Translator with one of our own words already in its field, for a visitor to write
+ * the rest. Not after the #, which would translate the word at once and spend their free
+ * sentence on it.
+ */
+export function webAppStart(locale: Locale, word: string, base: string = WEB_APP_URL): string {
+  return `${base}/translator?${new URLSearchParams({ lang: locale, text: word })}`;
+}
+
 /** Runs in the browser through deviceScript, so it must not use anything outside itself. */
 export function pickDevice(userAgent: string, touchPoints: number): Device {
   if (/iPhone|iPad|iPod/i.test(userAgent)) return 'ios';

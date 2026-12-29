@@ -89,8 +89,11 @@ export function redirectScript(): string {
     ]),
   );
 
+  // The N5 word and kanji pages follow one rule instead of a line each: they are in
+  // English and French, so a visitor of any other language stays on the English one.
   return `(function(){try{
-var t=${JSON.stringify(targets)}[location.pathname.replace(/(.)\\/$/,'$1')];if(!t)return;
+var p=location.pathname.replace(/(.)\\/$/,'$1');var t=${JSON.stringify(targets)}[p];
+if(!t&&/^\\/jlpt\\/n5(-kanji)?\\/[a-z0-9-]+$/.test(p))t={fr:'/fr'+p};if(!t)return;
 var s=null;try{s=localStorage.getItem(${JSON.stringify(LOCALE_CHOICE_KEY)})}catch(e){}
 var z;try{z=Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){}
 var l=(${pickLocale.toString()})({stored:s,languages:navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''],timeZone:z,userAgent:navigator.userAgent},${JSON.stringify(LOCALES)},${JSON.stringify(TIMEZONE_LOCALE)});

@@ -1,4 +1,5 @@
-import { LOCALES, LOCALISED_ROUTES, localePath } from './i18n/locales';
+import { LOCALES, LOCALISED_ROUTES, localePath, N5_PAGE_LOCALES } from './i18n/locales';
+import { N5_PAGE_KANJI, N5_PAGE_WORDS } from './jlpt/n5-pages';
 
 // Every indexable route the site ships, and how the locales pair up.
 //
@@ -52,8 +53,30 @@ const LOCALISED: Route[] = LOCALISED_ROUTES.flatMap((page) => {
   }));
 });
 
+/** The path of a word's or a kanji's page within its locale. */
+export const n5WordPath = (slug: string) => `jlpt/n5/${slug}`;
+export const n5KanjiPath = (slug: string) => `jlpt/n5-kanji/${slug}`;
+
+/** Their hreflang: the two languages they are written in, English by default. */
+export function n5PageHreflang(page: string): Record<string, string> {
+  return {
+    ...Object.fromEntries(N5_PAGE_LOCALES.map((locale) => [locale, localePath(locale, page)])),
+    'x-default': localePath('en', page),
+  };
+}
+
+const N5_PAGES: Route[] = [
+  ...N5_PAGE_WORDS.map((w) => n5WordPath(w.slug)),
+  ...N5_PAGE_KANJI.map((k) => n5KanjiPath(k.slug)),
+].flatMap((page) => {
+  const alternates = Object.fromEntries(N5_PAGE_LOCALES.map((locale) => [locale, localePath(locale, page)]));
+  return Object.values(alternates).map((path) => ({ path, alternates, priority: 0.5 }));
+});
+
 export const ROUTES: Route[] = [
   ...LOCALISED,
+  // One page per common N5 word and per N5 kanji, in English and French.
+  ...N5_PAGES,
   // Reference content, English only beyond N5: the hub, and the N4 to N1
   // previews. Ranked above the legal pages and below the home page: it is what
   // someone searches for without already knowing the product exists.

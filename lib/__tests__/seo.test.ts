@@ -16,6 +16,7 @@ import { N5_COPY, PREVIEW_COPY } from '../jlpt/copy';
 import { LEVEL_LISTS } from '../jlpt/levels';
 import { STORE_PRICES } from '../app-store-prices';
 import { N5_KANJI } from '../jlpt/n5-kanji';
+import { N5_PAGE_KANJI, N5_PAGE_WORDS } from '../jlpt/n5-pages';
 import { PRICING_COPY, pricingFaq } from '../pricing-copy';
 import { KANA_COPY } from '../reference/kana-copy';
 import { KANJI_COPY } from '../reference/kanji-copy';
@@ -95,6 +96,8 @@ describe('routes', () => {
         '/es/jlpt/n5',
         '/ko/jlpt/n5',
         '/vi/jlpt/n5',
+        // One page per common N5 word and per N5 kanji, in the two languages they are written in.
+        ...[...N5_PAGE_WORDS.map((w) => `/jlpt/n5/${w.slug}`), ...N5_PAGE_KANJI.map((k) => `/jlpt/n5-kanji/${k.slug}`)].flatMap((page) => [page, `/fr${page}`]),
         '/jlpt/n4',
         '/jlpt/n3',
         '/jlpt/n2',

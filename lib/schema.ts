@@ -347,3 +347,57 @@ export function jlptGraph({
     ],
   };
 }
+
+/** One Japanese word or kanji: the page, its crumbs and the term it defines. */
+export function termGraph({
+  locale,
+  path,
+  name,
+  description,
+  parent,
+  term,
+}: {
+  locale: Locale;
+  path: string;
+  name: string;
+  description: string;
+  /** The list the term belongs to. */
+  parent: { name: string; path: string };
+  term: { name: string; alternateName: string[]; description: string };
+}) {
+  const url = `${SITE_URL}${path}`;
+  const list = `${SITE_URL}${parent.path}`;
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      organization(),
+      {
+        '@type': 'WebPage',
+        '@id': `${url}#page`,
+        url,
+        name,
+        description,
+        inLanguage: LOCALE_TAG[locale],
+        isPartOf: { '@id': SITE_ID },
+        publisher: { '@id': ORG_ID },
+        mainEntity: { '@id': `${url}#term` },
+        license: 'https://creativecommons.org/licenses/by-sa/4.0/',
+      },
+      {
+        '@type': 'DefinedTerm',
+        '@id': `${url}#term`,
+        ...term,
+        inDefinedTermSet: { '@type': 'DefinedTermSet', name: parent.name, url: list },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${url}#breadcrumb`,
+        itemListElement: [
+          { name: 'Yumo', item: locale === 'en' ? `${SITE_URL}/` : `${SITE_URL}${localePath(locale)}` },
+          { name: parent.name, item: list },
+          { name: term.name },
+        ].map((crumb, i) => ({ '@type': 'ListItem', position: i + 1, ...crumb })),
+      },
+    ],
+  };
+}

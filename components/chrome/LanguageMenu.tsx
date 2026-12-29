@@ -7,7 +7,7 @@ import {
   LOCALE_LABEL,
   LOCALE_NAME,
   LOCALES,
-  localePath,
+  counterpartPath,
   type Locale,
 } from '@/lib/i18n/locales';
 
@@ -75,7 +75,7 @@ export function LanguageMenu({
         {LOCALES.map((l) => (
           <li key={l}>
             <Link
-              href={localePath(l, path)}
+              href={counterpartPath(l, path)}
               hrefLang={l}
               lang={l}
               aria-current={l === locale ? 'page' : undefined}

@@ -90,6 +90,20 @@ export function localePath(locale: Locale, path = ''): string {
   return clean ? `/${locale}/${clean}` : `/${locale}`;
 }
 
+/** The languages the N5 word and kanji pages are written in. */
+export const N5_PAGE_LOCALES = ['en', 'fr'] as const satisfies Locale[];
+export type N5PageLocale = (typeof N5_PAGE_LOCALES)[number];
+
+/** One word's or one kanji's page, as opposed to the list it belongs to. */
+const N5_PAGE = /^(jlpt\/n5(?:-kanji)?)\/[^/]+$/;
+
+/** The same page in another language, or the list above it where it has no version there. */
+export function counterpartPath(locale: Locale, path: string): string {
+  const list = path.match(N5_PAGE)?.[1];
+  const translated = (N5_PAGE_LOCALES as readonly Locale[]).includes(locale);
+  return localePath(locale, list && !translated ? list : path);
+}
+
 /** The formatter every count on a page goes through, so 7,972 reads 7 972 in French. */
 export function numberFormat(locale: Locale): Intl.NumberFormat {
   return new Intl.NumberFormat(LOCALE_TAG[locale]);

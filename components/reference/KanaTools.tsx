@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Locale } from '@/lib/i18n';
 import type { KanaCell } from '@/lib/kana';
+import { speak, useCanSpeak } from './speech';
 
 // What the kana charts do beyond being read: every character can be heard,
 // the chart prints cleanly, and a short quiz checks what stuck. The characters
@@ -100,24 +101,6 @@ const UI: Record<Locale, Ui> = {
 
 const fill = (text: string, values: Record<string, string | number>) =>
   text.replace(/\{(\w+)\}/g, (_, key: string) => String(values[key] ?? ''));
-
-/** Reads a kana aloud with the device's Japanese voice, if it has one. */
-function speak(text: string) {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-  window.speechSynthesis.cancel();
-  const utterance = new SpeechSynthesisUtterance(text);
-  utterance.lang = 'ja-JP';
-  utterance.rate = 0.8;
-  const voice = window.speechSynthesis.getVoices().find((v) => v.lang.replace('_', '-').startsWith('ja'));
-  if (voice) utterance.voice = voice;
-  window.speechSynthesis.speak(utterance);
-}
-
-function useCanSpeak() {
-  const [can, setCan] = useState(false);
-  useEffect(() => setCan('speechSynthesis' in window), []);
-  return can;
-}
 
 /** One chart, each character a button that says it. */
 export function KanaGrid({ rows, cols }: { rows: (KanaCell | null)[][]; cols: 3 | 5 }) {
