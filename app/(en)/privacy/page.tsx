@@ -155,6 +155,17 @@ export default function PrivacyPage() {
         its link to that account, so that a reward can&apos;t be claimed twice.
       </p>
       <p>
+        <strong>Sharing a sentence by link.</strong> On app.yumo.lol you can
+        create a link to one of your sentences. Nothing is public before you do.
+        Anyone who has the link can then read the sentence, its translation and
+        the meaning of each word, without an account; your name and email are not
+        shown, and we ask search engines not to list the page. We keep the link
+        with your account until you stop sharing, delete the sentence or delete
+        your account: the page then stops working. A preview already shown in a
+        conversation may stay there, because the messaging service keeps its own
+        copy.
+      </p>
+      <p>
         <strong>Deleting it.</strong> In the Translator&apos;s history you can
         remove one sentence or clear them all. In Settings, <em>Account</em>{' '}
         then <em>Delete account</em> deletes your account and everything linked
