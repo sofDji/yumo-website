@@ -106,6 +106,21 @@ export default function PrivacyPage() {
         sentences cost us each day.
       </p>
       <p>
+        <strong>One free first sentence each.</strong> So that it is given once,
+        even if the app is reinstalled or the browser&apos;s data is cleared, our
+        server checks where the request comes from. On iPhone, the app sends a
+        one-time token that tells us nothing about you, and Apple keeps a single
+        yes or no for us: whether this iPhone has had its free sentence
+        (Apple&apos;s DeviceCheck). On Android, the app sends a scrambled form of
+        the identifier Android gives Yumo on that phone, with Google&apos;s
+        confirmation that the app and the phone are genuine (Google&apos;s{' '}
+        <a href="https://policies.google.com/privacy">Play Integrity</a>); we
+        keep the scrambled identifier for as long as we offer a free first
+        sentence. On the web, and in versions of the app older than this check,
+        we keep a scrambled form of your IP address for 30 days. None of this is
+        linked to your name, email or sentences, and we use it for nothing else.
+      </p>
+      <p>
         <strong>What your account holds.</strong> Your email address (Apple
         lets you hide it behind a private relay address), the identifier Apple or
         Google gives your account, and your name if Apple or Google shares it;
