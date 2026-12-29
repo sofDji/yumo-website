@@ -49,6 +49,21 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary['footer'] 
             </div>
           </div>
           <SocialLinks label={t.social} />
+          <a
+            href="https://applauncher.dev/apps/yumo-2/"
+            target="_blank"
+            rel="noopener"
+            className="inline-block w-fit"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="https://applauncher.dev/badge/yumo-2.svg?theme=dark&size=md"
+              alt="Yumo on applauncher.dev"
+              width={204}
+              height={50}
+              loading="lazy"
+            />
+          </a>
         </div>
 
         <nav aria-label={t.label} className="max-w-2xl text-sm">
