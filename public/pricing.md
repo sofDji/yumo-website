@@ -1,6 +1,6 @@
 # Pricing — Yumo: Learn Japanese & Kanji
 
-Prices in US dollars for the United States App Store, as of December 2026. Other countries pay the local App Store price. On iPhone, purchases go through Apple. Yumo on the web (https://app.yumo.lol) has the free plan (3 translations a week, the N5 dictionary, kana charts and practice, with a free Apple or Google sign-in) and sells the same plans by card, with the price for your country shown before you pay. What you buy follows your Yumo account.
+Prices in US dollars for the United States App Store, as of December 2026. Other countries pay the local App Store price. On iPhone, purchases go through Apple. Yumo on the web (https://app.yumo.lol) has the free plan (3 translations a week, the N5 dictionary, kana charts and practice, with a free Apple or Google sign-in; the first sentence needs no account) and sells the same plans by card, with the price for your country shown before you pay. What you buy follows your Yumo account.
 
 ## Free
 - Price: $0

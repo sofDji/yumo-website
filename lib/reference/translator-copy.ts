@@ -206,7 +206,7 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
       },
       {
         q: 'Does it need an account or a connection?',
-        a: 'It needs an internet connection and a free sign-in with Apple or Google. The rest of Yumo, the dictionary and the widgets, works offline with no account.',
+        a: 'It needs an internet connection. On the web, your first sentence needs no account; after that, a free sign-in with Apple or Google gives you 3 translations a week. In the iPhone app, the dictionary and the widgets work offline with no account.',
       },
       {
         q: 'Can I use it on a computer or an Android phone?',
@@ -341,7 +341,7 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
       },
       {
         q: 'Faut-il un compte ou une connexion ?',
-        a: 'Il faut une connexion internet et une connexion gratuite avec Apple ou Google. Le reste de Yumo, le dictionnaire et les widgets, marche hors ligne et sans compte.',
+        a: 'Il faut une connexion internet. Sur le web, votre première phrase se traduit sans compte ; ensuite, une connexion gratuite avec Apple ou Google vous donne 3 traductions par semaine. Dans l’app iPhone, le dictionnaire et les widgets marchent hors ligne et sans compte.',
       },
       {
         q: 'Puis-je l’utiliser sur un ordinateur ou un téléphone Android ?',
@@ -476,7 +476,7 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
       },
       {
         q: 'Braucht er ein Konto oder Internet?',
-        a: 'Er braucht eine Internetverbindung und eine kostenlose Anmeldung mit Apple oder Google. Der Rest von Yumo, Wörterbuch und Widgets, funktioniert offline und ohne Konto.',
+        a: 'Er braucht eine Internetverbindung. Im Web wird dein erster Satz ohne Konto übersetzt; danach bekommst du mit einer kostenlosen Anmeldung über Apple oder Google 3 Übersetzungen pro Woche. In der iPhone-App funktionieren Wörterbuch und Widgets offline und ohne Konto.',
       },
       {
         q: 'Kann ich ihn am Computer oder auf einem Android-Handy nutzen?',
@@ -611,7 +611,7 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
       },
       {
         q: '¿Necesita cuenta o conexión?',
-        a: 'Necesita conexión a internet y un inicio de sesión gratuito con Apple o Google. El resto de Yumo, el diccionario y los widgets, funciona sin conexión y sin cuenta.',
+        a: 'Necesita conexión a internet. En la web, tu primera frase se traduce sin cuenta; después, al iniciar sesión gratis con Apple o Google tienes 3 traducciones a la semana. En la app para iPhone, el diccionario y los widgets funcionan sin conexión y sin cuenta.',
       },
       {
         q: '¿Puedo usarlo en un ordenador o en un teléfono Android?',
@@ -746,7 +746,7 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
       },
       {
         q: '계정이나 인터넷이 필요한가요?',
-        a: '인터넷 연결과 Apple 또는 Google 무료 로그인이 필요해요. 사전과 위젯 등 나머지 Yumo 기능은 오프라인에서 계정 없이 작동해요.',
+        a: '인터넷 연결이 필요해요. 웹에서는 첫 문장을 계정 없이 번역할 수 있고, 그다음부터는 Apple 또는 Google로 무료 로그인하면 매주 3회 번역할 수 있어요. iPhone 앱의 사전과 위젯은 오프라인에서 계정 없이 작동해요.',
       },
       {
         q: '컴퓨터나 Android 휴대폰에서도 쓸 수 있나요?',
@@ -881,7 +881,7 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
       },
       {
         q: 'Có cần tài khoản hay mạng không?',
-        a: 'Cần kết nối mạng và đăng nhập miễn phí bằng Apple hoặc Google. Phần còn lại của Yumo, từ điển và tiện ích, dùng được ngoại tuyến, không cần tài khoản.',
+        a: 'Cần kết nối mạng. Trên web, câu đầu tiên được dịch không cần tài khoản; sau đó, đăng nhập miễn phí bằng Apple hoặc Google để có 3 lượt dịch mỗi tuần. Trong ứng dụng iPhone, từ điển và tiện ích dùng được ngoại tuyến, không cần tài khoản.',
       },
       {
         q: 'Có dùng được trên máy tính hay điện thoại Android không?',

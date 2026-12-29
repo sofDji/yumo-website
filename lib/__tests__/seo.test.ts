@@ -7,7 +7,7 @@ import sitemap from '../../app/sitemap';
 import { GET } from '../../app/sitemap.txt/route';
 import { N5_WORDS } from '../jlpt/n5';
 import { faqItems } from '../faq';
-import { SHARE_IMAGES, appBannerMetadata, shareMetadata } from '../metadata';
+import { SHARE_IMAGES, TRANSLATOR_IMAGES, appBannerMetadata, shareMetadata } from '../metadata';
 import { ROUTES } from '../routes';
 import { totalWordsLabel, WORD_COUNTS } from '../tokens';
 import { homeGraph, jlptGraph, pageGraph } from '../schema';
@@ -350,7 +350,7 @@ describe('robots.txt', () => {
 
 describe('share cards', () => {
   it('ship every image they point at', () => {
-    for (const image of Object.values(SHARE_IMAGES)) {
+    for (const image of [...Object.values(SHARE_IMAGES), ...Object.values(TRANSLATOR_IMAGES)]) {
       expect(existsSync(`public${image.url}`), image.url).toBe(true);
     }
   });

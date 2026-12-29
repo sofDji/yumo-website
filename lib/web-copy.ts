@@ -3,7 +3,6 @@
 // boxPlaceholder is the same example the app's own sign-in page plays.
 
 import type { Locale } from './i18n/locales';
-import { FREE_TRANSLATIONS } from './site';
 
 const en = {
   open: "Open Yumo",
@@ -12,7 +11,7 @@ const en = {
   heroLede: "Write a sentence: Yumo translates it and teaches you how it is built.",
   boxLabel: "A sentence to translate into or from Japanese",
   boxPlaceholder: "Will you watch a movie with me?",
-  boxFree: `Free · ${FREE_TRANSLATIONS} sentences a week`,
+  boxFree: "First sentence free, no account needed",
   translate: "Translate",
   lockScreenLead: "And a new word on your Lock Screen:",
   forIphone: "Yumo for iPhone",
@@ -49,7 +48,7 @@ const en = {
   strokesThemes: "Stroke practice, notifications and themes",
   cancel: "Cancel anytime, wherever you subscribed.",
   faqQ: "Can I use Yumo on a computer?",
-  faqA: "Yes. Yumo on the web opens in any browser, on a computer or an Android phone, at {url}. It has the Translator, the dictionary, the kana charts and practice, with a free Apple or Google sign-in. The Lock Screen word stays on iPhone.",
+  faqA: "Yes. Yumo on the web opens in any browser, on a computer or an Android phone, at {url}. It has the Translator, the dictionary, the kana charts and practice. Your first sentence is translated without an account; a free Apple or Google sign-in opens the rest. The Lock Screen word stays on iPhone.",
 };
 
 export type WebCopy = typeof en;
@@ -63,7 +62,7 @@ export const WEB_COPY: Record<Locale, WebCopy> = {
     heroLede: "Écrivez une phrase : Yumo la traduit et vous apprend comment elle est construite.",
     boxLabel: "Une phrase à traduire vers le japonais ou depuis le japonais",
     boxPlaceholder: "Tu veux voir un film avec moi ?",
-    boxFree: `Gratuit · ${FREE_TRANSLATIONS} phrases par semaine`,
+    boxFree: "Première phrase gratuite, sans compte",
     translate: "Traduire",
     lockScreenLead: "Et un nouveau mot sur votre écran verrouillé :",
     forIphone: "Yumo pour iPhone",
@@ -100,7 +99,7 @@ export const WEB_COPY: Record<Locale, WebCopy> = {
     strokesThemes: "Tracé des traits, notifications et thèmes",
     cancel: "Résiliable à tout moment, là où vous vous êtes abonné.",
     faqQ: "Puis-je utiliser Yumo sur un ordinateur ?",
-    faqA: "Oui. Yumo sur le web s’ouvre dans n’importe quel navigateur, sur ordinateur ou téléphone Android, à l’adresse {url}. Vous y trouvez le Traducteur, le dictionnaire, les tableaux des kana et l’entraînement, avec une connexion gratuite Apple ou Google. Le mot sur l’écran verrouillé reste sur iPhone.",
+    faqA: "Oui. Yumo sur le web s’ouvre dans n’importe quel navigateur, sur ordinateur ou téléphone Android, à l’adresse {url}. Vous y trouvez le Traducteur, le dictionnaire, les tableaux des kana et l’entraînement. Votre première phrase est traduite sans compte ; une connexion gratuite Apple ou Google ouvre le reste. Le mot sur l’écran verrouillé reste sur iPhone.",
   },
   de: {
     open: "Yumo öffnen",
@@ -109,7 +108,7 @@ export const WEB_COPY: Record<Locale, WebCopy> = {
     heroLede: "Schreib einen Satz: Yumo übersetzt ihn und zeigt dir, wie er aufgebaut ist.",
     boxLabel: "Ein Satz zum Übersetzen ins Japanische oder aus dem Japanischen",
     boxPlaceholder: "Schaust du mit mir einen Film?",
-    boxFree: `Kostenlos · ${FREE_TRANSLATIONS} Sätze pro Woche`,
+    boxFree: "Erster Satz kostenlos, ohne Konto",
     translate: "Übersetzen",
     lockScreenLead: "Und ein neues Wort auf deinem Sperrbildschirm:",
     forIphone: "Yumo für iPhone",
@@ -146,7 +145,7 @@ export const WEB_COPY: Record<Locale, WebCopy> = {
     strokesThemes: "Strichfolge-Übung, Mitteilungen und Designs",
     cancel: "Jederzeit kündbar, dort, wo du das Abo abgeschlossen hast.",
     faqQ: "Kann ich Yumo am Computer nutzen?",
-    faqA: "Ja. Yumo im Web läuft in jedem Browser, am Computer oder auf einem Android-Handy, unter {url}. Dort findest du den Übersetzer, das Wörterbuch, die Kana-Tabellen und die Übungen, mit kostenloser Anmeldung über Apple oder Google. Das Wort auf dem Sperrbildschirm bleibt dem iPhone vorbehalten.",
+    faqA: "Ja. Yumo im Web läuft in jedem Browser, am Computer oder auf einem Android-Handy, unter {url}. Dort findest du den Übersetzer, das Wörterbuch, die Kana-Tabellen und die Übungen. Dein erster Satz wird ohne Konto übersetzt; mit einer kostenlosen Anmeldung über Apple oder Google öffnest du den Rest. Das Wort auf dem Sperrbildschirm bleibt dem iPhone vorbehalten.",
   },
   es: {
     open: "Abrir Yumo",
@@ -155,7 +154,7 @@ export const WEB_COPY: Record<Locale, WebCopy> = {
     heroLede: "Escribe una frase: Yumo la traduce y te enseña cómo está construida.",
     boxLabel: "Una frase para traducir al japonés o desde el japonés",
     boxPlaceholder: "¿Vemos una película juntos?",
-    boxFree: `Gratis · ${FREE_TRANSLATIONS} frases a la semana`,
+    boxFree: "Primera frase gratis, sin cuenta",
     translate: "Traducir",
     lockScreenLead: "Y una palabra nueva en tu pantalla de bloqueo:",
     forIphone: "Yumo para iPhone",
@@ -192,7 +191,7 @@ export const WEB_COPY: Record<Locale, WebCopy> = {
     strokesThemes: "Práctica de trazos, notificaciones y temas",
     cancel: "Cancela cuando quieras, en el mismo sitio donde te suscribiste.",
     faqQ: "¿Puedo usar Yumo en un ordenador?",
-    faqA: "Sí. Yumo en la web se abre en cualquier navegador, en un ordenador o un teléfono Android, en {url}. Incluye el Traductor, el diccionario, las tablas de kana y la práctica, con inicio de sesión gratis con Apple o Google. La palabra en la pantalla de bloqueo sigue siendo solo para iPhone.",
+    faqA: "Sí. Yumo en la web se abre en cualquier navegador, en un ordenador o un teléfono Android, en {url}. Incluye el Traductor, el diccionario, las tablas de kana y la práctica. Tu primera frase se traduce sin cuenta; al iniciar sesión gratis con Apple o Google se abre lo demás. La palabra en la pantalla de bloqueo sigue siendo solo para iPhone.",
   },
   ko: {
     open: "Yumo 열기",
@@ -201,7 +200,7 @@ export const WEB_COPY: Record<Locale, WebCopy> = {
     heroLede: "문장을 써 보세요. Yumo가 번역하고 문장이 어떻게 만들어졌는지 알려 줘요.",
     boxLabel: "일본어로 또는 일본어에서 번역할 문장",
     boxPlaceholder: "나랑 같이 영화 볼래?",
-    boxFree: `무료 · 매주 ${FREE_TRANSLATIONS}문장`,
+    boxFree: "첫 문장은 계정 없이 무료",
     translate: "번역하기",
     lockScreenLead: "잠금 화면에서 새 단어도 만나 보세요:",
     forIphone: "iPhone용 Yumo",
@@ -238,7 +237,7 @@ export const WEB_COPY: Record<Locale, WebCopy> = {
     strokesThemes: "획순 연습, 알림, 테마",
     cancel: "구독한 곳에서 언제든 해지할 수 있어요.",
     faqQ: "컴퓨터에서도 Yumo를 쓸 수 있나요?",
-    faqA: "네. 컴퓨터나 Android 휴대폰의 브라우저에서 {url} 주소로 열 수 있어요. 번역기, 사전, 가나 표, 연습을 쓸 수 있고, Apple 또는 Google로 무료 로그인하면 돼요. 잠금 화면 단어는 iPhone에서만 볼 수 있어요.",
+    faqA: "네. 컴퓨터나 Android 휴대폰의 브라우저에서 {url} 주소로 열 수 있어요. 번역기, 사전, 가나 표, 연습을 쓸 수 있어요. 첫 문장은 계정 없이 번역되고, 나머지는 Apple 또는 Google로 무료 로그인하면 열려요. 잠금 화면 단어는 iPhone에서만 볼 수 있어요.",
   },
   vi: {
     open: "Mở Yumo",
@@ -247,7 +246,7 @@ export const WEB_COPY: Record<Locale, WebCopy> = {
     heroLede: "Viết một câu: Yumo dịch và chỉ cho bạn câu đó được tạo nên như thế nào.",
     boxLabel: "Câu cần dịch sang tiếng Nhật hoặc từ tiếng Nhật",
     boxPlaceholder: "Đi xem phim với mình không?",
-    boxFree: `Miễn phí · ${FREE_TRANSLATIONS} câu mỗi tuần`,
+    boxFree: "Câu đầu tiên miễn phí, không cần tài khoản",
     translate: "Dịch",
     lockScreenLead: "Và một từ mới trên màn hình khóa của bạn:",
     forIphone: "Yumo cho iPhone",
@@ -284,6 +283,6 @@ export const WEB_COPY: Record<Locale, WebCopy> = {
     strokesThemes: "Luyện viết theo nét, thông báo và giao diện",
     cancel: "Hủy bất cứ lúc nào, tại nơi bạn đã đăng ký.",
     faqQ: "Tôi có thể dùng Yumo trên máy tính không?",
-    faqA: "Có. Yumo trên web mở được trong mọi trình duyệt, trên máy tính hoặc điện thoại Android, tại {url}. Ở đó có Trình dịch, từ điển, bảng kana và phần luyện tập, với đăng nhập miễn phí bằng Apple hoặc Google. Từ trên màn hình khóa vẫn chỉ có trên iPhone.",
+    faqA: "Có. Yumo trên web mở được trong mọi trình duyệt, trên máy tính hoặc điện thoại Android, tại {url}. Ở đó có Trình dịch, từ điển, bảng kana và phần luyện tập. Câu đầu tiên được dịch không cần tài khoản; đăng nhập miễn phí bằng Apple hoặc Google để mở phần còn lại. Từ trên màn hình khóa vẫn chỉ có trên iPhone.",
   },
 };

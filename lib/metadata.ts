@@ -42,6 +42,19 @@ export const SHARE_IMAGES = {
 } as const satisfies Record<string, ShareImage>;
 
 /**
+ * The Translator's cards, from scripts/build-og-translator.mjs. app.yumo.lol
+ * shows them too (Yumo-SaaS, src/lib/publicPreview.ts): keep the file names.
+ */
+export const TRANSLATOR_IMAGES: Record<Locale, ShareImage> = {
+  en: { url: '/og-translator-en.png', alt: 'A Japanese sentence with every word explained' },
+  fr: { url: '/og-translator-fr.png', alt: 'Une phrase japonaise, chaque mot expliqué' },
+  de: { url: '/og-translator-de.png', alt: 'Ein japanischer Satz, jedes Wort erklärt' },
+  es: { url: '/og-translator-es.png', alt: 'Una frase en japonés, con cada palabra explicada' },
+  ko: { url: '/og-translator-ko.png', alt: '단어마다 설명이 붙은 일본어 문장' },
+  vi: { url: '/og-translator-vi.png', alt: 'Một câu tiếng Nhật, từng từ được giải thích' },
+};
+
+/**
  * Safari's Smart App Banner: on an iPhone, the bar above the page that opens
  * or installs Yumo in one tap. Both root layouts set it, and no page sets
  * `itunes`, so Next's key-by-key merge carries it onto every page. Absent while

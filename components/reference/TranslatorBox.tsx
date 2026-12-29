@@ -9,8 +9,8 @@ import { WEB_COPY } from '@/lib/web-copy';
 // The translator page's tool: the same input card as the Translator in Yumo
 // on the web (yumo-web, Composer.tsx, home variant), so the page someone lands
 // on from a search is the tool itself. Translate opens the web app with the
-// sentence and the pair: it asks for a free Apple or Google sign-in, then
-// translates it straight away. Nothing is translated or sent from this page.
+// sentence and the pair: the first sentence is translated straight away, without
+// an account; the next ones ask for a free Apple or Google sign-in first. Nothing is translated or sent from this page.
 
 const UI: Record<Locale, { swap: string; paste: string; placeholder: string; hint: string; signIn: string }> = {
   en: {
@@ -18,42 +18,42 @@ const UI: Record<Locale, { swap: string; paste: string; placeholder: string; hin
     paste: 'Paste',
     placeholder: 'Type or paste a sentence…',
     hint: 'Enter to translate · Shift+Enter for a new line',
-    signIn: 'Free sign-in with Apple or Google, then your translation opens.',
+    signIn: 'Then 3 a week with a free Apple or Google sign-in.',
   },
   fr: {
     swap: 'Inverser les langues',
     paste: 'Coller',
     placeholder: 'Tape ou colle une phrase…',
     hint: 'Entrée pour traduire · Maj+Entrée pour aller à la ligne',
-    signIn: 'Connexion gratuite avec Apple ou Google, puis ta traduction s’affiche.',
+    signIn: 'Ensuite, 3 par semaine avec une connexion gratuite Apple ou Google.',
   },
   de: {
     swap: 'Sprachen tauschen',
     paste: 'Einfügen',
     placeholder: 'Satz eingeben oder einfügen…',
     hint: 'Enter zum Übersetzen · Umschalt+Enter für eine neue Zeile',
-    signIn: 'Kostenlos mit Apple oder Google anmelden, dann erscheint deine Übersetzung.',
+    signIn: 'Danach 3 pro Woche mit kostenloser Anmeldung über Apple oder Google.',
   },
   es: {
     swap: 'Cambiar idiomas',
     paste: 'Pegar',
     placeholder: 'Escribe o pega una frase…',
     hint: 'Intro para traducir · Mayús+Intro para una nueva línea',
-    signIn: 'Inicia sesión gratis con Apple o Google y verás tu traducción.',
+    signIn: 'Después, 3 a la semana iniciando sesión gratis con Apple o Google.',
   },
   ko: {
     swap: '언어 바꾸기',
     paste: '붙여넣기',
     placeholder: '문장을 입력하거나 붙여 넣으세요…',
     hint: 'Enter로 번역 · Shift+Enter로 줄바꿈',
-    signIn: 'Apple 또는 Google로 무료 로그인하면 번역이 바로 열려요.',
+    signIn: '그다음부터는 Apple 또는 Google로 무료 로그인하면 매주 3문장.',
   },
   vi: {
     swap: 'Đổi ngôn ngữ',
     paste: 'Dán',
     placeholder: 'Nhập hoặc dán một câu…',
     hint: 'Enter để dịch · Shift+Enter để xuống dòng',
-    signIn: 'Đăng nhập miễn phí bằng Apple hoặc Google, rồi bản dịch sẽ mở ra.',
+    signIn: 'Sau đó, 3 câu mỗi tuần khi đăng nhập miễn phí bằng Apple hoặc Google.',
   },
 };
 

@@ -106,7 +106,7 @@ export const fr: Dictionary = {
       { title: "Des exemples, puis Essayer", body: "Des phrases d'exemple à votre niveau pour chaque mot, puis écrivez la vôtre et recevez une chose à corriger." },
     ],
     free: "{n} traductions gratuites chaque semaine",
-    fine: "Connexion gratuite avec Apple ou Google · connexion internet nécessaire",
+    fine: "Sur le web, la première phrase se traduit sans compte",
   },
   features: {
     eyebrow: 'Fonctionnalités',
@@ -314,7 +314,7 @@ export const fr: Dictionary = {
       },
       {
         q: "Faut-il un compte ?",
-        a: "Seulement pour le Traducteur : une connexion gratuite avec Apple ou Google, pour que vos traductions gratuites et votre historique vous suivent. Les mots, le widget, les kana et l'entraînement marchent sans compte.",
+        a: "Seulement pour le Traducteur : une connexion gratuite avec Apple ou Google, pour que vos traductions gratuites et votre historique vous suivent. Sur le web, votre première phrase se traduit sans compte. Dans l'app iPhone, les mots, le widget, les kana et l'entraînement marchent sans compte.",
       },
       {
         q: "Combien de traductions sont gratuites ?",

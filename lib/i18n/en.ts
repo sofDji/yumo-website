@@ -115,7 +115,7 @@ export const en = {
       { title: 'Examples, then Try it', body: 'Example sentences at your level for any word, then write your own and get one thing to fix.' },
     ],
     free: '{n} free translations every week',
-    fine: 'Free sign-in with Apple or Google · needs an internet connection',
+    fine: 'On the web, the first sentence needs no account',
   },
   features: {
     eyebrow: 'Features',
@@ -327,7 +327,7 @@ export const en = {
       },
       {
         q: 'Do I need an account?',
-        a: 'Only for the Translator: a free sign-in with Apple or Google, so your free translations and history follow you. The words, the widget, the kana and practice work with no account.',
+        a: 'Only for the Translator: a free sign-in with Apple or Google, so your free translations and history follow you. On the web, your first sentence needs no account. In the iPhone app, the words, the widget, the kana and practice work with no account.',
       },
       {
         q: 'How many translations are free?',

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective December 28, 2026">
+    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective December 29, 2026">
       <JsonLd
         data={pageGraph({
           locale: 'en',
@@ -218,6 +218,16 @@ export default function PrivacyPage() {
         your browser&apos;s storage. If you speak a sentence, your browser turns
         it into text: some browsers, such as Chrome, send the audio to their
         maker to do so.
+      </p>
+      <p>
+        Yumo on the web also counts visits, with the same{' '}
+        <a href="https://vercel.com/docs/analytics/privacy-policy">
+          Vercel Web Analytics
+        </a>{' '}
+        as this website and without cookies. We count that the Translator, a
+        first translation or the sign-in page was opened, and which site the
+        visit came from. Your sentences, the addresses of your translations and
+        your account are never part of it.
       </p>
       <p>
         A sentence you type on this website is sent to us when that page opens,

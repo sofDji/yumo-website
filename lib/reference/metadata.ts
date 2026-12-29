@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { fill, localePath, numberFormat, type Locale } from '../i18n';
 import type { LOCALISED_ROUTES } from '../i18n/locales';
 import { N5_KANJI } from '../jlpt/n5-kanji';
-import { shareMetadata } from '../metadata';
+import { TRANSLATOR_IMAGES, shareMetadata, type ShareImage } from '../metadata';
 import { PRICING_COPY } from '../pricing-copy';
 import { hreflang } from '../routes';
 import { KANA_COPY, type Script } from './kana-copy';
@@ -19,7 +19,7 @@ import { sourcePair, type SourceSlug } from './source-pairs';
 
 type Page = (typeof LOCALISED_ROUTES)[number];
 
-function refMetadata(locale: Locale, page: Page, title: string, description: string): Metadata {
+function refMetadata(locale: Locale, page: Page, title: string, description: string, image?: ShareImage): Metadata {
   const path = localePath(locale, page);
   // The brand goes last: these pages answer a question first, and the support
   // pages showed that a brand-first title pulls brand searches away from home.
@@ -28,7 +28,7 @@ function refMetadata(locale: Locale, page: Page, title: string, description: str
     title: { absolute: full },
     description,
     alternates: { canonical: path, languages: hreflang(page) },
-    ...shareMetadata({ locale, path, title: full, description, type: 'article' }),
+    ...shareMetadata({ locale, path, title: full, description, image, type: 'article' }),
   };
 }
 
@@ -59,7 +59,7 @@ export function pricingMetadata(locale: Locale): Metadata {
 
 export function translatorMetadata(locale: Locale): Metadata {
   const copy = TRANSLATOR_COPY[locale];
-  return refMetadata(locale, 'japanese-translator', copy.title, copy.description);
+  return refMetadata(locale, 'japanese-translator', copy.title, copy.description, TRANSLATOR_IMAGES[locale]);
 }
 
 export function learnMetadata(locale: Locale, page: LearnPageKey): Metadata {
@@ -75,5 +75,5 @@ export function learnMetadata(locale: Locale, page: LearnPageKey): Metadata {
 
 export function sourceMetadata(locale: Locale, page: SourceSlug): Metadata {
   const pair = sourcePair(locale, page);
-  return refMetadata(locale, page, pair.title, pair.description);
+  return refMetadata(locale, page, pair.title, pair.description, TRANSLATOR_IMAGES[locale]);
 }

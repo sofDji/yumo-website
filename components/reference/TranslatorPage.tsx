@@ -138,7 +138,7 @@ export function TranslatorPage({ locale }: { locale: Locale }) {
         <>
           <p className="max-w-prose text-[17px]">{hero.lede}</p>
           {/* The tool, right under the title, on every device: Translate opens Yumo on
-              the web, which asks for a free sign-in, then translates the sentence. */}
+              the web, which translates the first sentence without an account. */}
           <div className="pt-2">{WEB_APP_LIVE ? <TranslatorBox locale={locale} /> : <StoreCta locale={locale} t={t.cta} />}</div>
         </>
       }

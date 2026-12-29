@@ -108,7 +108,7 @@ export const vi: Dictionary = {
       { title: "Ví dụ, rồi Thử viết", body: "Câu ví dụ đúng trình độ cho từng từ, rồi tự viết câu của bạn và nhận một điểm cần sửa." },
     ],
     free: "{n} lượt dịch miễn phí mỗi tuần",
-    fine: "Đăng nhập miễn phí bằng Apple hoặc Google · cần kết nối mạng",
+    fine: "Trên web, câu đầu tiên không cần tài khoản",
   },
   features: {
     eyebrow: 'Tính năng',
@@ -314,7 +314,7 @@ export const vi: Dictionary = {
       },
       {
         q: "Có cần tài khoản không?",
-        a: "Chỉ cần cho Trình dịch: đăng nhập miễn phí bằng Apple hoặc Google, để lượt dịch miễn phí và lịch sử đi theo bạn. Từ vựng, tiện ích, kana và luyện tập dùng được không cần tài khoản.",
+        a: "Chỉ cần cho Trình dịch: đăng nhập miễn phí bằng Apple hoặc Google, để lượt dịch miễn phí và lịch sử đi theo bạn. Trên web, câu đầu tiên được dịch không cần tài khoản. Trong ứng dụng iPhone, từ vựng, tiện ích, kana và luyện tập dùng được không cần tài khoản.",
       },
       {
         q: "Được dịch miễn phí bao nhiêu lần?",

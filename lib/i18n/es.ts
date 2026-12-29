@@ -109,7 +109,7 @@ export const es: Dictionary = {
       { title: "Ejemplos, y luego Pruébalo", body: "Frases de ejemplo a tu nivel para cada palabra, luego escribe la tuya y recibe una cosa que corregir." },
     ],
     free: "{n} traducciones gratis cada semana",
-    fine: "Inicio de sesión gratis con Apple o Google · necesita conexión a internet",
+    fine: "En la web, la primera frase no necesita cuenta",
   },
   features: {
     eyebrow: 'Funciones',
@@ -316,7 +316,7 @@ export const es: Dictionary = {
       },
       {
         q: "¿Necesito una cuenta?",
-        a: "Solo para el Traductor: un inicio de sesión gratis con Apple o Google, para que tus traducciones gratis y tu historial te sigan. Las palabras, el widget, los kana y la práctica funcionan sin cuenta.",
+        a: "Solo para el Traductor: un inicio de sesión gratis con Apple o Google, para que tus traducciones gratis y tu historial te sigan. En la web, tu primera frase se traduce sin cuenta. En la app para iPhone, las palabras, el widget, los kana y la práctica funcionan sin cuenta.",
       },
       {
         q: "¿Cuántas traducciones son gratis?",

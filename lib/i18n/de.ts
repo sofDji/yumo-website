@@ -107,7 +107,7 @@ export const de: Dictionary = {
       { title: "Beispiele, dann Ausprobieren", body: "Beispielsätze auf deiner Stufe zu jedem Wort, dann schreib deinen eigenen und bekomm einen Punkt zum Verbessern." },
     ],
     free: "{n} kostenlose Übersetzungen pro Woche",
-    fine: "Kostenlose Anmeldung mit Apple oder Google · braucht Internet",
+    fine: "Im Web geht der erste Satz ohne Konto",
   },
   features: {
     eyebrow: 'Funktionen',
@@ -314,7 +314,7 @@ export const de: Dictionary = {
       },
       {
         q: "Brauche ich ein Konto?",
-        a: "Nur für den Übersetzer: eine kostenlose Anmeldung mit Apple oder Google, damit deine Gratis-Übersetzungen und dein Verlauf mitkommen. Wörter, Widget, Kana und Üben funktionieren ohne Konto.",
+        a: "Nur für den Übersetzer: eine kostenlose Anmeldung mit Apple oder Google, damit deine Gratis-Übersetzungen und dein Verlauf mitkommen. Im Web wird dein erster Satz ohne Konto übersetzt. In der iPhone-App funktionieren Wörter, Widget, Kana und Üben ohne Konto.",
       },
       {
         q: "Wie viele Übersetzungen sind kostenlos?",
