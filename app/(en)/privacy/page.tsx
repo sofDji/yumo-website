@@ -190,6 +190,14 @@ export default function PrivacyPage() {
         account data is kept until you delete it, or until you ask us at{' '}
         <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
       </p>
+      <p>
+        One thing stays for 90 days: a scrambled form of your Apple or Google
+        account identifier and of your email address, with how many
+        translations you had used and when. It is there so that making the
+        account again doesn&apos;t give the week&apos;s free translations or an
+        invitation reward a second time. It holds no sentence, no name and no
+        readable email address, and we use it for nothing else.
+      </p>
 
       <h2>Purchases</h2>
       <p>
