@@ -29,6 +29,7 @@ Short answers to what people most often ask about Yumo, in their own words.
 
 - [Home](https://yumo.lol/): what the app does, pricing and FAQ
 - [Free Japanese translator that explains every word](https://yumo.lol/japanese-translator): the Yumo Translator, usable right on the page, with example sentences broken down word by word, the three tones (casual, polite, formal) and prices
+- [Japanese sentence analyzer](https://yumo.lol/japanese-sentence-analyzer): paste a Japanese sentence and get its translation, its reading and what every word, particle and verb ending does; three worked examples and the six most common particles
 - [Japanese word widget for iPhone](https://yumo.lol/japanese-widget): how the widget works, how to add it, Yumo at a glance, and how a widget differs from flashcard and course apps
 - [How to learn Japanese](https://yumo.lol/learn-japanese): kana first, then vocabulary by JLPT level, a little every day; what app fits which study style
 - [Japanese vocabulary by JLPT level](https://yumo.lol/japanese-vocabulary): words per level from N5 to N1, what is free, meanings in six languages

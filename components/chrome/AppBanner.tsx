@@ -37,6 +37,8 @@ export function AppBanner({ locale, t }: { locale: Locale; t: Dictionary['appBan
   }, []);
 
   useEffect(() => {
+    // A page that is itself a tool keeps the card off its results.
+    if (document.querySelector('[data-no-banner]')) return;
     const ctas = document.querySelectorAll('[data-store-cta]');
     if (ctas.length === 0) {
       setCtaOnScreen(false);

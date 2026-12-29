@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Logo } from '@/components/ui/Logo';
 import { getDictionary, localePath, type Dictionary, type Locale } from '@/lib/i18n';
 import { SUPPORT_EMAIL } from '@/lib/site';
+import { ANALYZER_COPY } from '@/lib/reference/analyzer-copy';
 import { KANA_COPY } from '@/lib/reference/kana-copy';
 import { LEARN_COPY } from '@/lib/reference/learn-copy';
 import { SocialLinks } from './SocialLinks';
@@ -29,6 +30,7 @@ export function Footer({ locale, t }: { locale: Locale; t: Dictionary['footer'] 
     { href: localePath(locale, 'support'), label: t.support },
   ];
   const more = [
+    { href: localePath(locale, 'japanese-sentence-analyzer'), label: ANALYZER_COPY[locale].linkLabel },
     ...GUIDES.map((page) => ({ href: localePath(locale, page), label: LEARN_COPY[locale][page].linkLabel })),
     { href: localePath(locale, 'hiragana'), label: KANA_COPY[locale].h1.hiragana },
     // Privacy and terms are English only and binding. On the other pages they

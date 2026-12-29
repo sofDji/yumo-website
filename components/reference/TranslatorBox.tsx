@@ -57,7 +57,14 @@ const UI: Record<Locale, { swap: string; paste: string; placeholder: string; hin
   },
 };
 
-export function TranslatorBox({ locale }: { locale: Locale }) {
+/** On the sentence analyzer: the same card for Japanese only, so there is no pair to choose. */
+export interface AnalyzeLabels {
+  label: string;
+  placeholder: string;
+  button: string;
+}
+
+export function TranslatorBox({ locale, analyze }: { locale: Locale; analyze?: AnalyzeLabels }) {
   const ui = UI[locale];
   const web = WEB_COPY[locale];
   const id = useId();
@@ -97,6 +104,12 @@ export function TranslatorBox({ locale }: { locale: Locale }) {
     send();
   }
 
+  const count = (
+    <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[#8A8A90]">
+      {text.length} / {MAX_SENTENCE}
+    </span>
+  );
+
   return (
     <div className="flex flex-col gap-3">
       <form
@@ -107,6 +120,7 @@ export function TranslatorBox({ locale }: { locale: Locale }) {
         }}
         className="flex flex-col gap-[10px] rounded-[28px] border border-white/[0.08] bg-[#141416] px-5 pb-4 pt-5 text-left transition-[border-color,box-shadow] duration-300 focus-within:border-white/[0.09] focus-within:shadow-[0_0_0_4px_rgba(255,255,255,0.035),0_24px_70px_rgba(0,0,0,0.55)]"
       >
+        {!analyze && (
         <div className="flex items-center justify-between">
           <div className="inline-flex items-center gap-1 rounded-full border border-white/[0.08] bg-black p-1">
             <span className="flex h-[30px] items-center rounded-full bg-[#2A2A2D] px-3 font-mono text-[12px] tracking-[0.08em] text-white">
@@ -127,23 +141,24 @@ export function TranslatorBox({ locale }: { locale: Locale }) {
               {right}
             </span>
           </div>
-          <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[#8A8A90]">
-            {text.length} / {MAX_SENTENCE}
-          </span>
+          {count}
         </div>
+        )}
 
         <label htmlFor={id} className="sr-only">
-          {web.boxLabel}
+          {analyze?.label ?? web.boxLabel}
         </label>
         <textarea
           id={id}
-          rows={4}
+          rows={analyze ? 1 : 4}
           value={text}
           maxLength={MAX_SENTENCE}
-          placeholder={ui.placeholder}
+          placeholder={analyze?.placeholder ?? ui.placeholder}
           onChange={(e) => change(e.target.value)}
           onKeyDown={onKeyDown}
-          className="h-[106px] w-full resize-none border-0 bg-transparent px-[2px] py-[6px] text-[20px] leading-[1.4] text-white outline-none placeholder:text-[#8A8A90] md:h-auto md:text-[22px]"
+          className={`w-full resize-none border-0 bg-transparent px-[2px] py-[6px] text-[20px] leading-[1.4] text-white outline-none placeholder:text-[#8A8A90] md:text-[22px] ${
+            analyze ? '[field-sizing:content] max-h-[200px] min-h-[52px]' : 'h-[106px] md:h-auto'
+          }`}
         />
 
         <div className="flex items-center gap-2">
@@ -158,13 +173,14 @@ export function TranslatorBox({ locale }: { locale: Locale }) {
               <path d="M9 4V3h6v1" />
             </svg>
           </button>
-          <span className="ml-auto hidden text-[12px] text-[#8A8A90] md:inline">{ui.hint}</span>
+          {analyze && count}
+          <span className="ml-auto hidden text-[12px] text-[#8A8A90] md:inline">{analyze ? null : ui.hint}</span>
           <button
             type="submit"
             disabled={!trimmed}
             className="ml-auto inline-flex h-11 cursor-pointer items-center gap-2 rounded-full bg-[#E9ECA5] px-5 text-[15px] font-semibold text-[#15160F] disabled:cursor-default disabled:opacity-40 md:ml-0"
           >
-            {web.translate}
+            {analyze?.button ?? web.translate}
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
               <path d="M5 12h14M13 6l6 6-6 6" />
             </svg>

@@ -5,6 +5,7 @@ import { N5_KANJI } from '../jlpt/n5-kanji';
 import { TRANSLATOR_IMAGES, shareMetadata, type ShareImage } from '../metadata';
 import { PRICING_COPY } from '../pricing-copy';
 import { hreflang } from '../routes';
+import { ANALYZER_COPY } from './analyzer-copy';
 import { KANA_COPY, type Script } from './kana-copy';
 import { KANJI_COPY } from './kanji-copy';
 import { TRANSLATOR_COPY } from './translator-copy';
@@ -60,6 +61,12 @@ export function pricingMetadata(locale: Locale): Metadata {
 export function translatorMetadata(locale: Locale): Metadata {
   const copy = TRANSLATOR_COPY[locale];
   return refMetadata(locale, 'japanese-translator', copy.title, copy.description, TRANSLATOR_IMAGES[locale]);
+}
+
+export function analyzerMetadata(locale: Locale): Metadata {
+  const copy = ANALYZER_COPY[locale];
+  // Same card as the Translator: a sentence with every word explained.
+  return refMetadata(locale, 'japanese-sentence-analyzer', copy.title, copy.description, TRANSLATOR_IMAGES[locale]);
 }
 
 export function learnMetadata(locale: Locale, page: LearnPageKey): Metadata {

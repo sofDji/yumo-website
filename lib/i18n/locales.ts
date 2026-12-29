@@ -61,6 +61,7 @@ export const LOCALISED_ROUTES = [
   'katakana',
   'japanese-widget',
   'japanese-translator',
+  'japanese-sentence-analyzer',
   'learn-japanese',
   'japanese-vocabulary',
   'japanese-flashcards',

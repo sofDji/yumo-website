@@ -7,6 +7,7 @@ import { JpText } from './JpText';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { LocalPrice } from '@/components/ui/LocalPrice';
 import { getDictionary, localePath, type Locale } from '@/lib/i18n';
+import { ANALYZER_COPY } from '@/lib/reference/analyzer-copy';
 import { KANA_COPY } from '@/lib/reference/kana-copy';
 import { KANJI_COPY } from '@/lib/reference/kanji-copy';
 import { TRANSLATOR_COPY } from '@/lib/reference/translator-copy';
@@ -51,7 +52,7 @@ export function RefShell({
   /** The page's drawing. With one, the page is wider and opens on two columns. */
   art?: ReactNode;
   /** Which reference this is, so the links below leave it out. */
-  current: 'hiragana' | 'katakana' | 'jlpt/n5-kanji' | 'japanese-widget' | 'japanese-translator' | 'learn-japanese' | 'japanese-vocabulary' | 'japanese-flashcards' | 'japanese-for-beginners' | 'japanese-phrases' | 'japanese-numbers' | 'jlpt-vocabulary' | 'japanese-for-travel' | 'japanese-grammar' | 'japanese-verbs' | 'jlpt-preparation' | 'anime-japanese-phrases' | 'read-manga-in-japanese' | 'anime-to-learn-japanese' | SourceSlug;
+  current: 'hiragana' | 'katakana' | 'jlpt/n5-kanji' | 'japanese-widget' | 'japanese-translator' | 'japanese-sentence-analyzer' | 'learn-japanese' | 'japanese-vocabulary' | 'japanese-flashcards' | 'japanese-for-beginners' | 'japanese-phrases' | 'japanese-numbers' | 'jlpt-vocabulary' | 'japanese-for-travel' | 'japanese-grammar' | 'japanese-verbs' | 'jlpt-preparation' | 'anime-japanese-phrases' | 'read-manga-in-japanese' | 'anime-to-learn-japanese' | SourceSlug;
 }) {
   const t = getDictionary(locale);
 
@@ -138,6 +139,7 @@ function RefLinks({ locale, current }: { locale: Locale; current: string }) {
   const kana = KANA_COPY[locale];
   const links = [
     { path: 'japanese-translator', label: TRANSLATOR_COPY[locale].eyebrow },
+    { path: 'japanese-sentence-analyzer', label: ANALYZER_COPY[locale].linkLabel },
     { path: 'hiragana', label: kana.h1.hiragana },
     { path: 'katakana', label: kana.h1.katakana },
     { path: 'jlpt/n5-kanji', label: KANJI_COPY[locale].h1 },
