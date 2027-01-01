@@ -124,8 +124,17 @@ export default function SupportViPage() {
 
       <h2>Dữ liệu của bạn</h2>
       <p>
-        Yumo không có tài khoản. Cài đặt, từ đã lưu và tiến độ học đều ở trên máy của
-        bạn, và sẽ bị xóa khi bạn xóa ứng dụng. Xem{' '}
+        Từ vựng, tiện ích và phần luyện tập dùng được mà không cần tài khoản. Cài đặt, từ
+        đã lưu và tiến độ học nằm trên máy của bạn, và sẽ bị xóa khi bạn xóa ứng dụng.
+      </p>
+      <p>
+        Trình dịch cần tài khoản, được tạo khi bạn đăng nhập bằng Apple hoặc Google. Tài
+        khoản này lưu địa chỉ email, các câu và lịch sử của bạn trên máy chủ của chúng
+        tôi. Bạn có thể xóa tài khoản bất cứ lúc nào trong <strong>Cài đặt</strong>, mục{' '}
+        <strong>Tài khoản Yumo</strong>. Việc mua hàng, số lượt trong tuần của
+        Yumo Pro theo tháng, thông báo tin tức và câu trên màn hình
+        khóa cũng gửi một số dữ liệu kỹ thuật đến máy chủ của chúng tôi hoặc các
+        dịch vụ chúng tôi dùng. Xem{' '}
         <Link href="/privacy">chính sách quyền riêng tư</Link> và{' '}
         <Link href="/terms">điều khoản</Link> (bằng tiếng Anh).
       </p>

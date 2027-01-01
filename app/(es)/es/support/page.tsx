@@ -123,9 +123,18 @@ export default function SupportEsPage() {
 
       <h2>Tus datos</h2>
       <p>
-        Yumo no tiene cuentas y no recopila datos personales. Todo (ajustes,
-        palabras guardadas, progreso) se queda en tu dispositivo, y al borrar la
-        app se borra todo. Consulta la{' '}
+        Las palabras, el widget y la práctica funcionan sin cuenta. Tus ajustes,
+        tus palabras guardadas y tu progreso se quedan en tu dispositivo, y se
+        borran al borrar la app.
+      </p>
+      <p>
+        El Traductor necesita una cuenta, que se crea al iniciar sesión con Apple o
+        Google. Esa cuenta guarda tu correo electrónico, tus frases y tu historial
+        en nuestro servidor. Puedes eliminarla cuando quieras en{' '}
+        <strong>Ajustes</strong>, en el apartado <strong>Cuenta de Yumo</strong>. Las compras, el recuento semanal de
+        Yumo Pro mensual, las notificaciones de novedades y la frase en la pantalla de
+        bloqueo también envían algunos datos técnicos a nuestro servidor o a los
+        servicios que usamos. Consulta la{' '}
         <Link href="/privacy">política de privacidad</Link> y las{' '}
         <Link href="/terms">condiciones de uso</Link> (en inglés).
       </p>

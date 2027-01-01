@@ -126,9 +126,18 @@ export default function SupportDePage() {
 
       <h2>Deine Daten</h2>
       <p>
-        Yumo hat keine Konten und sammelt keine personenbezogenen Daten. Alles —
-        Einstellungen, gespeicherte Wörter, Fortschritt — bleibt auf deinem
-        Gerät, und wer die App löscht, löscht alles. Siehe die{' '}
+        Die Wörter, das Widget und das Üben funktionieren ohne Konto. Deine
+        Einstellungen, gespeicherten Wörter und dein Fortschritt bleiben auf deinem
+        Gerät und werden mit der App gelöscht.
+      </p>
+      <p>
+        Der Übersetzer braucht ein Konto, das du durch die Anmeldung mit Apple oder
+        Google anlegst. Darin liegen deine E-Mail-Adresse, deine Sätze und dein
+        Verlauf auf unserem Server. Du kannst es jederzeit in den{' '}
+        <strong>Einstellungen</strong> unter <strong>Yumo-Konto</strong> löschen. Käufe, die Wochenzählung von Yumo
+        Pro im Monatsabo,
+        Mitteilungen zu Neuigkeiten und der Satz auf dem Sperrbildschirm senden außerdem einige technische Daten an unseren Server oder an die
+        Dienste, die wir nutzen. Siehe die{' '}
         <Link href="/privacy">Datenschutzerklärung</Link> und die{' '}
         <Link href="/terms">Nutzungsbedingungen</Link> (auf Englisch).
       </p>

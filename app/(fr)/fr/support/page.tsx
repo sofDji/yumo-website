@@ -124,9 +124,18 @@ export default function SupportFrPage() {
 
       <h2>Vos données</h2>
       <p>
-        Yumo n&apos;a aucun compte et ne collecte aucune donnée personnelle.
-        Tout — réglages, mots enregistrés, progression — reste sur votre
-        appareil, et supprimer l&apos;application supprime tout. Consultez la{' '}
+        Les mots, le widget et l&apos;entraînement fonctionnent sans compte. Vos
+        réglages, vos mots enregistrés et votre progression restent sur votre
+        appareil, et supprimer l&apos;application les supprime.
+      </p>
+      <p>
+        Le Traducteur demande un compte, créé en vous connectant avec Apple ou
+        Google. Ce compte garde votre adresse e-mail, vos phrases et votre
+        historique sur notre serveur. Vous pouvez le supprimer à tout moment dans
+        les <strong>Réglages</strong>, à la partie <strong>Compte Yumo</strong>. Les achats, le décompte de la semaine de
+        Yumo Pro au mois, les notifications d&apos;actualités et la phrase sur
+        l&apos;écran verrouillé envoient aussi quelques données techniques à notre serveur ou aux
+        services que nous utilisons. Consultez la{' '}
         <Link href="/privacy">politique de confidentialité</Link> et les{' '}
         <Link href="/terms">conditions d&apos;utilisation</Link> (en anglais).
       </p>

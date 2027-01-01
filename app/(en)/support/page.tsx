@@ -122,9 +122,18 @@ export default function SupportPage() {
 
       <h2>Your data</h2>
       <p>
-        Yumo has no accounts and collects no personal data. Everything — settings,
-        saved words, progress — stays on your device, and deleting the app deletes
-        it all. See the <Link href="/privacy">Privacy Policy</Link> and{' '}
+        The words, the widget and practice work with no account. Your settings,
+        saved words and progress stay on your device, and deleting the app deletes
+        them.
+      </p>
+      <p>
+        The Translator needs an account, made by signing in with Apple or Google.
+        That account holds your email address, your sentences and your history on
+        our server. You can delete it at any time in <strong>Settings</strong>,
+        under <strong>Yumo account</strong>. Purchases, the weekly count of a
+        monthly Yumo Pro, news notifications and the
+        sentence on the Lock Screen also send a few technical details to our server or to the services we
+        use. See the <Link href="/privacy">Privacy Policy</Link> and{' '}
         <Link href="/terms">Terms of Use</Link>.
       </p>
     </LegalLayout>
