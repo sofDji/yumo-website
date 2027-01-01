@@ -96,8 +96,9 @@ export default function SupportPage() {
 
       <h2>Restoring Yumo Pro</h2>
       <p>
-        Yumo Pro is a one-time purchase tied to your App Store or Google Play
-        account, not to any Yumo account. On a new device, or after reinstalling,
+        Yumo Pro, bought once or by the month, is tied to the App Store or Google
+        Play account you bought it with. Bought on the web? Sign in to the same Yumo
+        account in the app&apos;s Settings. On a new device, or after reinstalling,
         open <strong>Settings</strong> in Yumo and tap{' '}
         <strong>Restore purchases</strong>, signed in with the same store account
         you bought it with.

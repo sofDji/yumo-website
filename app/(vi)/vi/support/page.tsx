@@ -100,8 +100,9 @@ export default function SupportViPage() {
 
       <h2>Khôi phục Yumo Pro</h2>
       <p>
-        Yumo Pro là giao dịch một lần gắn với tài khoản App Store hoặc Google Play của
-        bạn, không phải tài khoản Yumo. Trên thiết bị mới hoặc sau khi cài lại, hãy mở{' '}
+        Yumo Pro, mua một lần hoặc theo tháng, gắn với tài khoản App Store hoặc Google
+        Play đã dùng để mua. Nếu mua trên web, hãy đăng nhập cùng tài khoản Yumo trong
+        phần Cài đặt của ứng dụng. Trên thiết bị mới hoặc sau khi cài lại, hãy mở{' '}
         <strong>Cài đặt</strong> trong Yumo và chạm <strong>Khôi phục giao dịch</strong>.
         Bạn cần đăng nhập đúng tài khoản cửa hàng đã dùng để mua.
       </p>

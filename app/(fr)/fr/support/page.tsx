@@ -97,8 +97,9 @@ export default function SupportFrPage() {
 
       <h2>Restaurer Yumo Pro</h2>
       <p>
-        Yumo Pro est un achat unique lié à votre compte App Store ou Google Play,
-        et non à un compte Yumo. Sur un nouvel appareil, ou après une
+        Yumo Pro, acheté une fois ou pris au mois, est lié au compte App Store ou
+        Google Play utilisé lors de l&apos;achat. Acheté sur le web ? Connectez-vous
+        au même compte Yumo dans les Réglages de l&apos;app. Sur un nouvel appareil, ou après une
         réinstallation, ouvrez <strong>Réglages</strong> dans Yumo et touchez{' '}
         <strong>Restaurer les achats</strong>, en étant connecté avec le compte
         utilisé lors de l&apos;achat.

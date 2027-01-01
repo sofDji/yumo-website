@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective December 29, 2026">
+    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective January 1, 2027">
       <JsonLd
         data={pageGraph({
           locale: 'en',
@@ -201,8 +201,9 @@ export default function PrivacyPage() {
 
       <h2>Purchases</h2>
       <p>
-        Yumo offers Yumo Pro, a one-time purchase, and for the Translator the
-        Pro+ subscription and credit packs. In the app they are processed by
+        Yumo offers the Yumo Pro and Pro+ subscriptions, Yumo Pro as a one-time
+        purchase in earlier versions of the app, and credit packs for the
+        Translator. In the app they are processed by
         Apple&apos;s App Store or Google Play. On the web (app.yumo.lol) they are
         paid by card through{' '}
         <a href="https://stripe.com/privacy">Stripe</a>, which receives your card

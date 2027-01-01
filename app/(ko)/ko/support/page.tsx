@@ -92,8 +92,9 @@ export default function SupportKoPage() {
 
       <h2>Yumo Pro 복원하기</h2>
       <p>
-        Yumo Pro는 Yumo 계정이 아니라 App Store 또는 Google Play 계정에 연결된
-        1회 구매예요. 새 기기에서, 또는 앱을 다시 설치한 뒤에는 Yumo의{' '}
+        Yumo Pro는 한 번 구매했든 월간으로 구독하든, 구매할 때 사용한 App Store 또는
+        Google Play 계정에 연결돼요. 웹에서 구매했다면 앱 설정에서 같은 Yumo 계정으로
+        로그인하세요. 새 기기에서, 또는 앱을 다시 설치한 뒤에는 Yumo의{' '}
         <strong>설정</strong>을 열고 <strong>구매 복원</strong>을 탭하세요.
         구매할 때 사용한 스토어 계정으로 로그인되어 있어야 해요.
       </p>

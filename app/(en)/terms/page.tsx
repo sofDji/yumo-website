@@ -6,7 +6,7 @@ import { pageGraph } from '@/lib/schema';
 import { SUPPORT_EMAIL } from '@/lib/site';
 
 const DESCRIPTION =
-  'The terms for Yumo, the one-time Yumo Pro purchase, and the Translator with its Pro+ subscription and credits: acceptable use, refunds and data credits.';
+  'The terms for Yumo, the Yumo Pro and Pro+ subscriptions, Yumo Pro bought once, and the Translator and its credits: acceptable use, refunds and data credits.';
 
 const TITLE = 'Yumo Terms of Use — the app, Pro, Pro+ and attribution';
 
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalLayout locale="en" title="Yumo — Terms of Use" updated="Effective December 14, 2026">
+    <LegalLayout locale="en" title="Yumo — Terms of Use" updated="Effective January 1, 2027">
       <JsonLd
         data={pageGraph({
           locale: 'en',
@@ -46,10 +46,16 @@ export default function TermsPage() {
 
       <h2>Yumo Pro</h2>
       <p>
-        Yumo Pro is a single one-time purchase — not a subscription — processed by
-        Apple&apos;s App Store or Google Play under their respective terms, or
-        on the web as described under <a href="#web">Buying on the web</a>. It
-        unlocks additional JLPT levels and Extra everyday words, faster word
+        Yumo Pro is sold in one of two ways, and the price and the kind of purchase
+        are always shown before you buy: as a monthly subscription that renews
+        automatically, or, in versions of the app before 1.4.4, as a single
+        one-time purchase. It is processed by Apple&apos;s App Store or Google Play
+        under their respective terms, or on the web as described under{' '}
+        <a href="#web">Buying on the web</a>.
+      </p>
+      <p>
+        Yumo Pro bought once stays yours, with everything it included when you
+        bought it, and is never turned into a subscription. It unlocks additional JLPT levels and Extra everyday words, faster word
         frequencies, widget styling, full word breakdowns and example sentences,
         unlimited practice and, on iPhone, the sentence on the Lock Screen, on
         devices signed in to the same store account. The Lock Screen sentence needs
@@ -58,6 +64,25 @@ export default function TermsPage() {
         use &quot;Restore purchase&quot; on the upgrade screen to bring Pro back at
         no charge. Refunds of purchases made in the app are handled by Apple or
         Google under their store policies. Yumo Pro does not include Pro+.
+      </p>
+      <p>
+        The monthly Yumo Pro subscription unlocks every JLPT level and Extra
+        everyday words, a new word every 4 hours, the basic widget style and, on
+        iPhone, the sentence on the Lock Screen. Each week it includes 3 lessons
+        or exercises, 3 words with their full breakdown and examples, and the 3
+        translations every account has. The weekly counts start again on Monday
+        and do not carry over. They apply on the web and from version 1.4.4 of
+        the app.
+      </p>
+      <p>
+        Bought in the app, the subscription is charged to your Apple or Google
+        Play account when you confirm the purchase. It renews automatically each
+        month at the same price unless you cancel at least 24 hours before the end
+        of the current period. Manage or cancel it in your store account settings;
+        deleting the app or your Yumo account does not cancel it. Cancelling stops
+        the next renewal, and Yumo Pro stays active until the end of the period you
+        paid for. Pro+ includes everything in Yumo Pro and replaces it: switch from
+        one to the other instead of paying for both.
       </p>
 
       <h2>The Translator</h2>
@@ -120,10 +145,12 @@ export default function TermsPage() {
         including in the app.
       </p>
       <p>
-        A Pro+ subscription bought on the web renews automatically for the same
-        period and price until you cancel it. Cancel it at any time from
-        Settings in Yumo on the web; Pro+ stays active until the end of the
-        period you paid for. Deleting your Yumo account does not cancel it by
+        A Yumo Pro or Pro+ subscription bought on the web renews automatically for
+        the same period and price until you cancel it. If a free trial is offered,
+        its length and the price that follows are shown before you confirm, and you
+        pay nothing if you cancel before it ends. Cancel at any time from Settings
+        in Yumo on the web; your plan stays active until the end of the period you
+        paid for. Deleting your Yumo account does not cancel it by
         itself, so cancel first.
       </p>
       <p>

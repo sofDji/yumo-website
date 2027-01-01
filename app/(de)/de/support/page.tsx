@@ -98,8 +98,9 @@ export default function SupportDePage() {
 
       <h2>Yumo Pro wiederherstellen</h2>
       <p>
-        Yumo Pro ist ein Einmalkauf, der an dein App-Store- oder
-        Google-Play-Konto gebunden ist, nicht an ein Yumo-Konto. Öffne auf einem
+        Yumo Pro, einmal gekauft oder monatlich abonniert, ist an das App-Store- oder
+        Google-Play-Konto gebunden, mit dem du es gekauft hast. Im Web gekauft? Melde
+        dich in den Einstellungen der App mit demselben Yumo-Konto an. Öffne auf einem
         neuen Gerät oder nach einer Neuinstallation die{' '}
         <strong>Einstellungen</strong> in Yumo und tippe auf{' '}
         <strong>Kauf wiederherstellen</strong> — angemeldet mit dem Store-Konto,
