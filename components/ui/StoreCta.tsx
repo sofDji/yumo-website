@@ -39,7 +39,30 @@ export function StoreCta({ locale, t, offers = false }: { locale: Locale; t: Dic
   );
 }
 
-/** The stores alone, whatever the device: for the widget's page, since the web has no widget. */
+/**
+ * For pages about what the iPhone app does, such as the widget's: the stores for
+ * everyone, except an Android phone, which has no app to get yet and is offered the web.
+ */
+export function AppCta({ locale, t }: { locale: Locale; t: Dictionary['cta'] }) {
+  if (!WEB_APP_LIVE || PLAY_STORE_URL !== '') return <Stores t={t} />;
+
+  const copy = WEB_COPY[locale];
+  return (
+    <>
+      <div className="on-desktop on-ios">
+        <Stores t={t} />
+      </div>
+      <div className="on-android">
+        <div data-store-cta className="flex flex-col items-center gap-3">
+          <Button href={webAppLink(locale)}>{copy.open}</Button>
+          <p className="text-sm text-muted">{copy.androidSoon}</p>
+        </div>
+      </div>
+    </>
+  );
+}
+
+/** The stores alone, whatever the device. */
 export function Stores({ t }: { t: Dictionary['cta'] }) {
   const state = storeState();
 

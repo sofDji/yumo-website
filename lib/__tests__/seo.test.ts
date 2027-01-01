@@ -543,6 +543,13 @@ describe('reference pages (kana, N5 kanji, widget)', () => {
     }
   });
 
+  it('sends Android readers of the widget page to the web while Play has no listing', () => {
+    for (const locale of LOCALES) {
+      const answers = WIDGET_COPY[locale].faq.map((item) => item.a).join(' ');
+      expect(answers.includes('app.yumo.lol'), locale).toBe(PLAY_STORE_URL === '');
+    }
+  });
+
   it('keeps every title short, with the brand last', () => {
     for (const locale of LOCALES) {
       for (const meta of [

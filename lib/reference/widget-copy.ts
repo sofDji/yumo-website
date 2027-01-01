@@ -60,7 +60,7 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
     glanceTitle: 'Yumo at a glance',
     glance: [
       ['What it is', 'A Japanese vocabulary app whose widget shows a new word on the Lock Screen or Home Screen every few hours'],
-      ['Platforms', 'iPhone. Android coming soon'],
+      ['Platforms', 'iPhone for the widget. Translator, dictionary and practice also on the web, on Android and computers. Android app in the works'],
       ['Price', 'Free to start. Yumo Pro: {price}, one-time purchase. Pro+: optional subscription for unlimited translations'],
       ['Words', '{total} words from JLPT N5 to N1; the {n5} N5 words are free'],
       ['Widgets', 'Lock Screen (rectangular and inline) and Home Screen (small and medium)'],
@@ -70,7 +70,7 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
       ['Translator', '{free} free translations a week, unlimited with Pro+'],
       ['Account', 'Not needed, except for the Translator (Sign in with Apple or Google)'],
     ],
-    updated: 'Updated December 2026',
+    updated: 'Updated January 2027',
     compareTitle: 'A widget, a flashcard app or a course?',
     compareLede: 'They do different jobs, and many learners use more than one. Here is how a Lock Screen widget like Yumo differs.',
     compareCols: ['Lock Screen widget (Yumo)', 'Flashcard app', 'Course app'],
@@ -100,7 +100,15 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
       },
       {
         q: 'Is there a Japanese widget for Android?',
-        a: 'Android phones have no Lock Screen widgets, so on Android Yumo is a resizable Home Screen widget. The Android app is not on Google Play yet.',
+        a: 'Not from Yumo yet: the Android app, with a resizable Home Screen widget, is in the works and is not on Google Play. In the meantime, on a Samsung, a Pixel or any other Android phone, you can use Yumo in your browser at app.yumo.lol: the Translator, the dictionary, the kana charts and practice.',
+      },
+      {
+        q: 'Which iPhones can use the widget?',
+        a: 'Any iPhone on iOS 16.4 or later. The example sentence on the Lock Screen, a Yumo Pro option, needs iOS 17.2 or later.',
+      },
+      {
+        q: 'Can the widget help me learn JLPT vocabulary?',
+        a: 'Yes. Every word comes from the JLPT lists, N5 to N1, and the free version goes through the {n5} N5 words. The widget is good for meeting words again and again; to check that you remember them, use the practice in the app.',
       },
     ],
     more: {
@@ -136,7 +144,7 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
     glanceTitle: 'Yumo en bref',
     glance: [
       ['Ce que c’est', 'Une app de vocabulaire japonais dont le widget affiche un nouveau mot sur l’écran verrouillé ou d’accueil toutes les quelques heures'],
-      ['Plateformes', 'iPhone. Android bientôt'],
+      ['Plateformes', 'iPhone pour le widget. Traducteur, dictionnaire et entraînement aussi sur le web, sur Android et ordinateur. App Android en préparation'],
       ['Prix', 'Gratuit pour commencer. Yumo Pro : {price}, achat unique. Pro+ : abonnement facultatif pour des traductions illimitées'],
       ['Mots', '{total} mots du JLPT N5 au N1 ; les {n5} mots N5 sont gratuits'],
       ['Widgets', 'Écran verrouillé (rectangulaire et en ligne) et écran d’accueil (petit et moyen)'],
@@ -146,7 +154,7 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
       ['Traducteur', '{free} traductions gratuites par semaine, illimitées avec Pro+'],
       ['Compte', 'Inutile, sauf pour le Traducteur (connexion avec Apple ou Google)'],
     ],
-    updated: 'Mis à jour en décembre 2026',
+    updated: 'Mis à jour en janvier 2027',
     compareTitle: 'Widget, app de flashcards ou cours ?',
     compareLede: 'Ils n’ont pas le même rôle, et beaucoup d’apprenants en utilisent plusieurs. Voici ce qui distingue un widget d’écran verrouillé comme Yumo.',
     compareCols: ['Widget d’écran verrouillé (Yumo)', 'App de flashcards', 'App de cours'],
@@ -176,7 +184,15 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
       },
       {
         q: 'Existe-t-il un widget japonais pour Android ?',
-        a: 'Les téléphones Android n’ont pas de widgets d’écran verrouillé : sur Android, Yumo est un widget d’écran d’accueil redimensionnable. L’app Android n’est pas encore sur Google Play.',
+        a: 'Pas encore chez Yumo : l’app Android, avec un widget d’écran d’accueil redimensionnable, est en préparation et n’est pas sur Google Play. En attendant, sur un Samsung, un Pixel ou tout autre téléphone Android, vous pouvez utiliser Yumo dans votre navigateur, sur app.yumo.lol : le Traducteur, le dictionnaire, les tableaux des kana et l’entraînement.',
+      },
+      {
+        q: 'Quels iPhone peuvent utiliser le widget ?',
+        a: 'Tous les iPhone sous iOS 16.4 ou plus récent. La phrase d’exemple sur l’écran verrouillé, une option de Yumo Pro, demande iOS 17.2 ou plus récent.',
+      },
+      {
+        q: 'Le widget aide-t-il à apprendre le vocabulaire du JLPT ?',
+        a: 'Oui. Chaque mot vient des listes du JLPT, du N5 au N1, et la version gratuite parcourt les {n5} mots du N5. Le widget sert à recroiser les mots souvent ; pour vérifier que vous les retenez, utilisez l’entraînement dans l’app.',
       },
     ],
     more: {
@@ -212,7 +228,7 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
     glanceTitle: 'Yumo auf einen Blick',
     glance: [
       ['Was es ist', 'Eine App für japanischen Wortschatz, deren Widget alle paar Stunden ein neues Wort auf Sperr- oder Home-Bildschirm zeigt'],
-      ['Plattformen', 'iPhone. Android folgt bald'],
+      ['Plattformen', 'iPhone für das Widget. Übersetzer, Wörterbuch und Übungen auch im Web, auf Android und am Computer. Android-App in Arbeit'],
       ['Preis', 'Kostenlos starten. Yumo Pro: {price}, einmaliger Kauf. Pro+: optionales Abo für unbegrenzte Übersetzungen'],
       ['Wörter', '{total} Wörter von JLPT N5 bis N1; die {n5} N5-Wörter sind kostenlos'],
       ['Widgets', 'Sperrbildschirm (rechteckig und inline) und Home-Bildschirm (klein und mittel)'],
@@ -222,7 +238,7 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
       ['Übersetzer', '{free} kostenlose Übersetzungen pro Woche, unbegrenzt mit Pro+'],
       ['Konto', 'Nicht nötig, außer für den Übersetzer (Anmeldung mit Apple oder Google)'],
     ],
-    updated: 'Aktualisiert im Dezember 2026',
+    updated: 'Aktualisiert im Januar 2027',
     compareTitle: 'Widget, Karteikarten-App oder Kurs?',
     compareLede: 'Sie erfüllen verschiedene Aufgaben, und viele Lernende nutzen mehr als eine. So unterscheidet sich ein Sperrbildschirm-Widget wie Yumo.',
     compareCols: ['Sperrbildschirm-Widget (Yumo)', 'Karteikarten-App', 'Kurs-App'],
@@ -252,7 +268,15 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
       },
       {
         q: 'Gibt es ein Japanisch-Widget für Android?',
-        a: 'Android-Handys haben keine Sperrbildschirm-Widgets, daher ist Yumo auf Android ein skalierbares Home-Bildschirm-Widget. Die Android-App ist noch nicht bei Google Play.',
+        a: 'Von Yumo noch nicht: Die Android-App mit einem skalierbaren Widget für den Home-Bildschirm ist in Arbeit und noch nicht bei Google Play. Bis dahin kannst du Yumo auf einem Samsung, einem Pixel oder jedem anderen Android-Handy im Browser nutzen, unter app.yumo.lol: mit dem Übersetzer, dem Wörterbuch, den Kana-Tabellen und Übungen.',
+      },
+      {
+        q: 'Auf welchen iPhones läuft das Widget?',
+        a: 'Auf jedem iPhone mit iOS 16.4 oder neuer. Der Beispielsatz auf dem Sperrbildschirm, eine Option von Yumo Pro, braucht iOS 17.2 oder neuer.',
+      },
+      {
+        q: 'Hilft das Widget beim Lernen von JLPT-Vokabeln?',
+        a: 'Ja. Jedes Wort stammt aus den JLPT-Listen, von N5 bis N1, und die kostenlose Version geht die {n5} N5-Wörter durch. Mit dem Widget begegnen dir die Wörter immer wieder; ob du sie behalten hast, prüfst du mit den Übungen in der App.',
       },
     ],
     more: {
@@ -288,7 +312,7 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
     glanceTitle: 'Yumo de un vistazo',
     glance: [
       ['Qué es', 'Una app de vocabulario japonés cuyo widget muestra una palabra nueva en la pantalla de bloqueo o de inicio cada pocas horas'],
-      ['Plataformas', 'iPhone. Android, próximamente'],
+      ['Plataformas', 'iPhone para el widget. Traductor, diccionario y práctica también en la web, en Android y ordenador. App de Android en camino'],
       ['Precio', 'Gratis para empezar. Yumo Pro: {price}, compra única. Pro+: suscripción opcional para traducciones ilimitadas'],
       ['Palabras', '{total} palabras del JLPT N5 al N1; las {n5} palabras N5 son gratis'],
       ['Widgets', 'Pantalla de bloqueo (rectangular y en línea) y pantalla de inicio (pequeño y mediano)'],
@@ -298,7 +322,7 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
       ['Traductor', '{free} traducciones gratis a la semana, ilimitadas con Pro+'],
       ['Cuenta', 'No hace falta, salvo para el Traductor (inicio de sesión con Apple o Google)'],
     ],
-    updated: 'Actualizado en diciembre de 2026',
+    updated: 'Actualizado en enero de 2027',
     compareTitle: '¿Widget, app de tarjetas o curso?',
     compareLede: 'Hacen cosas distintas, y muchos estudiantes usan más de una. Así se diferencia un widget de pantalla de bloqueo como Yumo.',
     compareCols: ['Widget de pantalla de bloqueo (Yumo)', 'App de tarjetas', 'App de cursos'],
@@ -328,7 +352,15 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
       },
       {
         q: '¿Hay un widget de japonés para Android?',
-        a: 'Los móviles Android no tienen widgets de pantalla de bloqueo, así que en Android Yumo es un widget de pantalla de inicio redimensionable. La app de Android aún no está en Google Play.',
+        a: 'De Yumo, todavía no: la app de Android, con un widget de pantalla de inicio redimensionable, está en camino y aún no está en Google Play. Mientras tanto, en un Samsung, un Pixel o cualquier otro móvil Android puedes usar Yumo en el navegador, en app.yumo.lol: el Traductor, el diccionario, las tablas de kana y la práctica.',
+      },
+      {
+        q: '¿En qué iPhone funciona el widget?',
+        a: 'En cualquier iPhone con iOS 16.4 o posterior. La frase de ejemplo en la pantalla de bloqueo, una opción de Yumo Pro, necesita iOS 17.2 o posterior.',
+      },
+      {
+        q: '¿El widget ayuda a aprender vocabulario del JLPT?',
+        a: 'Sí. Todas las palabras vienen de las listas del JLPT, del N5 al N1, y la versión gratuita recorre las {n5} palabras del N5. El widget sirve para ver las palabras una y otra vez; para comprobar que las recuerdas, usa la práctica de la app.',
       },
     ],
     more: {
@@ -364,7 +396,7 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
     glanceTitle: 'Yumo 한눈에 보기',
     glance: [
       ['어떤 앱인가요', '위젯이 몇 시간마다 잠금 화면이나 홈 화면에 새 단어를 띄워 주는 일본어 단어 앱'],
-      ['플랫폼', 'iPhone. Android는 곧 출시'],
+      ['플랫폼', '위젯은 iPhone. 번역기, 사전, 연습은 Android와 컴퓨터의 웹에서도 사용 가능. Android 앱 준비 중'],
       ['가격', '무료로 시작. Yumo Pro: {price}, 1회 구매. Pro+: 무제한 번역을 위한 선택형 구독'],
       ['단어', 'JLPT N5부터 N1까지 {total}개 단어, N5 단어 {n5}개는 무료'],
       ['위젯', '잠금 화면(직사각형, 인라인)과 홈 화면(소형, 중형)'],
@@ -374,7 +406,7 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
       ['번역기', '매주 무료 번역 {free}회, Pro+는 무제한'],
       ['계정', '필요 없어요. 번역기만 Apple 또는 Google 로그인이 필요해요'],
     ],
-    updated: '2026년 12월 업데이트',
+    updated: '2027년 1월 업데이트',
     compareTitle: '위젯, 플래시카드 앱, 강좌 앱?',
     compareLede: '하는 일이 서로 달라서 여러 개를 함께 쓰는 학습자도 많아요. Yumo 같은 잠금 화면 위젯은 이렇게 달라요.',
     compareCols: ['잠금 화면 위젯 (Yumo)', '플래시카드 앱', '강좌 앱'],
@@ -404,7 +436,15 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
       },
       {
         q: 'Android용 일본어 위젯이 있나요?',
-        a: 'Android 휴대폰에는 잠금 화면 위젯이 없어서 Android에서는 크기 조절이 되는 홈 화면 위젯으로 제공돼요. Android 앱은 아직 Google Play에 없어요.',
+        a: 'Yumo에는 아직 없어요. 크기 조절이 되는 홈 화면 위젯이 들어간 Android 앱을 준비 중이고, 아직 Google Play에는 없어요. 그동안 갤럭시, 픽셀 등 Android 휴대폰에서는 브라우저로 app.yumo.lol에서 Yumo를 쓸 수 있어요. 번역기, 사전, 가나표, 연습이 있어요.',
+      },
+      {
+        q: '어떤 iPhone에서 위젯을 쓸 수 있나요?',
+        a: 'iOS 16.4 이상의 모든 iPhone에서 쓸 수 있어요. Yumo Pro 기능인 잠금 화면 예문은 iOS 17.2 이상이 필요해요.',
+      },
+      {
+        q: '위젯으로 JLPT 단어를 공부할 수 있나요?',
+        a: '네. 모든 단어는 N5부터 N1까지의 JLPT 단어 목록에서 나오고, 무료 버전은 N5 단어 {n5}개를 보여 줘요. 위젯은 단어를 자주 다시 만나는 데 좋아요. 잘 외웠는지 확인하려면 앱의 연습을 이용하세요.',
       },
     ],
     more: {
@@ -440,7 +480,7 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
     glanceTitle: 'Yumo tóm tắt',
     glance: [
       ['Là gì', 'App từ vựng tiếng Nhật có tiện ích hiện một từ mới trên màn hình khóa hoặc màn hình chính sau mỗi vài giờ'],
-      ['Nền tảng', 'iPhone. Android sắp ra mắt'],
+      ['Nền tảng', 'iPhone cho tiện ích. Trình dịch, từ điển và luyện tập cũng có trên web, dùng được trên Android và máy tính. App Android đang được phát triển'],
       ['Giá', 'Bắt đầu miễn phí. Yumo Pro: {price}, mua một lần. Pro+: gói đăng ký tùy chọn để dịch không giới hạn'],
       ['Từ vựng', '{total} từ từ JLPT N5 đến N1; {n5} từ N5 miễn phí'],
       ['Tiện ích', 'Màn hình khóa (chữ nhật và nội dòng) và màn hình chính (nhỏ và vừa)'],
@@ -450,7 +490,7 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
       ['Trình dịch', '{free} lượt dịch miễn phí mỗi tuần, không giới hạn với Pro+'],
       ['Tài khoản', 'Không cần, trừ Trình dịch (đăng nhập bằng Apple hoặc Google)'],
     ],
-    updated: 'Cập nhật tháng 12 năm 2026',
+    updated: 'Cập nhật tháng 1 năm 2027',
     compareTitle: 'Tiện ích, app thẻ ghi nhớ hay khóa học?',
     compareLede: 'Chúng làm những việc khác nhau, và nhiều người học dùng nhiều hơn một. Đây là điểm khác của một tiện ích màn hình khóa như Yumo.',
     compareCols: ['Tiện ích màn hình khóa (Yumo)', 'App thẻ ghi nhớ', 'App khóa học'],
@@ -480,7 +520,15 @@ export const WIDGET_COPY: Record<Locale, WidgetCopy> = {
       },
       {
         q: 'Có tiện ích tiếng Nhật cho Android không?',
-        a: 'Điện thoại Android không có tiện ích màn hình khóa, nên trên Android Yumo là tiện ích màn hình chính có thể đổi kích thước. App Android chưa có trên Google Play.',
+        a: 'Yumo thì chưa: app Android, với tiện ích màn hình chính có thể đổi kích thước, đang được phát triển và chưa có trên Google Play. Trong lúc chờ, trên Samsung, Pixel hay điện thoại Android khác, bạn có thể dùng Yumo trong trình duyệt tại app.yumo.lol: có Trình dịch, từ điển, bảng kana và phần luyện tập.',
+      },
+      {
+        q: 'iPhone nào dùng được tiện ích?',
+        a: 'Mọi iPhone chạy iOS 16.4 trở lên. Câu ví dụ trên màn hình khóa, một tùy chọn của Yumo Pro, cần iOS 17.2 trở lên.',
+      },
+      {
+        q: 'Tiện ích có giúp học từ vựng JLPT không?',
+        a: 'Có. Mọi từ đều lấy từ danh sách JLPT, từ N5 đến N1, và bản miễn phí đi qua {n5} từ N5. Tiện ích giúp bạn gặp lại từ nhiều lần; để kiểm tra mình đã nhớ chưa, hãy dùng phần luyện tập trong app.',
       },
     ],
     more: {

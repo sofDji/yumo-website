@@ -1,10 +1,10 @@
 import Link from 'next/link';
-import { Stores } from '@/components/ui/StoreCta';
+import { AppCta } from '@/components/ui/StoreCta';
 import { plain } from '@/components/jlpt/Rich';
 import { fill, getDictionary, localePath, numberFormat, type Locale } from '@/lib/i18n';
 import { LEARN_COPY, type LearnPageKey } from '@/lib/reference/learn-copy';
 import { jlptGraph } from '@/lib/schema';
-import { FREE_TRANSLATIONS, PRO_PRICE_LABEL, WEB_APP_URL } from '@/lib/site';
+import { FREE_TRANSLATIONS, PRO_PRICE_LABEL, PLAY_STORE_URL, WEB_APP_URL } from '@/lib/site';
 import { LEVELS, LEVEL_LABELS, totalWordsLabel, WORD_COUNTS } from '@/lib/tokens';
 import { AnimeShelf } from './AnimeVisuals';
 import { exhibitsFor } from './Exhibits';
@@ -69,14 +69,17 @@ export function LearnPage({ locale, page }: { locale: Locale; page: LearnPageKey
         <>
           <p className="max-w-prose text-[17px]"><JpText text={plain(fill(copy.intro, values))} /></p>
           <div className="flex flex-col items-start gap-3 pt-4 [&_[data-store-cta]>div]:justify-start [&_[data-store-cta]]:items-start">
-            <Stores t={t.cta} />
+            <AppCta locale={locale} t={t.cta} />
             {WEB_APP_URL !== '' && (
-              <Link
-                href={WEB_APP_URL}
-                className="text-sm font-medium text-accent underline-offset-4 hover:underline"
-              >
-                {copy.webCta}
-              </Link>
+              // On an Android phone the button above already opens the web app.
+              <span className={PLAY_STORE_URL === '' ? 'on-desktop on-ios' : ''}>
+                <Link
+                  href={WEB_APP_URL}
+                  className="text-sm font-medium text-accent underline-offset-4 hover:underline"
+                >
+                  {copy.webCta}
+                </Link>
+              </span>
             )}
           </div>
         </>

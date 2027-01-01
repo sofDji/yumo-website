@@ -80,9 +80,9 @@ export interface TranslatorCopy {
 
 export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
   en: {
-    title: 'Free Japanese Translator: Every Word Explained',
+    title: 'Free Japanese Translator: What Every Word Means',
     description:
-      'Free Japanese translator: get natural Japanese with kanji, kana and romaji, and every word explained. Casual, polite or formal, online or on iPhone.',
+      'See what a Japanese sentence means, word by word, or write your own in natural Japanese. Kanji, kana and romaji. First sentence free, no account needed.',
     eyebrow: 'Yumo Translator',
     h1: 'A Japanese translator that explains every word',
     intro: [
@@ -215,9 +215,9 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
     ],
   },
   fr: {
-    title: 'Traducteur japonais gratuit : chaque mot expliqué',
+    title: 'Traducteur japonais gratuit : le sens de chaque mot',
     description:
-      'Traduisez en japonais et comprenez la phrase : chaque mot expliqué, en familier, poli ou soutenu, avec kanji, kana et romaji. En ligne ou sur iPhone.',
+      'Que veut dire cette phrase en japonais ? Traduisez dans les deux sens, avec chaque mot expliqué, kanji et romaji. Première phrase gratuite, sans compte.',
     eyebrow: 'Le Traducteur Yumo',
     h1: 'Un traducteur japonais qui explique chaque mot',
     intro: [
@@ -350,9 +350,9 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
     ],
   },
   de: {
-    title: 'Kostenloser Japanisch-Übersetzer: jedes Wort erklärt',
+    title: 'Japanisch-Übersetzer kostenlos: was jedes Wort heißt',
     description:
-      'Übersetze ins Japanische und versteh den Satz: jedes Wort erklärt, locker, höflich oder förmlich, mit Kanji, Kana und Romaji. Online oder auf dem iPhone.',
+      'Was heißt das auf Japanisch? Übersetze in beide Richtungen, jedes Wort erklärt, mit Kanji, Kana und Romaji. Erster Satz kostenlos und ohne Konto.',
     eyebrow: 'Der Yumo-Übersetzer',
     h1: 'Ein Japanisch-Übersetzer, der jedes Wort erklärt',
     intro: [
@@ -485,9 +485,9 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
     ],
   },
   es: {
-    title: 'Traductor de japonés gratis: cada palabra explicada',
+    title: 'Traductor de japonés gratis: qué significa cada palabra',
     description:
-      'Traduce al japonés y mira cómo se construye la frase: cada palabra explicada, en tono informal, cortés o formal, con kanji, kana y romaji. Online o en iPhone.',
+      '¿Qué significa en japonés? Traduce en los dos sentidos y entiende cada palabra, con kanji, kana y romaji. La primera frase es gratis y sin cuenta.',
     eyebrow: 'El Traductor de Yumo',
     h1: 'Un traductor de japonés que explica cada palabra',
     intro: [
@@ -620,9 +620,9 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
     ],
   },
   ko: {
-    title: '무료 일본어 번역기: 단어 하나하나 설명',
+    title: '무료 일본어 번역기: 단어마다 뜻까지 설명',
     description:
-      '일본어로 번역하고 문장이 어떻게 만들어졌는지 보세요. 단어마다 설명하고, 반말·존댓말·격식체로, 한자·가나·로마자와 함께 보여 줘요. 웹과 iPhone에서.',
+      '이 일본어 문장, 무슨 뜻일까요? 한국어와 일본어를 양방향으로 번역하고 단어마다 뜻과 역할을 설명해 줘요. 한자·가나·로마자 표시. 첫 문장은 계정 없이 무료.',
     eyebrow: 'Yumo 번역기',
     h1: '단어 하나하나 설명해 주는 일본어 번역기',
     intro: [
@@ -755,9 +755,9 @@ export const TRANSLATOR_COPY: Record<Locale, TranslatorCopy> = {
     ],
   },
   vi: {
-    title: 'Dịch tiếng Nhật miễn phí: giải thích từng từ',
+    title: 'Dịch tiếng Nhật miễn phí: hiểu nghĩa từng từ',
     description:
-      'Dịch sang tiếng Nhật và hiểu cả câu: giải thích từng từ, sắc thái thân mật, lịch sự hay trang trọng, kèm kanji, kana và romaji. Trên web và iPhone.',
+      'Câu tiếng Nhật này nghĩa là gì? Dịch hai chiều, giải thích từng từ, kèm kanji, kana và romaji. Câu đầu tiên miễn phí, không cần tài khoản.',
     eyebrow: 'Trình dịch Yumo',
     h1: 'Trình dịch tiếng Nhật giải thích từng từ',
     intro: [
