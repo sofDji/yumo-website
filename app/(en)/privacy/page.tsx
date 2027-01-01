@@ -39,9 +39,9 @@ export default function PrivacyPage() {
       <p>
         Your settings (JLPT level, word frequency, language, widget style, theme),
         your saved words, and your learning progress are stored only on your
-        device. They are never transmitted to us or anyone else, with two
-        exceptions you choose: the Translator and the{' '}
-        <em>Sentence on the Lock Screen</em>, both described below. Word notifications are scheduled locally on your
+        device. They are never transmitted to us or anyone else, with three
+        exceptions: the Translator, the <em>Sentence on the Lock Screen</em> and the
+        weekly count of a monthly Yumo Pro subscription, all described below. Word notifications are scheduled locally on your
         device. Deleting the app deletes all of this data.
       </p>
 
@@ -220,13 +220,28 @@ export default function PrivacyPage() {
         never reach Yumo or RevenueCat.
       </p>
 
+      <h2>The weekly count of a monthly Yumo Pro</h2>
+      <p>
+        The monthly Yumo Pro subscription includes 3 lessons or exercises and 3
+        explained words a week. So that the count stays right if you reinstall the
+        app or use several devices, the app and app.yumo.lol send our server your
+        RevenueCat identifier, which we use to find your subscription, and the
+        lessons, words and kanji you opened with it. We keep, under a scrambled form
+        of the subscription&apos;s identifier, the current week&apos;s count and the
+        words and kanji already opened, so that they stay open for you. This record
+        holds no name, email or account identifier, and we use it for nothing else.
+        Because it belongs to the subscription and not to your account or device, it
+        stays when you delete the app or your account, until you ask us to delete it
+        at <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>. Free use, Pro+
+        and Yumo Pro bought once have no such count.
+      </p>
+
       <h2>What we never collect</h2>
       <p>
         No location, contacts, photos, microphone audio, or advertising
         identifiers, and no name or email unless you sign in to the Translator.
-        The entire word dataset ships inside the app and works offline. Besides
-        the Translator, RevenueCat, OneSignal and the Lock Screen feature, as
-        described above, Yumo&apos;s only automatic network request is a
+        The entire word dataset ships inside the app and works offline. Besides the Translator, RevenueCat, OneSignal, the Lock Screen feature and
+        the weekly count of a monthly Yumo Pro, as described above, Yumo&apos;s only automatic network request is a
         daily check of a public file on this website to see whether a newer
         version is available; it sends nothing about you.
       </p>
