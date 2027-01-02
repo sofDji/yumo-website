@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective January 1, 2027">
+    <LegalLayout locale="en" title="Yumo — Privacy Policy" updated="Effective January 2, 2027">
       <JsonLd
         data={pageGraph({
           locale: 'en',
@@ -82,6 +82,13 @@ export default function PrivacyPage() {
         these updates; the record stays on the server, marked as off, until you
         ask us to delete it at{' '}
         <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
+      </p>
+      <p>
+        If your Yumo Pro is a subscription, the server also keeps your
+        RevenueCat identifier and the date your subscription runs until, for as
+        long as the sentence is on. It uses them only to check with RevenueCat
+        whether the subscription was renewed, so that the sentence stops when
+        the subscription ends. Turning the feature off removes both.
       </p>
 
       <h2>The Translator and your account</h2>
