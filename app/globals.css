@@ -110,11 +110,12 @@ em { font-weight: 600; }
   border-color: rgba(233, 236, 165, 0.34);
   box-shadow: 0 3cqw 9cqw -2cqw rgba(0, 0, 0, 0.8), 0 0 7cqw -2cqw rgba(233, 236, 165, 0.4);
 }
+/* Faded by a mask over real white, never a gradient behind transparent text: dark mode
+   extensions drop backgrounds, and the words went with them. Same for .hero-title. */
 .stage-clock {
-  background: linear-gradient(180deg, #fff, rgba(255, 255, 255, 0.45));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #fff;
+  -webkit-mask-image: linear-gradient(180deg, #000, rgba(0, 0, 0, 0.45));
+  mask-image: linear-gradient(180deg, #000, rgba(0, 0, 0, 0.45));
 }
 .stage-widget { box-shadow: 0 3cqw 9cqw -3cqw color-mix(in srgb, var(--glow) 35%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.35); }
 .stage-lifted { box-shadow: 0 2cqw 8cqw -2cqw rgba(233, 236, 165, 0.3); }
@@ -154,10 +155,9 @@ html[data-device='android'] .on-android { display: contents; }
     linear-gradient(180deg, #0b0b0b 70%, var(--ground));
 }
 .hero-title {
-  background: linear-gradient(180deg, #fff 35%, #a9a9a4);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #fff;
+  -webkit-mask-image: linear-gradient(180deg, #000 35%, rgba(0, 0, 0, 0.65));
+  mask-image: linear-gradient(180deg, #000 35%, rgba(0, 0, 0, 0.65));
 }
 
 /* The hero's five cards, fanned out and cut off by the bottom of the header.
